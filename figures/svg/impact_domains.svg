@@ -1,0 +1,1108 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="502.792969pt" height="314.075687pt" viewBox="0 0 502.792969 314.075687" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-09-22T02:44:45.707407</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 314.075687 
+L 502.792969 314.075687 
+L 502.792969 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 31.347969 133.180687 
+L 242.317969 133.180687 
+L 242.317969 13.105687 
+L 31.347969 13.105687 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 40.937514 133.180687 
+L 66.675688 133.180687 
+L 66.675688 40.815303 
+L 40.937514 40.815303 
+z
+" clip-path="url(#p77b9487dd7)" style="fill: #2f6fb5"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 82.450698 133.180687 
+L 108.188872 133.180687 
+L 108.188872 100.810945 
+L 82.450698 100.810945 
+z
+" clip-path="url(#p77b9487dd7)" style="fill: #2f6fb5"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 123.963882 133.180687 
+L 149.702056 133.180687 
+L 149.702056 102.69453 
+L 123.963882 102.69453 
+z
+" clip-path="url(#p77b9487dd7)" style="fill: #2f6fb5"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 165.477066 133.180687 
+L 191.21524 133.180687 
+L 191.21524 122.437282 
+L 165.477066 122.437282 
+z
+" clip-path="url(#p77b9487dd7)" style="fill: #2f6fb5"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 206.990249 133.180687 
+L 232.728423 133.180687 
+L 232.728423 106.252411 
+L 206.990249 106.252411 
+z
+" clip-path="url(#p77b9487dd7)" style="fill: #b03a2e"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="me037052cc9" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#me037052cc9" x="53.806601" y="133.180687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle" x="53.806601" y="145.302953" transform="rotate(-0 53.806601 145.302953)">Ni</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#me037052cc9" x="95.319785" y="133.180687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle" x="95.319785" y="145.302953" transform="rotate(-0 95.319785 145.302953)">Co</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#me037052cc9" x="136.832969" y="133.180687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle" x="136.832969" y="145.302953" transform="rotate(-0 136.832969 145.302953)">Mn</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#me037052cc9" x="178.346153" y="133.180687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle" x="178.346153" y="145.302953" transform="rotate(-0 178.346153 145.302953)">Cu</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#me037052cc9" x="219.859336" y="133.180687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle" x="219.859336" y="145.302953" transform="rotate(-0 219.859336 145.302953)">Li</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_6">
+      <path d="M 31.347969 133.180687 
+L 242.317969 133.180687 
+" clip-path="url(#p77b9487dd7)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_7">
+      <defs>
+       <path id="mfe36e799aa" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mfe36e799aa" x="31.347969" y="133.180687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: end" x="24.347969" y="135.74182" transform="rotate(-0 24.347969 135.74182)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8">
+      <path d="M 31.347969 110.697021 
+L 242.317969 110.697021 
+" clip-path="url(#p77b9487dd7)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#mfe36e799aa" x="31.347969" y="110.697021" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: end" x="24.347969" y="113.258154" transform="rotate(-0 24.347969 113.258154)">20</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_10">
+      <path d="M 31.347969 88.213355 
+L 242.317969 88.213355 
+" clip-path="url(#p77b9487dd7)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#mfe36e799aa" x="31.347969" y="88.213355" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: end" x="24.347969" y="90.774488" transform="rotate(-0 24.347969 90.774488)">40</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_12">
+      <path d="M 31.347969 65.729689 
+L 242.317969 65.729689 
+" clip-path="url(#p77b9487dd7)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#mfe36e799aa" x="31.347969" y="65.729689" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: end" x="24.347969" y="68.290822" transform="rotate(-0 24.347969 68.290822)">60</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_14">
+      <path d="M 31.347969 43.246023 
+L 242.317969 43.246023 
+" clip-path="url(#p77b9487dd7)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#mfe36e799aa" x="31.347969" y="43.246023" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: end" x="24.347969" y="45.807156" transform="rotate(-0 24.347969 45.807156)">80</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_16">
+      <path d="M 31.347969 20.762357 
+L 242.317969 20.762357 
+" clip-path="url(#p77b9487dd7)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#mfe36e799aa" x="31.347969" y="20.762357" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: end" x="24.347969" y="23.32349" transform="rotate(-0 24.347969 23.32349)">100</text>
+     </g>
+    </g>
+    <g id="text_12">
+     <text style="font-size: 8.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle" x="7.245234" y="73.143187" transform="rotate(-90 7.245234 73.143187)">cumulative recovery (kt)</text>
+    </g>
+   </g>
+   <g id="patch_8">
+    <path d="M 31.347969 133.180687 
+L 31.347969 13.105687 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 31.347969 133.180687 
+L 242.317969 133.180687 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #2b3440" x="53.806601" y="39.915956" transform="rotate(-0 53.806601 39.915956)">82.2</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #2b3440" x="95.319785" y="99.911599" transform="rotate(-0 95.319785 99.911599)">28.8</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #2b3440" x="136.832969" y="101.795183" transform="rotate(-0 136.832969 101.795183)">27.1</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #2b3440" x="178.346153" y="121.537935" transform="rotate(-0 178.346153 121.537935)">9.6</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #2b3440" x="219.859336" y="105.353064" transform="rotate(-0 219.859336 105.353064)">24.0</text>
+   </g>
+   <g id="text_18">
+    <text style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; fill: #7b8794" transform="translate(177.808416 29.160219)">2026–2040, central path</text>
+    <!-- at the T$_1$ ratio (23.2%); the T$_2$ -->
+    <g style="fill: #7b8794" transform="translate(164.067869 35.205137)">
+     <text>
+      <tspan x="0" y="-0.5625" style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes'; fill: #7b8794">a</tspan>
+      <tspan x="2.945312" y="-0.5625" style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes'; fill: #7b8794">t</tspan>
+      <tspan x="4.582901" y="-0.5625" style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes'; fill: #7b8794"> </tspan>
+      <tspan x="6.055557" y="-0.5625" style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes'; fill: #7b8794">t</tspan>
+      <tspan x="7.693146" y="-0.5625" style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes'; fill: #7b8794">h</tspan>
+      <tspan x="10.638458" y="-0.5625" style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes'; fill: #7b8794">e</tspan>
+      <tspan x="13.253891" y="-0.5625" style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes'; fill: #7b8794"> </tspan>
+      <tspan x="14.726547" y="-0.5625" style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes'; fill: #7b8794">T</tspan>
+      <tspan x="20.414463" y="-0.5625" style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes'; fill: #7b8794"> </tspan>
+      <tspan x="21.887119" y="-0.5625" style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes'; fill: #7b8794">r</tspan>
+      <tspan x="24.178578" y="-0.5625" style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes'; fill: #7b8794">a</tspan>
+      <tspan x="27.12389" y="-0.5625" style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes'; fill: #7b8794">t</tspan>
+      <tspan x="28.761479" y="-0.5625" style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes'; fill: #7b8794">i</tspan>
+      <tspan x="30.399067" y="-0.5625" style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes'; fill: #7b8794">o</tspan>
+      <tspan x="33.34438" y="-0.5625" style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes'; fill: #7b8794"> </tspan>
+      <tspan x="34.817036" y="-0.5625" style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes'; fill: #7b8794">(</tspan>
+      <tspan x="36.778614" y="-0.5625" style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes'; fill: #7b8794">2</tspan>
+      <tspan x="39.723927" y="-0.5625" style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes'; fill: #7b8794">3</tspan>
+      <tspan x="42.669239" y="-0.5625" style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes'; fill: #7b8794">.</tspan>
+      <tspan x="44.141895" y="-0.5625" style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes'; fill: #7b8794">2</tspan>
+      <tspan x="47.087208" y="-0.5625" style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes'; fill: #7b8794">%</tspan>
+      <tspan x="51.994099" y="-0.5625" style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes'; fill: #7b8794">)</tspan>
+      <tspan x="53.955677" y="-0.5625" style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes'; fill: #7b8794">;</tspan>
+      <tspan x="55.917256" y="-0.5625" style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes'; fill: #7b8794"> </tspan>
+      <tspan x="57.389912" y="-0.5625" style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes'; fill: #7b8794">t</tspan>
+      <tspan x="59.0275" y="-0.5625" style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes'; fill: #7b8794">h</tspan>
+      <tspan x="61.972813" y="-0.5625" style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes'; fill: #7b8794">e</tspan>
+      <tspan x="64.588246" y="-0.5625" style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes'; fill: #7b8794"> </tspan>
+      <tspan x="66.060902" y="-0.5625" style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes'; fill: #7b8794">T</tspan>
+      <tspan x="18.094161" y="0.229687" style="font-size: 4.13px; font-family: 'STIXGeneral'; fill: #7b8794">1</tspan>
+      <tspan x="69.428516" y="0.229687" style="font-size: 4.13px; font-family: 'STIXGeneral'; fill: #7b8794">2</tspan>
+     </text>
+    </g>
+    <text style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; fill: #7b8794" transform="translate(164.947337 41.250056)">ratio (5.4%) gives ~1/4 of this</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 179.284406 70.691016 
+Q 193.137328 91.164541 206.42636 110.804682 
+" style="fill: none; stroke: #b03a2e; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 206.081125 108.188805 
+L 206.42636 110.804682 
+L 204.126517 109.511344 
+z
+" style="fill: #b03a2e; stroke: #b03a2e; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 5.9px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; fill: #b03a2e" transform="translate(151.451256 53.516619)">Li is the binding</text>
+    <text style="font-size: 5.9px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; fill: #b03a2e" transform="translate(151.863795 59.638054)">constraint in the</text>
+    <text style="font-size: 5.9px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; fill: #b03a2e" transform="translate(149.155787 65.753957)">published solution</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: start" x="31.347969" y="7.105687" transform="rotate(-0 31.347969 7.105687)">1  Critical mineral security</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_11">
+    <path d="M 290.382969 133.180687 
+L 501.352969 133.180687 
+L 501.352969 13.105687 
+L 290.382969 13.105687 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="FillBetweenPolyCollection_1">
+    <defs>
+     <path id="md90355b429" d="M 299.972514 -190.965656 
+L 299.972514 -180.895 
+L 313.671865 -180.895 
+L 327.371216 -180.895 
+L 341.070566 -180.895 
+L 354.769917 -180.895 
+L 368.469267 -180.895 
+L 382.168618 -180.895 
+L 395.867969 -180.895 
+L 409.567319 -180.895 
+L 423.26667 -180.895 
+L 436.966021 -180.895 
+L 450.665371 -180.895 
+L 464.364722 -180.895 
+L 478.064073 -180.895 
+L 491.763423 -180.895 
+L 491.763423 -303.666847 
+L 491.763423 -303.666847 
+L 478.064073 -295.751063 
+L 464.364722 -287.617451 
+L 450.665371 -279.261538 
+L 436.966021 -270.667081 
+L 423.26667 -261.824801 
+L 409.567319 -252.755629 
+L 395.867969 -243.532544 
+L 382.168618 -234.293669 
+L 368.469267 -225.240458 
+L 354.769917 -216.618775 
+L 341.070566 -208.685959 
+L 327.371216 -201.67139 
+L 313.671865 -195.739862 
+L 299.972514 -190.965656 
+z
+" style="stroke: #a9c4e0; stroke-opacity: 0.35"/>
+    </defs>
+    <g clip-path="url(#pbbfdb811e5)">
+     <use xlink:href="#md90355b429" x="0" y="314.075687" style="fill: #a9c4e0; fill-opacity: 0.35; stroke: #a9c4e0; stroke-opacity: 0.35"/>
+    </g>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_6">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#me037052cc9" x="299.972514" y="133.180687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle" x="299.972514" y="145.302953" transform="rotate(-0 299.972514 145.302953)">2026</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#me037052cc9" x="327.371216" y="133.180687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle" x="327.371216" y="145.302953" transform="rotate(-0 327.371216 145.302953)">2028</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#me037052cc9" x="354.769917" y="133.180687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle" x="354.769917" y="145.302953" transform="rotate(-0 354.769917 145.302953)">2030</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#me037052cc9" x="382.168618" y="133.180687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle" x="382.168618" y="145.302953" transform="rotate(-0 382.168618 145.302953)">2032</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#me037052cc9" x="409.567319" y="133.180687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_25">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle" x="409.567319" y="145.302953" transform="rotate(-0 409.567319 145.302953)">2034</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_23">
+      <g>
+       <use xlink:href="#me037052cc9" x="436.966021" y="133.180687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_26">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle" x="436.966021" y="145.302953" transform="rotate(-0 436.966021 145.302953)">2036</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#me037052cc9" x="464.364722" y="133.180687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_27">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle" x="464.364722" y="145.302953" transform="rotate(-0 464.364722 145.302953)">2038</text>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_25">
+      <g>
+       <use xlink:href="#me037052cc9" x="491.763423" y="133.180687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_28">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle" x="491.763423" y="145.302953" transform="rotate(-0 491.763423 145.302953)">2040</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_7">
+     <g id="line2d_26">
+      <path d="M 290.382969 133.180687 
+L 501.352969 133.180687 
+" clip-path="url(#pbbfdb811e5)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_27">
+      <g>
+       <use xlink:href="#mfe36e799aa" x="290.382969" y="133.180687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_29">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: end" x="283.382969" y="135.74182" transform="rotate(-0 283.382969 135.74182)">0</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_28">
+      <path d="M 290.382969 116.027116 
+L 501.352969 116.027116 
+" clip-path="url(#pbbfdb811e5)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_29">
+      <g>
+       <use xlink:href="#mfe36e799aa" x="290.382969" y="116.027116" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_30">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: end" x="283.382969" y="118.588249" transform="rotate(-0 283.382969 118.588249)">20</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_30">
+      <path d="M 290.382969 98.873545 
+L 501.352969 98.873545 
+" clip-path="url(#pbbfdb811e5)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_31">
+      <g>
+       <use xlink:href="#mfe36e799aa" x="290.382969" y="98.873545" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_31">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: end" x="283.382969" y="101.434677" transform="rotate(-0 283.382969 101.434677)">40</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_32">
+      <path d="M 290.382969 81.719973 
+L 501.352969 81.719973 
+" clip-path="url(#pbbfdb811e5)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_33">
+      <g>
+       <use xlink:href="#mfe36e799aa" x="290.382969" y="81.719973" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_32">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: end" x="283.382969" y="84.281106" transform="rotate(-0 283.382969 84.281106)">60</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_34">
+      <path d="M 290.382969 64.566402 
+L 501.352969 64.566402 
+" clip-path="url(#pbbfdb811e5)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_35">
+      <g>
+       <use xlink:href="#mfe36e799aa" x="290.382969" y="64.566402" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_33">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: end" x="283.382969" y="67.127535" transform="rotate(-0 283.382969 67.127535)">80</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_36">
+      <path d="M 290.382969 47.41283 
+L 501.352969 47.41283 
+" clip-path="url(#pbbfdb811e5)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_37">
+      <g>
+       <use xlink:href="#mfe36e799aa" x="290.382969" y="47.41283" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_34">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: end" x="283.382969" y="49.973963" transform="rotate(-0 283.382969 49.973963)">100</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_38">
+      <path d="M 290.382969 30.259259 
+L 501.352969 30.259259 
+" clip-path="url(#pbbfdb811e5)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_39">
+      <g>
+       <use xlink:href="#mfe36e799aa" x="290.382969" y="30.259259" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_35">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: end" x="283.382969" y="32.820392" transform="rotate(-0 283.382969 32.820392)">120</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_40">
+      <path d="M 290.382969 13.105687 
+L 501.352969 13.105687 
+" clip-path="url(#pbbfdb811e5)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_41">
+      <g>
+       <use xlink:href="#mfe36e799aa" x="290.382969" y="13.105687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_36">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: end" x="283.382969" y="15.66682" transform="rotate(-0 283.382969 15.66682)">140</text>
+     </g>
+    </g>
+    <g id="text_37">
+     <text style="font-size: 8.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif" transform="translate(257.461219 112.571234) rotate(-90)">arisings / demonstrated</text>
+     <text style="font-size: 8.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif" transform="translate(266.280234 99.228891) rotate(-90)">throughput (%)</text>
+    </g>
+   </g>
+   <g id="line2d_42">
+    <path d="M 299.972514 123.110031 
+L 313.671865 118.335826 
+L 327.371216 112.404298 
+L 341.070566 105.389728 
+L 354.769917 97.456912 
+L 368.469267 88.83523 
+L 382.168618 79.782019 
+L 395.867969 70.543144 
+L 409.567319 61.320059 
+L 423.26667 52.250886 
+L 436.966021 43.408607 
+L 450.665371 34.81415 
+L 464.364722 26.458237 
+L 478.064073 18.324624 
+L 491.763423 10.408841 
+" clip-path="url(#pbbfdb811e5)" style="fill: none; stroke: #1f4e79; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_43">
+    <path d="M 290.382969 47.41283 
+L 501.352969 47.41283 
+" clip-path="url(#pbbfdb811e5)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #b03a2e"/>
+   </g>
+   <g id="line2d_44">
+    <path d="M 436.966021 133.180687 
+L 436.966021 13.105687 
+" clip-path="url(#pbbfdb811e5)" style="fill: none; stroke-dasharray: 1.8,1.8; stroke-dashoffset: 0; stroke: #b03a2e; stroke-width: 0.9"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 290.382969 133.180687 
+L 290.382969 13.105687 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 290.382969 133.180687 
+L 501.352969 133.180687 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 355.130547 32.623934 
+Q 384.626191 44.96461 413.193576 56.916911 
+" style="fill: none; stroke: #b03a2e; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 411.442711 54.883571 
+L 413.193576 56.916911 
+L 410.516385 57.097598 
+z
+" style="fill: #b03a2e; stroke: #b03a2e; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 6px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; fill: #b03a2e" transform="translate(308.192125 22.316464)">exceeds demonstrated</text>
+    <text style="font-size: 6px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; fill: #b03a2e" transform="translate(308.192125 28.543902)">throughput 2036</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 356.242152 84.033716 
+Q 371.699992 90.223462 386.223707 96.039158 
+" style="fill: none; stroke: #2e7d32; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 384.47147 94.066428 
+L 386.223707 96.039158 
+L 383.594181 96.257309 
+z
+" style="fill: #2e7d32; stroke: #2e7d32; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 5.9px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; fill: #2e7d32" transform="translate(305.452254 73.888713)">decision window:</text>
+    <text style="font-size: 5.9px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; fill: #2e7d32" transform="translate(305.452254 80.004616)">commissioning lead time</text>
+   </g>
+   <g id="text_40">
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: start" x="290.382969" y="7.105687" transform="rotate(-0 290.382969 7.105687)">2  Recycling throughput and timing</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_16">
+    <path d="M 31.347969 287.150687 
+L 242.317969 287.150687 
+L 242.317969 167.075687 
+L 31.347969 167.075687 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 71.352952 247.433572 
+L 207.156302 247.433572 
+L 207.156302 216.029341 
+L 71.352952 216.029341 
+z
+" clip-path="url(#pb2af634c4b)" style="fill: #c9d1d9"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_14">
+     <g id="line2d_45">
+      <path d="M 31.347969 287.150687 
+L 31.347969 167.075687 
+" clip-path="url(#pb2af634c4b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_46">
+      <g>
+       <use xlink:href="#me037052cc9" x="31.347969" y="287.150687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_41">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle" x="31.347969" y="299.272953" transform="rotate(-0 31.347969 299.272953)">0</text>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_47">
+      <path d="M 69.218924 287.150687 
+L 69.218924 167.075687 
+" clip-path="url(#pb2af634c4b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_48">
+      <g>
+       <use xlink:href="#me037052cc9" x="69.218924" y="287.150687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_42">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle" x="69.218924" y="299.272953" transform="rotate(-0 69.218924 299.272953)">20000</text>
+     </g>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_49">
+      <path d="M 107.089878 287.150687 
+L 107.089878 167.075687 
+" clip-path="url(#pb2af634c4b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_50">
+      <g>
+       <use xlink:href="#me037052cc9" x="107.089878" y="287.150687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_43">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle" x="107.089878" y="299.272953" transform="rotate(-0 107.089878 299.272953)">40000</text>
+     </g>
+    </g>
+    <g id="xtick_17">
+     <g id="line2d_51">
+      <path d="M 144.960833 287.150687 
+L 144.960833 167.075687 
+" clip-path="url(#pb2af634c4b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_52">
+      <g>
+       <use xlink:href="#me037052cc9" x="144.960833" y="287.150687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_44">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle" x="144.960833" y="299.272953" transform="rotate(-0 144.960833 299.272953)">60000</text>
+     </g>
+    </g>
+    <g id="xtick_18">
+     <g id="line2d_53">
+      <path d="M 182.831788 287.150687 
+L 182.831788 167.075687 
+" clip-path="url(#pb2af634c4b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_54">
+      <g>
+       <use xlink:href="#me037052cc9" x="182.831788" y="287.150687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_45">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle" x="182.831788" y="299.272953" transform="rotate(-0 182.831788 299.272953)">80000</text>
+     </g>
+    </g>
+    <g id="xtick_19">
+     <g id="line2d_55">
+      <path d="M 220.702743 287.150687 
+L 220.702743 167.075687 
+" clip-path="url(#pb2af634c4b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_56">
+      <g>
+       <use xlink:href="#me037052cc9" x="220.702743" y="287.150687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_46">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle" x="220.702743" y="299.272953" transform="rotate(-0 220.702743 299.272953)">100000</text>
+     </g>
+    </g>
+    <g id="text_47">
+     <!-- per-period emissions, verification instance (kg CO$_2$e) -->
+     <g transform="translate(45.840469 310.765687)">
+      <text>
+       <tspan x="0" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">p</tspan>
+       <tspan x="4.25" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">e</tspan>
+       <tspan x="8.024002" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">r</tspan>
+       <tspan x="10.854492" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">-</tspan>
+       <tspan x="13.684982" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">p</tspan>
+       <tspan x="17.934982" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">e</tspan>
+       <tspan x="21.708984" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">r</tspan>
+       <tspan x="24.539474" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">i</tspan>
+       <tspan x="26.902466" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">o</tspan>
+       <tspan x="31.152466" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">d</tspan>
+       <tspan x="35.402466" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'"> </tspan>
+       <tspan x="37.527466" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">e</tspan>
+       <tspan x="41.301468" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">m</tspan>
+       <tspan x="47.914474" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">i</tspan>
+       <tspan x="50.277466" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">s</tspan>
+       <tspan x="53.583969" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">s</tspan>
+       <tspan x="56.890472" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">i</tspan>
+       <tspan x="59.253464" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">o</tspan>
+       <tspan x="63.503464" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">n</tspan>
+       <tspan x="67.753464" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">s</tspan>
+       <tspan x="71.059967" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">,</tspan>
+       <tspan x="73.184967" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'"> </tspan>
+       <tspan x="75.309967" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">v</tspan>
+       <tspan x="79.559967" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">e</tspan>
+       <tspan x="83.333969" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">r</tspan>
+       <tspan x="86.164459" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">i</tspan>
+       <tspan x="88.527451" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">f</tspan>
+       <tspan x="91.357941" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">i</tspan>
+       <tspan x="93.720932" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">c</tspan>
+       <tspan x="97.494934" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">a</tspan>
+       <tspan x="101.268936" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">t</tspan>
+       <tspan x="103.631927" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">i</tspan>
+       <tspan x="105.994919" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">o</tspan>
+       <tspan x="110.244919" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">n</tspan>
+       <tspan x="114.494919" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'"> </tspan>
+       <tspan x="116.619919" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">i</tspan>
+       <tspan x="118.98291" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">n</tspan>
+       <tspan x="123.23291" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">s</tspan>
+       <tspan x="126.539413" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">t</tspan>
+       <tspan x="128.902405" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">a</tspan>
+       <tspan x="132.676407" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">n</tspan>
+       <tspan x="136.926407" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">c</tspan>
+       <tspan x="140.700409" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">e</tspan>
+       <tspan x="144.474411" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'"> </tspan>
+       <tspan x="146.599411" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">(</tspan>
+       <tspan x="149.429901" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">k</tspan>
+       <tspan x="153.679901" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">g</tspan>
+       <tspan x="157.929901" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'"> </tspan>
+       <tspan x="160.054901" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">C</tspan>
+       <tspan x="165.724396" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">O</tspan>
+       <tspan x="175.37217" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">e</tspan>
+       <tspan x="179.146172" y="-0.859375" style="font-size: 8.5px; font-family: 'TeX Gyre Termes'">)</tspan>
+       <tspan x="172.000295" y="0.33125" style="font-size: 5.95px; font-family: 'STIXGeneral'">2</tspan>
+      </text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6"/>
+   <g id="patch_18">
+    <path d="M 31.347969 287.150687 
+L 31.347969 167.075687 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 31.347969 287.150687 
+L 242.317969 287.150687 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_57">
+    <defs>
+     <path id="m9e12918908" d="M 0 3.5 
+C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874 
+C 3.131218 1.81853 3.5 0.928211 3.5 0 
+C 3.5 -0.928211 3.131218 -1.81853 2.474874 -2.474874 
+C 1.81853 -3.131218 0.928211 -3.5 0 -3.5 
+C -0.928211 -3.5 -1.81853 -3.131218 -2.474874 -2.474874 
+C -3.131218 -1.81853 -3.5 -0.928211 -3.5 0 
+C -3.5 0.928211 -3.131218 1.81853 -2.474874 2.474874 
+C -1.81853 3.131218 -0.928211 3.5 0 3.5 
+z
+" style="stroke: #2e7d32"/>
+    </defs>
+    <g clip-path="url(#pb2af634c4b)">
+     <use xlink:href="#m9e12918908" x="71.352952" y="231.731457" style="fill: #2e7d32; stroke: #2e7d32"/>
+    </g>
+   </g>
+   <g id="line2d_58">
+    <defs>
+     <path id="m9913a324b2" d="M 0 3.5 
+C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874 
+C 3.131218 1.81853 3.5 0.928211 3.5 0 
+C 3.5 -0.928211 3.131218 -1.81853 2.474874 -2.474874 
+C 1.81853 -3.131218 0.928211 -3.5 0 -3.5 
+C -0.928211 -3.5 -1.81853 -3.131218 -2.474874 -2.474874 
+C -3.131218 -1.81853 -3.5 -0.928211 -3.5 0 
+C -3.5 0.928211 -3.131218 1.81853 -2.474874 2.474874 
+C -1.81853 3.131218 -0.928211 3.5 0 3.5 
+z
+" style="stroke: #b03a2e"/>
+    </defs>
+    <g clip-path="url(#pb2af634c4b)">
+     <use xlink:href="#m9913a324b2" x="207.156302" y="231.731457" style="fill: #b03a2e; stroke: #b03a2e"/>
+    </g>
+   </g>
+   <g id="text_48">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; fill: #2e7d32" transform="translate(66.014655 197.632354)">best</text>
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; fill: #2e7d32" transform="translate(58.779546 204.021841)">21,127 kg</text>
+   </g>
+   <g id="text_49">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; fill: #b03a2e" transform="translate(199.753115 197.632354)">worst</text>
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; fill: #b03a2e" transform="translate(194.582896 204.021841)">92,846 kg</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 6.2px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #2b3440" x="139.254627" y="259.441072" transform="rotate(-0 139.254627 259.441072)">4.4× spread across mandate-compliant configurations</text>
+   </g>
+   <g id="text_51">
+    <text style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #7b8794" x="136.832969" y="284.749187" transform="rotate(-0 136.832969 284.749187)">avoided virgin-mining burden is outside this model's boundary</text>
+   </g>
+   <g id="text_52">
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: start" x="31.347969" y="161.075687" transform="rotate(-0 31.347969 161.075687)">3  Climate and environment</text>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_20">
+    <path d="M 290.382969 287.150687 
+L 501.352969 287.150687 
+L 501.352969 167.075687 
+L 290.382969 167.075687 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 299.972514 287.150687 
+L 363.902817 287.150687 
+L 363.902817 192.806045 
+L 299.972514 192.806045 
+z
+" clip-path="url(#p4ce6e39c7b)" style="fill: #c9d1d9"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 427.83312 287.150687 
+L 491.763423 287.150687 
+L 491.763423 227.113187 
+L 427.83312 227.113187 
+z
+" clip-path="url(#p4ce6e39c7b)" style="fill: #2f6fb5"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 299.972514 227.113187 
+L 363.902817 227.113187 
+L 363.902817 192.806045 
+L 299.972514 192.806045 
+z
+" clip-path="url(#p4ce6e39c7b)" style="fill: #e39a3c"/>
+   </g>
+   <g id="matplotlib.axis_7">
+    <g id="xtick_20">
+     <g id="line2d_59">
+      <g>
+       <use xlink:href="#me037052cc9" x="331.937666" y="287.150687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_53">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif" transform="translate(319.651728 299.272953)">as a raw</text>
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif" transform="translate(316.738447 307.047406)">difference</text>
+     </g>
+    </g>
+    <g id="xtick_21">
+     <g id="line2d_60">
+      <g>
+       <use xlink:href="#me037052cc9" x="459.798272" y="287.150687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_54">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif" transform="translate(447.610772 299.272953)">with the</text>
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif" transform="translate(448.551787 307.047406)">register</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_8">
+    <g id="ytick_15">
+     <g id="line2d_61">
+      <path d="M 290.382969 287.150687 
+L 501.352969 287.150687 
+" clip-path="url(#p4ce6e39c7b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_62">
+      <g>
+       <use xlink:href="#mfe36e799aa" x="290.382969" y="287.150687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_55">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: end" x="283.382969" y="289.71182" transform="rotate(-0 283.382969 289.71182)">0</text>
+     </g>
+    </g>
+    <g id="ytick_16">
+     <g id="line2d_63">
+      <path d="M 290.382969 269.997116 
+L 501.352969 269.997116 
+" clip-path="url(#p4ce6e39c7b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_64">
+      <g>
+       <use xlink:href="#mfe36e799aa" x="290.382969" y="269.997116" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_56">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: end" x="283.382969" y="272.558249" transform="rotate(-0 283.382969 272.558249)">2</text>
+     </g>
+    </g>
+    <g id="ytick_17">
+     <g id="line2d_65">
+      <path d="M 290.382969 252.843545 
+L 501.352969 252.843545 
+" clip-path="url(#p4ce6e39c7b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_66">
+      <g>
+       <use xlink:href="#mfe36e799aa" x="290.382969" y="252.843545" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_57">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: end" x="283.382969" y="255.404677" transform="rotate(-0 283.382969 255.404677)">4</text>
+     </g>
+    </g>
+    <g id="ytick_18">
+     <g id="line2d_67">
+      <path d="M 290.382969 235.689973 
+L 501.352969 235.689973 
+" clip-path="url(#p4ce6e39c7b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_68">
+      <g>
+       <use xlink:href="#mfe36e799aa" x="290.382969" y="235.689973" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_58">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: end" x="283.382969" y="238.251106" transform="rotate(-0 283.382969 238.251106)">6</text>
+     </g>
+    </g>
+    <g id="ytick_19">
+     <g id="line2d_69">
+      <path d="M 290.382969 218.536402 
+L 501.352969 218.536402 
+" clip-path="url(#p4ce6e39c7b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_70">
+      <g>
+       <use xlink:href="#mfe36e799aa" x="290.382969" y="218.536402" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_59">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: end" x="283.382969" y="221.097535" transform="rotate(-0 283.382969 221.097535)">8</text>
+     </g>
+    </g>
+    <g id="ytick_20">
+     <g id="line2d_71">
+      <path d="M 290.382969 201.38283 
+L 501.352969 201.38283 
+" clip-path="url(#p4ce6e39c7b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_72">
+      <g>
+       <use xlink:href="#mfe36e799aa" x="290.382969" y="201.38283" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_60">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: end" x="283.382969" y="203.943963" transform="rotate(-0 283.382969 203.943963)">10</text>
+     </g>
+    </g>
+    <g id="ytick_21">
+     <g id="line2d_73">
+      <path d="M 290.382969 184.229259 
+L 501.352969 184.229259 
+" clip-path="url(#p4ce6e39c7b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_74">
+      <g>
+       <use xlink:href="#mfe36e799aa" x="290.382969" y="184.229259" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_61">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: end" x="283.382969" y="186.790392" transform="rotate(-0 283.382969 186.790392)">12</text>
+     </g>
+    </g>
+    <g id="ytick_22">
+     <g id="line2d_75">
+      <path d="M 290.382969 167.075687 
+L 501.352969 167.075687 
+" clip-path="url(#p4ce6e39c7b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.25; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_76">
+      <g>
+       <use xlink:href="#mfe36e799aa" x="290.382969" y="167.075687" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_62">
+      <text style="font-size: 7.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: end" x="283.382969" y="169.63682" transform="rotate(-0 283.382969 169.63682)">14</text>
+     </g>
+    </g>
+    <g id="text_63">
+     <text style="font-size: 8.5px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle" x="270.038203" y="227.113187" transform="rotate(-90 270.038203 227.113187)">arc activations reported</text>
+    </g>
+   </g>
+   <g id="patch_24">
+    <path d="M 290.382969 287.150687 
+L 290.382969 167.075687 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 290.382969 287.150687 
+L 501.352969 287.150687 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_64">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; fill: #7a5a10" transform="translate(312.356572 203.862866)">4 R5-consistent</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; fill: #7a5a10" transform="translate(305.690947 209.959616)">(cause unconfirmed)</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 6.2px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #2b3440" x="331.937666" y="257.989616" transform="rotate(-0 331.937666 257.989616)">7 genuine</text>
+   </g>
+   <g id="text_66">
+    <text style="font-size: 6.2px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #ffffff" x="459.798272" y="257.989616" transform="rotate(-0 459.798272 257.989616)">7 genuine</text>
+   </g>
+   <g id="text_67">
+    <text style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; fill: #7b8794" transform="translate(420.783431 179.527969)">63,715 t of second-life material</text>
+    <text style="font-style: italic; font-size: 5.9px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; fill: #7b8794" transform="translate(415.21715 185.584872)">could be misread as new capacity</text>
+   </g>
+   <g id="text_68">
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: start" x="290.382969" y="161.075687" transform="rotate(-0 290.382969 161.075687)">4  Regulatory governance</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p77b9487dd7">
+   <rect x="31.347969" y="13.105687" width="210.97" height="120.075"/>
+  </clipPath>
+  <clipPath id="pbbfdb811e5">
+   <rect x="290.382969" y="13.105687" width="210.97" height="120.075"/>
+  </clipPath>
+  <clipPath id="pb2af634c4b">
+   <rect x="31.347969" y="167.075687" width="210.97" height="120.075"/>
+  </clipPath>
+  <clipPath id="p4ce6e39c7b">
+   <rect x="290.382969" y="167.075687" width="210.97" height="120.075"/>
+  </clipPath>
+ </defs>
+</svg>

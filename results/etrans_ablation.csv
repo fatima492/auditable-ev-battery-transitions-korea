@@ -1,0 +1,4 @@
+setting,etrans_factor,reference_configs,reference_ghg,reference_attainment,greedy_attainment,ordering_preserved
+excluded,0.0,h1e2|m1|n1w2 ; h1e1+h2e2|m1+m2|n1w2 ; h1e2+h2e1|m1+m2|n1w2+n2w1 ; h2e2|m1|n1w2,182770.0,0.5805003870258935,0.3967826973102035,True
+central (EF/tariff),0.7066666666666667,h1e2|m1|n1w2 ; h1e1+h2e2|m1+m2|n1w2 ; h1e2+h2e1|m1+m2|n1w2+n2w1 ; h2e2|m1|n1w2,186537.1160977778,0.5800931278792445,0.39709112893414655,True
+2x central,1.4133333333333333,h1e2|m1|n1w2 ; h1e1+h2e2|m1+m2|n1w2 ; h1e2+h2e1|m1+m2|n1w2+n2w1 ; h2e2|m1|n1w2,190304.23219555555,0.5796512653675547,0.3973656887539502,True

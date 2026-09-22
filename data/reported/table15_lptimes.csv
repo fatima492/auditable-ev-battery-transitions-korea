@@ -1,0 +1,5 @@
+instance,KHMO,NQXY,variables,constraints,solve_ms
+Instance of Sec. 6,"2, 2, 2, 1","2, 2, 2, 1",38,26,2.13
+Mid-scale projection,"10, 6, 3, 2","3, 4, 3, 3",357,105,5.77
+Regional projection,"20, 12, 6, 3","5, 8, 3, 4",1328,227,18.39
+Large projection,"40, 24, 12, 5","10, 16, 4, 5",6652,572,127.26

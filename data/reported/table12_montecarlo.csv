@@ -1,0 +1,4 @@
+quantity,mean,ci_low,ci_high
+reference,0.6499,0.6463,0.6536
+greedy,0.5236,0.5202,0.5267
+difference,0.1264,0.1216,0.1309

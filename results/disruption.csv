@@ -1,0 +1,6 @@
+scenario,reference_attainment,greedy_attainment,reference_regret,greedy_regret,mandate_feasible
+"D1 forced BRP deactivation (n1, t3)",,,,,False
+"D2 demand shock +30% (t3,t4)",0.5848660400832996,0.3606591216619639,-0.004772912204055069,0.036432007272182654,True
+"D3 demand shock +50% (t3,t4)",0.58357095995385,0.35936404153251433,-0.0034778320746055025,0.03772708740163222,True
+D4 supply shock -25% at t3,0.5972768729246595,0.4060985720752787,-0.017183745045414978,-0.009007443141132165,True
+D5 supply shock +25% at t3,,,,,False

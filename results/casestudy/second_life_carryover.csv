@@ -1,0 +1,4 @@
+node,site,T1_in,T1_out,T1_stock,T2_in,T2_out,closing_stock,T2_out_minus_T1_stock
+o2,Busan,600.0,0.0,600.0,0.0,600.0,0.0,0.0
+o3,Daejeon,35292.0,0.0,35292.0,4200.0,35293.0,4199.0,1.0
+o4,Daegu,27822.0,0.0,27822.0,9025.0,27822.0,9025.0,0.0

@@ -1,0 +1,17 @@
+E6 FAITHFULNESS CHECK OF THE EMBEDDED FLOW PROGRAMME
+========================================================================
+Question: is the published solution a feasible point of the
+constraint system of Eq. (8), given the structure it implies?
+Tolerance: 1.5 t (the export is rounded to whole tonnes).
+
+C2 conservation: 9/10 satisfied
+    VIOLATION  m5 [T2] lhs=11,262 rhs=11,281 residual=-19 t
+C3 R5 gate: 4/4 satisfied
+C4 recovery: 2/2 satisfied
+
+OVERALL: 15/16 constraints satisfied
+
+At least one published flow is not admitted by the constraint
+system. Inspect the violations above before relying on the
+relaxation: either a constraint is mis-specified, or the export
+carries a defect the reconciliation has not caught.

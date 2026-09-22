@@ -1,0 +1,29 @@
+TRANSITION REGISTER SUMMARY  (T1 -> T2)
+========================================================================
+  arc entries      : 47
+  facility entries : 6 (structural changes only)
+
+  Arc changes by class -- the classification a raw diff cannot make:
+    ELIGIBILITY  activated= 4  deactivated= 0  retained= 0
+    FLOW         activated= 0  deactivated= 0  retained=29
+    ROUTING      activated= 2  deactivated= 6  retained= 0
+    STRUCTURAL   activated= 5  deactivated= 1  retained= 0
+
+  Arcs with identical flow in both periods: 4
+    n2->g1(Li)                  101 t
+    n2->g2(Li)                  127 t
+    n4->g3(Li)                  158 t
+    n4->g3(Ni)                  569 t
+    -> minerals: {'Li': 3, 'Ni': 1}
+    Constant delivery across periods while every other mineral arc
+    moves is the signature of a binding mineral-demand constraint,
+    not of an inert part of the network.
+
+  ELIGIBILITY transitions (R5 gate, misread as openings by a raw diff): 4
+    o2->n3                        0 ->      600 t
+    o3->n2                        0 ->   34,348 t
+    o3->n3                        0 ->      945 t
+    o4->n4                        0 ->   27,822 t
+
+  Total |flow change| across all arcs: 269,407 t
+  (stage-counted; a tonne crossing four tiers is counted four times)

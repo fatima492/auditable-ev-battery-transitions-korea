@@ -1,0 +1,1117 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="470.88pt" height="293.76pt" viewBox="0 0 470.88 293.76" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-09-22T02:45:30.769284</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 293.76 
+L 470.88 293.76 
+L 470.88 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 52.56 175.32 
+L 415.44 175.32 
+Q 421.92 175.32 421.92 168.84 
+L 421.92 102.6 
+Q 421.92 96.12 415.44 96.12 
+L 52.56 96.12 
+Q 46.08 96.12 46.08 102.6 
+L 46.08 168.84 
+Q 46.08 175.32 52.56 175.32 
+z
+" clip-path="url(#pd05aab0585)" style="fill: #faf7fd; stroke-dasharray: 4.8,3; stroke-dashoffset: 0; stroke: #6a4c9c; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 17.28 151.56 
+L 17.28 275.76 
+L 44.64 275.76 
+" clip-path="url(#pd05aab0585)" style="fill: none; stroke-dasharray: 3.9,2.6; stroke-dashoffset: 0; stroke: #c07a12; stroke-width: 1.3"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 410.4 275.76 
+L 439.92 275.76 
+L 439.92 66.96 
+L 421.92 66.96 
+" clip-path="url(#pd05aab0585)" style="fill: none; stroke: #5b6b7a; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 61.92 37.8 
+L 404.64 37.8 
+Q 410.4 37.8 410.4 32.04 
+L 410.4 11.88 
+Q 410.4 6.12 404.64 6.12 
+L 61.92 6.12 
+Q 56.16 6.12 56.16 11.88 
+L 56.16 32.04 
+Q 56.16 37.8 61.92 37.8 
+z
+" clip-path="url(#pd05aab0585)" style="fill: #eaf2fb; stroke: #2f6fb5; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 230.72184 38.16 
+L 230.72184 42.48 
+L 227.466 42.48 
+L 233.28 46.8 
+L 239.094 42.48 
+L 235.83816 42.48 
+L 235.83816 38.16 
+z
+" clip-path="url(#pd05aab0585)" style="fill: #5b6b7a"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 61.92 86.76 
+L 404.64 86.76 
+Q 410.4 86.76 410.4 81 
+L 410.4 52.92 
+Q 410.4 47.16 404.64 47.16 
+L 61.92 47.16 
+Q 56.16 47.16 56.16 52.92 
+L 56.16 81 
+Q 56.16 86.76 61.92 86.76 
+z
+" clip-path="url(#pd05aab0585)" style="fill: #e3edf9; stroke: #2f6fb5; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 230.72184 87.12 
+L 230.72184 91.44 
+L 227.466 91.44 
+L 233.28 95.76 
+L 239.094 91.44 
+L 235.83816 91.44 
+L 235.83816 87.12 
+z
+" clip-path="url(#pd05aab0585)" style="fill: #5b6b7a"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 56.88 169.92 
+L 131.76 169.92 
+Q 136.8 169.92 136.8 164.88 
+L 136.8 114.84 
+Q 136.8 109.8 131.76 109.8 
+L 56.88 109.8 
+Q 51.84 109.8 51.84 114.84 
+L 51.84 164.88 
+Q 51.84 169.92 56.88 169.92 
+z
+" clip-path="url(#pd05aab0585)" style="fill: #efe9f8; stroke: #6a4c9c; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 92.0232 169.92 
+L 92.0232 177.3 
+L 89.1 177.3 
+L 94.32 184.68 
+L 99.54 177.3 
+L 96.6168 177.3 
+L 96.6168 169.92 
+z
+" clip-path="url(#pd05aab0585)" style="fill: #6a4c9c"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 149.04 169.92 
+L 223.92 169.92 
+Q 228.96 169.92 228.96 164.88 
+L 228.96 114.84 
+Q 228.96 109.8 223.92 109.8 
+L 149.04 109.8 
+Q 144 109.8 144 114.84 
+L 144 164.88 
+Q 144 169.92 149.04 169.92 
+z
+" clip-path="url(#pd05aab0585)" style="fill: #e3f0f5; stroke: #3d8ca3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 184.1832 169.92 
+L 184.1832 177.3 
+L 181.26 177.3 
+L 186.48 184.68 
+L 191.7 177.3 
+L 188.7768 177.3 
+L 188.7768 169.92 
+z
+" clip-path="url(#pd05aab0585)" style="fill: #3d8ca3"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 241.2 169.92 
+L 316.08 169.92 
+Q 321.12 169.92 321.12 164.88 
+L 321.12 114.84 
+Q 321.12 109.8 316.08 109.8 
+L 241.2 109.8 
+Q 236.16 109.8 236.16 114.84 
+L 236.16 164.88 
+Q 236.16 169.92 241.2 169.92 
+z
+" clip-path="url(#pd05aab0585)" style="fill: #e6f3ea; stroke: #1f6b45; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 276.3432 169.92 
+L 276.3432 177.3 
+L 273.42 177.3 
+L 278.64 184.68 
+L 283.86 177.3 
+L 280.9368 177.3 
+L 280.9368 169.92 
+z
+" clip-path="url(#pd05aab0585)" style="fill: #1f6b45"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 333.36 169.92 
+L 408.24 169.92 
+Q 413.28 169.92 413.28 164.88 
+L 413.28 114.84 
+Q 413.28 109.8 408.24 109.8 
+L 333.36 109.8 
+Q 328.32 109.8 328.32 114.84 
+L 328.32 164.88 
+Q 328.32 169.92 333.36 169.92 
+z
+" clip-path="url(#pd05aab0585)" style="fill: #fcf1de; stroke: #c07a12; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 368.5032 169.92 
+L 368.5032 177.3 
+L 365.58 177.3 
+L 370.8 184.68 
+L 376.02 177.3 
+L 373.0968 177.3 
+L 373.0968 169.92 
+z
+" clip-path="url(#pd05aab0585)" style="fill: #c07a12"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 61.92 218.52 
+L 404.64 218.52 
+Q 410.4 218.52 410.4 212.76 
+L 410.4 190.44 
+Q 410.4 184.68 404.64 184.68 
+L 61.92 184.68 
+Q 56.16 184.68 56.16 190.44 
+L 56.16 212.76 
+Q 56.16 218.52 61.92 218.52 
+z
+" clip-path="url(#pd05aab0585)" style="fill: #eaf5ee; stroke: #1f6b45; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 230.72184 218.88 
+L 230.72184 223.2 
+L 227.466 223.2 
+L 233.28 227.52 
+L 239.094 223.2 
+L 235.83816 223.2 
+L 235.83816 218.88 
+z
+" clip-path="url(#pd05aab0585)" style="fill: #5b6b7a"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 61.92 253.08 
+L 404.64 253.08 
+Q 410.4 253.08 410.4 247.32 
+L 410.4 233.64 
+Q 410.4 227.88 404.64 227.88 
+L 61.92 227.88 
+Q 56.16 227.88 56.16 233.64 
+L 56.16 247.32 
+Q 56.16 253.08 61.92 253.08 
+z
+" clip-path="url(#pd05aab0585)" style="fill: #fdf3e3; stroke: #c07a12; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 230.72184 253.44 
+L 230.72184 257.94 
+L 227.466 257.94 
+L 233.28 262.44 
+L 239.094 257.94 
+L 235.83816 257.94 
+L 235.83816 253.44 
+z
+" clip-path="url(#pd05aab0585)" style="fill: #5b6b7a"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 61.92 288.72 
+L 404.64 288.72 
+Q 410.4 288.72 410.4 282.96 
+L 410.4 268.56 
+Q 410.4 262.8 404.64 262.8 
+L 61.92 262.8 
+Q 56.16 262.8 56.16 268.56 
+L 56.16 282.96 
+Q 56.16 288.72 61.92 288.72 
+z
+" clip-path="url(#pd05aab0585)" style="fill: #fdecee; stroke: #b32235; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 94.32 148.68 
+C 98.711763 148.68 102.924243 146.935134 106.029688 143.829688 
+C 109.135134 140.724243 110.88 136.511763 110.88 132.12 
+C 110.88 127.728237 109.135134 123.515757 106.029688 120.410312 
+C 102.924243 117.304866 98.711763 115.56 94.32 115.56 
+C 89.928237 115.56 85.715757 117.304866 82.610312 120.410312 
+C 79.504866 123.515757 77.76 127.728237 77.76 132.12 
+C 77.76 136.511763 79.504866 140.724243 82.610312 143.829688 
+C 85.715757 146.935134 89.928237 148.68 94.32 148.68 
+z
+" clip-path="url(#pd05aab0585)" style="fill: #ffffff; opacity: 0.9"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 186.48 148.68 
+C 190.871763 148.68 195.084243 146.935134 198.189688 143.829688 
+C 201.295134 140.724243 203.04 136.511763 203.04 132.12 
+C 203.04 127.728237 201.295134 123.515757 198.189688 120.410312 
+C 195.084243 117.304866 190.871763 115.56 186.48 115.56 
+C 182.088237 115.56 177.875757 117.304866 174.770312 120.410312 
+C 171.664866 123.515757 169.92 127.728237 169.92 132.12 
+C 169.92 136.511763 171.664866 140.724243 174.770312 143.829688 
+C 177.875757 146.935134 182.088237 148.68 186.48 148.68 
+z
+" clip-path="url(#pd05aab0585)" style="fill: #ffffff; opacity: 0.9"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 278.64 148.68 
+C 283.031763 148.68 287.244243 146.935134 290.349688 143.829688 
+C 293.455134 140.724243 295.2 136.511763 295.2 132.12 
+C 295.2 127.728237 293.455134 123.515757 290.349688 120.410312 
+C 287.244243 117.304866 283.031763 115.56 278.64 115.56 
+C 274.248237 115.56 270.035757 117.304866 266.930312 120.410312 
+C 263.824866 123.515757 262.08 127.728237 262.08 132.12 
+C 262.08 136.511763 263.824866 140.724243 266.930312 143.829688 
+C 270.035757 146.935134 274.248237 148.68 278.64 148.68 
+z
+" clip-path="url(#pd05aab0585)" style="fill: #ffffff; opacity: 0.9"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 370.8 148.68 
+C 375.191763 148.68 379.404243 146.935134 382.509688 143.829688 
+C 385.615134 140.724243 387.36 136.511763 387.36 132.12 
+C 387.36 127.728237 385.615134 123.515757 382.509688 120.410312 
+C 379.404243 117.304866 375.191763 115.56 370.8 115.56 
+C 366.408237 115.56 362.195757 117.304866 359.090312 120.410312 
+C 355.984866 123.515757 354.24 127.728237 354.24 132.12 
+C 354.24 136.511763 355.984866 140.724243 359.090312 143.829688 
+C 362.195757 146.935134 366.408237 148.68 370.8 148.68 
+z
+" clip-path="url(#pd05aab0585)" style="fill: #ffffff; opacity: 0.9"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 10.08 151.2 
+L 24.48 151.2 
+Q 29.52 151.2 29.52 146.16 
+L 29.52 125.28 
+Q 29.52 120.24 24.48 120.24 
+L 10.08 120.24 
+Q 5.04 120.24 5.04 125.28 
+L 5.04 146.16 
+Q 5.04 151.2 10.08 151.2 
+z
+" clip-path="url(#pd05aab0585)" style="fill: #fdf4e4; stroke: #c07a12; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 30.24 135.72 
+Q 35.321221 135.72 40.402441 135.72 
+" clip-path="url(#pd05aab0585)" style="fill: none; stroke-dasharray: 3.9,2.6; stroke-dashoffset: 0; stroke: #c07a12; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 39.162129 135.72 
+Q 42.261064 135.72 43.906556 135.72 
+" clip-path="url(#pd05aab0585)" style="fill: none; stroke: #c07a12; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 39.906556 133.72 
+L 43.906556 135.72 
+L 39.906556 137.72 
+z
+" clip-path="url(#pd05aab0585)" style="fill: #c07a12; stroke: #c07a12; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 45.919688 275.76 
+Q 49.678073 275.76 51.983013 275.76 
+" clip-path="url(#pd05aab0585)" style="fill: none; stroke: #c07a12; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 47.983013 273.76 
+L 51.983013 275.76 
+L 47.983013 277.76 
+z
+" clip-path="url(#pd05aab0585)" style="fill: #c07a12; stroke: #c07a12; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 421.357412 66.96 
+Q 417.058682 66.96 414.325199 66.96 
+" clip-path="url(#pd05aab0585)" style="fill: none; stroke: #5b6b7a; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 418.725199 69.16 
+L 414.325199 66.96 
+L 418.725199 64.76 
+z
+" clip-path="url(#pd05aab0585)" style="fill: #5b6b7a; stroke: #5b6b7a; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="FillBetweenPolyCollection_1">
+    <defs>
+     <path id="m9e320f6c6d" d="M 345.6 -262.999962 
+L 345.6 -262.8 
+L 345.866218 -262.8 
+L 346.132437 -262.8 
+L 346.398655 -262.8 
+L 346.664874 -262.8 
+L 346.931092 -262.8 
+L 347.197311 -262.8 
+L 347.463529 -262.8 
+L 347.729748 -262.8 
+L 347.995966 -262.8 
+L 348.262185 -262.8 
+L 348.528403 -262.8 
+L 348.794622 -262.8 
+L 349.06084 -262.8 
+L 349.327059 -262.8 
+L 349.593277 -262.8 
+L 349.859496 -262.8 
+L 350.125714 -262.8 
+L 350.391933 -262.8 
+L 350.658151 -262.8 
+L 350.92437 -262.8 
+L 351.190588 -262.8 
+L 351.456807 -262.8 
+L 351.723025 -262.8 
+L 351.989244 -262.8 
+L 352.255462 -262.8 
+L 352.521681 -262.8 
+L 352.787899 -262.8 
+L 353.054118 -262.8 
+L 353.320336 -262.8 
+L 353.586555 -262.8 
+L 353.852773 -262.8 
+L 354.118992 -262.8 
+L 354.38521 -262.8 
+L 354.651429 -262.8 
+L 354.917647 -262.8 
+L 355.183866 -262.8 
+L 355.450084 -262.8 
+L 355.716303 -262.8 
+L 355.982521 -262.8 
+L 356.248739 -262.8 
+L 356.514958 -262.8 
+L 356.781176 -262.8 
+L 357.047395 -262.8 
+L 357.313613 -262.8 
+L 357.579832 -262.8 
+L 357.84605 -262.8 
+L 358.112269 -262.8 
+L 358.378487 -262.8 
+L 358.644706 -262.8 
+L 358.910924 -262.8 
+L 359.177143 -262.8 
+L 359.443361 -262.8 
+L 359.70958 -262.8 
+L 359.975798 -262.8 
+L 360.242017 -262.8 
+L 360.508235 -262.8 
+L 360.774454 -262.8 
+L 361.040672 -262.8 
+L 361.306891 -262.8 
+L 361.573109 -262.8 
+L 361.839328 -262.8 
+L 362.105546 -262.8 
+L 362.371765 -262.8 
+L 362.637983 -262.8 
+L 362.904202 -262.8 
+L 363.17042 -262.8 
+L 363.436639 -262.8 
+L 363.702857 -262.8 
+L 363.969076 -262.8 
+L 364.235294 -262.8 
+L 364.501513 -262.8 
+L 364.767731 -262.8 
+L 365.03395 -262.8 
+L 365.300168 -262.8 
+L 365.566387 -262.8 
+L 365.832605 -262.8 
+L 366.098824 -262.8 
+L 366.365042 -262.8 
+L 366.631261 -262.8 
+L 366.897479 -262.8 
+L 367.163697 -262.8 
+L 367.429916 -262.8 
+L 367.696134 -262.8 
+L 367.962353 -262.8 
+L 368.228571 -262.8 
+L 368.49479 -262.8 
+L 368.761008 -262.8 
+L 369.027227 -262.8 
+L 369.293445 -262.8 
+L 369.559664 -262.8 
+L 369.825882 -262.8 
+L 370.092101 -262.8 
+L 370.358319 -262.8 
+L 370.624538 -262.8 
+L 370.890756 -262.8 
+L 371.156975 -262.8 
+L 371.423193 -262.8 
+L 371.689412 -262.8 
+L 371.95563 -262.8 
+L 372.221849 -262.8 
+L 372.488067 -262.8 
+L 372.754286 -262.8 
+L 373.020504 -262.8 
+L 373.286723 -262.8 
+L 373.552941 -262.8 
+L 373.81916 -262.8 
+L 374.085378 -262.8 
+L 374.351597 -262.8 
+L 374.617815 -262.8 
+L 374.884034 -262.8 
+L 375.150252 -262.8 
+L 375.416471 -262.8 
+L 375.682689 -262.8 
+L 375.948908 -262.8 
+L 376.215126 -262.8 
+L 376.481345 -262.8 
+L 376.747563 -262.8 
+L 377.013782 -262.8 
+L 377.28 -262.8 
+L 377.28 -262.999962 
+L 377.28 -262.999962 
+L 377.013782 -263.03232 
+L 376.747563 -263.069229 
+L 376.481345 -263.11121 
+L 376.215126 -263.158824 
+L 375.948908 -263.212672 
+L 375.682689 -263.273395 
+L 375.416471 -263.341675 
+L 375.150252 -263.41823 
+L 374.884034 -263.503813 
+L 374.617815 -263.599209 
+L 374.351597 -263.705231 
+L 374.085378 -263.822714 
+L 373.81916 -263.952511 
+L 373.552941 -264.095483 
+L 373.286723 -264.252495 
+L 373.020504 -264.424401 
+L 372.754286 -264.61204 
+L 372.488067 -264.816222 
+L 372.221849 -265.037715 
+L 371.95563 -265.277235 
+L 371.689412 -265.53543 
+L 371.423193 -265.812867 
+L 371.156975 -266.110017 
+L 370.890756 -266.427241 
+L 370.624538 -266.764774 
+L 370.358319 -267.122714 
+L 370.092101 -267.501003 
+L 369.825882 -267.899416 
+L 369.559664 -268.317551 
+L 369.293445 -268.754813 
+L 369.027227 -269.210412 
+L 368.761008 -269.683346 
+L 368.49479 -270.172406 
+L 368.228571 -270.676165 
+L 367.962353 -271.192983 
+L 367.696134 -271.721005 
+L 367.429916 -272.258171 
+L 367.163697 -272.802223 
+L 366.897479 -273.350712 
+L 366.631261 -273.901023 
+L 366.365042 -274.450381 
+L 366.098824 -274.995883 
+L 365.832605 -275.534511 
+L 365.566387 -276.063167 
+L 365.300168 -276.578697 
+L 365.03395 -277.077921 
+L 364.767731 -277.557669 
+L 364.501513 -278.014809 
+L 364.235294 -278.446283 
+L 363.969076 -278.84914 
+L 363.702857 -279.220573 
+L 363.436639 -279.557947 
+L 363.17042 -279.858829 
+L 362.904202 -280.121025 
+L 362.637983 -280.342597 
+L 362.371765 -280.521894 
+L 362.105546 -280.657568 
+L 361.839328 -280.748594 
+L 361.573109 -280.794281 
+L 361.306891 -280.794281 
+L 361.040672 -280.748594 
+L 360.774454 -280.657568 
+L 360.508235 -280.521894 
+L 360.242017 -280.342597 
+L 359.975798 -280.121025 
+L 359.70958 -279.858829 
+L 359.443361 -279.557947 
+L 359.177143 -279.220573 
+L 358.910924 -278.84914 
+L 358.644706 -278.446283 
+L 358.378487 -278.014809 
+L 358.112269 -277.557669 
+L 357.84605 -277.077921 
+L 357.579832 -276.578697 
+L 357.313613 -276.063167 
+L 357.047395 -275.534511 
+L 356.781176 -274.995883 
+L 356.514958 -274.450381 
+L 356.248739 -273.901023 
+L 355.982521 -273.350712 
+L 355.716303 -272.802223 
+L 355.450084 -272.258171 
+L 355.183866 -271.721005 
+L 354.917647 -271.192983 
+L 354.651429 -270.676165 
+L 354.38521 -270.172406 
+L 354.118992 -269.683346 
+L 353.852773 -269.210412 
+L 353.586555 -268.754813 
+L 353.320336 -268.317551 
+L 353.054118 -267.899416 
+L 352.787899 -267.501003 
+L 352.521681 -267.122714 
+L 352.255462 -266.764774 
+L 351.989244 -266.427241 
+L 351.723025 -266.110017 
+L 351.456807 -265.812867 
+L 351.190588 -265.53543 
+L 350.92437 -265.277235 
+L 350.658151 -265.037715 
+L 350.391933 -264.816222 
+L 350.125714 -264.61204 
+L 349.859496 -264.424401 
+L 349.593277 -264.252495 
+L 349.327059 -264.095483 
+L 349.06084 -263.952511 
+L 348.794622 -263.822714 
+L 348.528403 -263.705231 
+L 348.262185 -263.599209 
+L 347.995966 -263.503813 
+L 347.729748 -263.41823 
+L 347.463529 -263.341675 
+L 347.197311 -263.273395 
+L 346.931092 -263.212672 
+L 346.664874 -263.158824 
+L 346.398655 -263.11121 
+L 346.132437 -263.069229 
+L 345.866218 -263.03232 
+L 345.6 -262.999962 
+z
+"/>
+    </defs>
+    <g clip-path="url(#pd05aab0585)">
+     <use xlink:href="#m9e320f6c6d" x="0" y="293.76" style="fill: #2f6fb5; fill-opacity: 0.16"/>
+    </g>
+   </g>
+   <g id="text_1">
+    <!-- Forecast $\hat{B}_t$ and fuzzy parameter draw $\theta_t$ -->
+    <g style="fill: #1f2d3d" transform="translate(157.422 25.391)">
+     <text>
+      <tspan x="0" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">F</tspan>
+      <tspan x="5.221176" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">o</tspan>
+      <tspan x="9.916473" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">r</tspan>
+      <tspan x="13.043549" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">e</tspan>
+      <tspan x="17.212982" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">c</tspan>
+      <tspan x="21.382416" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">a</tspan>
+      <tspan x="25.551849" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">s</tspan>
+      <tspan x="29.204788" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">t</tspan>
+      <tspan x="31.815369" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d"> </tspan>
+      <tspan x="42.251298" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d"> </tspan>
+      <tspan x="44.598954" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">a</tspan>
+      <tspan x="48.768388" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">n</tspan>
+      <tspan x="53.463685" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">d</tspan>
+      <tspan x="58.158982" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d"> </tspan>
+      <tspan x="60.506638" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">f</tspan>
+      <tspan x="63.633714" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">u</tspan>
+      <tspan x="68.329011" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">z</tspan>
+      <tspan x="72.498445" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">z</tspan>
+      <tspan x="76.667878" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">y</tspan>
+      <tspan x="81.363175" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d"> </tspan>
+      <tspan x="83.710832" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">p</tspan>
+      <tspan x="88.406129" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">a</tspan>
+      <tspan x="92.575562" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">r</tspan>
+      <tspan x="95.702638" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">a</tspan>
+      <tspan x="99.872071" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">m</tspan>
+      <tspan x="107.177964" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">e</tspan>
+      <tspan x="111.347398" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">t</tspan>
+      <tspan x="113.957978" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">e</tspan>
+      <tspan x="118.127412" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">r</tspan>
+      <tspan x="121.254487" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d"> </tspan>
+      <tspan x="123.602143" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">d</tspan>
+      <tspan x="128.29744" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">r</tspan>
+      <tspan x="131.424516" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">a</tspan>
+      <tspan x="135.593949" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">w</tspan>
+      <tspan x="142.373979" y="-0.45" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d"> </tspan>
+      <tspan x="40.220055" y="-2.9375" style="font-size: 9.4px; font-family: 'STIXGeneral'; fill: #1f2d3d">̂</tspan>
+      <tspan x="34.163025" y="-0.45" style="font-style: italic; font-size: 9.4px; font-family: 'STIXGeneral'; fill: #1f2d3d">B</tspan>
+      <tspan x="144.721635" y="-0.45" style="font-style: italic; font-size: 9.4px; font-family: 'STIXGeneral'; fill: #1f2d3d">θ</tspan>
+      <tspan x="40.03005" y="0.740625" style="font-style: italic; font-size: 6.58px; font-family: 'STIXGeneral'; fill: #1f2d3d">t</tspan>
+      <tspan x="149.221635" y="0.740625" style="font-style: italic; font-size: 6.58px; font-family: 'STIXGeneral'; fill: #1f2d3d">t</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="line2d_3">
+    <path d="M 345.6 30.760038 
+L 345.866218 30.72768 
+L 346.132437 30.690771 
+L 346.398655 30.64879 
+L 346.664874 30.601176 
+L 346.931092 30.547328 
+L 347.197311 30.486605 
+L 347.463529 30.418325 
+L 347.729748 30.34177 
+L 347.995966 30.256187 
+L 348.262185 30.160791 
+L 348.528403 30.054769 
+L 348.794622 29.937286 
+L 349.06084 29.807489 
+L 349.327059 29.664517 
+L 349.593277 29.507505 
+L 349.859496 29.335599 
+L 350.125714 29.14796 
+L 350.391933 28.943778 
+L 350.658151 28.722285 
+L 350.92437 28.482765 
+L 351.190588 28.22457 
+L 351.456807 27.947133 
+L 351.723025 27.649983 
+L 351.989244 27.332759 
+L 352.255462 26.995226 
+L 352.521681 26.637286 
+L 352.787899 26.258997 
+L 353.054118 25.860584 
+L 353.320336 25.442449 
+L 353.586555 25.005187 
+L 353.852773 24.549588 
+L 354.118992 24.076654 
+L 354.38521 23.587594 
+L 354.651429 23.083835 
+L 354.917647 22.567017 
+L 355.183866 22.038995 
+L 355.450084 21.501829 
+L 355.716303 20.957777 
+L 355.982521 20.409288 
+L 356.248739 19.858977 
+L 356.514958 19.309619 
+L 356.781176 18.764117 
+L 357.047395 18.225489 
+L 357.313613 17.696833 
+L 357.579832 17.181303 
+L 357.84605 16.682079 
+L 358.112269 16.202331 
+L 358.378487 15.745191 
+L 358.644706 15.313717 
+L 358.910924 14.91086 
+L 359.177143 14.539427 
+L 359.443361 14.202053 
+L 359.70958 13.901171 
+L 359.975798 13.638975 
+L 360.242017 13.417403 
+L 360.508235 13.238106 
+L 360.774454 13.102432 
+L 361.040672 13.011406 
+L 361.306891 12.965719 
+L 361.573109 12.965719 
+L 361.839328 13.011406 
+L 362.105546 13.102432 
+L 362.371765 13.238106 
+L 362.637983 13.417403 
+L 362.904202 13.638975 
+L 363.17042 13.901171 
+L 363.436639 14.202053 
+L 363.702857 14.539427 
+L 363.969076 14.91086 
+L 364.235294 15.313717 
+L 364.501513 15.745191 
+L 364.767731 16.202331 
+L 365.03395 16.682079 
+L 365.300168 17.181303 
+L 365.566387 17.696833 
+L 365.832605 18.225489 
+L 366.098824 18.764117 
+L 366.365042 19.309619 
+L 366.631261 19.858977 
+L 366.897479 20.409288 
+L 367.163697 20.957777 
+L 367.429916 21.501829 
+L 367.696134 22.038995 
+L 367.962353 22.567017 
+L 368.228571 23.083835 
+L 368.49479 23.587594 
+L 368.761008 24.076654 
+L 369.027227 24.549588 
+L 369.293445 25.005187 
+L 369.559664 25.442449 
+L 369.825882 25.860584 
+L 370.092101 26.258997 
+L 370.358319 26.637286 
+L 370.624538 26.995226 
+L 370.890756 27.332759 
+L 371.156975 27.649983 
+L 371.423193 27.947133 
+L 371.689412 28.22457 
+L 371.95563 28.482765 
+L 372.221849 28.722285 
+L 372.488067 28.943778 
+L 372.754286 29.14796 
+L 373.020504 29.335599 
+L 373.286723 29.507505 
+L 373.552941 29.664517 
+L 373.81916 29.807489 
+L 374.085378 29.937286 
+L 374.351597 30.054769 
+L 374.617815 30.160791 
+L 374.884034 30.256187 
+L 375.150252 30.34177 
+L 375.416471 30.418325 
+L 375.682689 30.486605 
+L 375.948908 30.547328 
+L 376.215126 30.601176 
+L 376.481345 30.64879 
+L 376.747563 30.690771 
+L 377.013782 30.72768 
+L 377.28 30.760038 
+" clip-path="url(#pd05aab0585)" style="fill: none; stroke: #2f6fb5; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 345.6 30.96 
+L 377.28 30.96 
+" clip-path="url(#pd05aab0585)" style="fill: none; stroke: #2f6fb5; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 361.44 30.96 
+L 361.44 12.96 
+" clip-path="url(#pd05aab0585)" style="fill: none; stroke: #2f6fb5; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="text_2">
+    <!-- $\theta_t$ -->
+    <g style="fill: #2f6fb5" transform="translate(388.152 26.297156)">
+     <text>
+      <tspan x="0" y="-0.578125" style="font-style: italic; font-size: 7.8px; font-family: 'STIXGeneral'; fill: #2f6fb5">θ</tspan>
+      <tspan x="3.720001" y="0.48125" style="font-style: italic; font-size: 5.46px; font-family: 'STIXGeneral'; fill: #2f6fb5">t</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_3">
+    <!-- Rules R1–R6  $\Rightarrow$  active set $A_t$ (availability) -->
+    <g style="fill: #1f2d3d" transform="translate(149.385 64.021)">
+     <text>
+      <tspan x="0" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">R</tspan>
+      <tspan x="6.263535" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">u</tspan>
+      <tspan x="10.958832" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">l</tspan>
+      <tspan x="13.569412" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">e</tspan>
+      <tspan x="17.738846" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">s</tspan>
+      <tspan x="21.391785" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d"> </tspan>
+      <tspan x="23.739441" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">R</tspan>
+      <tspan x="30.002975" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">1</tspan>
+      <tspan x="34.698273" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">–</tspan>
+      <tspan x="39.39357" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">R</tspan>
+      <tspan x="45.657104" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">6</tspan>
+      <tspan x="50.352402" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d"> </tspan>
+      <tspan x="52.700058" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d"> </tspan>
+      <tspan x="66.436459" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d"> </tspan>
+      <tspan x="68.784116" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d"> </tspan>
+      <tspan x="71.131772" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">a</tspan>
+      <tspan x="75.301205" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">c</tspan>
+      <tspan x="79.470639" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">t</tspan>
+      <tspan x="82.081219" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">i</tspan>
+      <tspan x="84.6918" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">v</tspan>
+      <tspan x="89.387097" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">e</tspan>
+      <tspan x="93.556531" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d"> </tspan>
+      <tspan x="95.904187" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">s</tspan>
+      <tspan x="99.557126" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">e</tspan>
+      <tspan x="103.726559" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">t</tspan>
+      <tspan x="106.33714" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d"> </tspan>
+      <tspan x="116.634163" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d"> </tspan>
+      <tspan x="118.981819" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">(</tspan>
+      <tspan x="122.108894" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">a</tspan>
+      <tspan x="126.278328" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">v</tspan>
+      <tspan x="130.973625" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">a</tspan>
+      <tspan x="135.143059" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">i</tspan>
+      <tspan x="137.753639" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">l</tspan>
+      <tspan x="140.36422" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">a</tspan>
+      <tspan x="144.533653" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">b</tspan>
+      <tspan x="149.228951" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">i</tspan>
+      <tspan x="151.839531" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">l</tspan>
+      <tspan x="154.450111" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">i</tspan>
+      <tspan x="157.060692" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">t</tspan>
+      <tspan x="159.671272" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">y</tspan>
+      <tspan x="164.36657" y="-0.203125" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">)</tspan>
+      <tspan x="56.401465" y="-0.203125" style="font-size: 9.4px; font-family: 'STIXGeneral'; fill: #1f2d3d">⇒</tspan>
+      <tspan x="108.684796" y="-0.203125" style="font-style: italic; font-size: 9.4px; font-family: 'STIXGeneral'; fill: #1f2d3d">A</tspan>
+      <tspan x="114.412915" y="0.9875" style="font-style: italic; font-size: 6.58px; font-family: 'STIXGeneral'; fill: #1f2d3d">t</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_4">
+    <!-- $|A_t|$ = 12, 15, 17, 11 on the controlled instance -->
+    <g style="fill: #5b6b7a" transform="translate(160.7185 78.304453)">
+     <text>
+      <tspan x="0" y="-0.15625" style="font-size: 7.9px; font-family: 'STIXGeneral'; fill: #5b6b7a">|</tspan>
+      <tspan x="8.272205" y="-0.15625" style="font-size: 7.9px; font-family: 'STIXGeneral'; fill: #5b6b7a">|</tspan>
+      <tspan x="1.574997" y="-0.15625" style="font-style: italic; font-size: 7.9px; font-family: 'STIXGeneral'; fill: #5b6b7a">A</tspan>
+      <tspan x="6.386612" y="0.903125" style="font-style: italic; font-size: 5.53px; font-family: 'STIXGeneral'; fill: #5b6b7a">t</tspan>
+      <tspan x="9.847202" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a"> </tspan>
+      <tspan x="11.819843" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">=</tspan>
+      <tspan x="16.270145" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a"> </tspan>
+      <tspan x="18.242786" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">1</tspan>
+      <tspan x="22.188083" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">2</tspan>
+      <tspan x="26.13338" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">,</tspan>
+      <tspan x="28.106021" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a"> </tspan>
+      <tspan x="30.078662" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">1</tspan>
+      <tspan x="34.023959" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">5</tspan>
+      <tspan x="37.969257" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">,</tspan>
+      <tspan x="39.941898" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a"> </tspan>
+      <tspan x="41.914539" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">1</tspan>
+      <tspan x="45.859836" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">7</tspan>
+      <tspan x="49.805133" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">,</tspan>
+      <tspan x="51.777774" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a"> </tspan>
+      <tspan x="53.750415" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">1</tspan>
+      <tspan x="57.695712" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">1</tspan>
+      <tspan x="61.64101" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a"> </tspan>
+      <tspan x="63.613651" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">o</tspan>
+      <tspan x="67.558948" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">n</tspan>
+      <tspan x="71.504245" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a"> </tspan>
+      <tspan x="73.476886" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">t</tspan>
+      <tspan x="75.670474" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">h</tspan>
+      <tspan x="79.615771" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">e</tspan>
+      <tspan x="83.119189" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a"> </tspan>
+      <tspan x="85.09183" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">c</tspan>
+      <tspan x="88.595248" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">o</tspan>
+      <tspan x="92.540546" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">n</tspan>
+      <tspan x="96.485843" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">t</tspan>
+      <tspan x="98.679431" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">r</tspan>
+      <tspan x="101.306995" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">o</tspan>
+      <tspan x="105.252292" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">l</tspan>
+      <tspan x="107.44588" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">l</tspan>
+      <tspan x="109.639468" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">e</tspan>
+      <tspan x="113.142886" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">d</tspan>
+      <tspan x="117.088184" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a"> </tspan>
+      <tspan x="119.060825" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">i</tspan>
+      <tspan x="121.254413" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">n</tspan>
+      <tspan x="125.19971" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">s</tspan>
+      <tspan x="128.269153" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">t</tspan>
+      <tspan x="130.462741" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">a</tspan>
+      <tspan x="133.966159" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">n</tspan>
+      <tspan x="137.911456" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">c</tspan>
+      <tspan x="141.414874" y="-0.15625" style="font-size: 7.9px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">e</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #6a4c9c" x="233.28" y="105.147422" transform="rotate(-0 233.28 105.147422)">Structural decision: one categorical level per site</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; fill: #1f2d3d" transform="translate(76.554828 156.691012)">Collection</text>
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; fill: #1f2d3d" transform="translate(82.934172 164.690676)">(BCC)</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; fill: #1f2d3d" transform="translate(167.341969 156.691012)">Evaluation</text>
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; fill: #1f2d3d" transform="translate(175.319672 164.690676)">(BEC)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; fill: #1f2d3d" transform="translate(261.559016 156.732652)">Recycling</text>
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; fill: #1f2d3d" transform="translate(267.709656 164.740004)">(BRP)</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; fill: #1f2d3d" transform="translate(357.593516 156.691012)">Market</text>
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; fill: #1f2d3d" transform="translate(347.006547 164.690676)">(service level)</text>
+   </g>
+   <g id="text_10">
+    <!-- Embedded flow programme, Eq. (8)  $\rightarrow$  $Q_t^*$ -->
+    <g style="fill: #1f2d3d" transform="translate(148.022 199.7858)">
+     <text>
+      <tspan x="0" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">E</tspan>
+      <tspan x="5.737671" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">m</tspan>
+      <tspan x="13.043564" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">b</tspan>
+      <tspan x="17.738861" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">e</tspan>
+      <tspan x="21.908295" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">d</tspan>
+      <tspan x="26.603592" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">d</tspan>
+      <tspan x="31.298889" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">e</tspan>
+      <tspan x="35.468323" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">d</tspan>
+      <tspan x="40.16362" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d"> </tspan>
+      <tspan x="42.511276" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">f</tspan>
+      <tspan x="45.638351" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">l</tspan>
+      <tspan x="48.248932" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">o</tspan>
+      <tspan x="52.944229" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">w</tspan>
+      <tspan x="59.724258" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d"> </tspan>
+      <tspan x="62.071915" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">p</tspan>
+      <tspan x="66.767212" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">r</tspan>
+      <tspan x="69.894287" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">o</tspan>
+      <tspan x="74.589584" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">g</tspan>
+      <tspan x="79.284882" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">r</tspan>
+      <tspan x="82.411957" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">a</tspan>
+      <tspan x="86.58139" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">m</tspan>
+      <tspan x="93.887283" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">m</tspan>
+      <tspan x="101.193176" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">e</tspan>
+      <tspan x="105.36261" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">,</tspan>
+      <tspan x="107.710266" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d"> </tspan>
+      <tspan x="110.057922" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">E</tspan>
+      <tspan x="115.795593" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">q</tspan>
+      <tspan x="120.490891" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">.</tspan>
+      <tspan x="122.838547" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d"> </tspan>
+      <tspan x="125.186203" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">(</tspan>
+      <tspan x="128.313278" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">8</tspan>
+      <tspan x="133.008575" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">)</tspan>
+      <tspan x="136.135651" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d"> </tspan>
+      <tspan x="138.483307" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d"> </tspan>
+      <tspan x="152.219708" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d"> </tspan>
+      <tspan x="154.567365" y="-0.570312" style="font-size: 9.4px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d"> </tspan>
+      <tspan x="142.184714" y="-0.570312" style="font-size: 9.4px; font-family: 'STIXGeneral'; fill: #1f2d3d">→</tspan>
+      <tspan x="156.915021" y="-0.570312" style="font-style: italic; font-size: 9.4px; font-family: 'STIXGeneral'; fill: #1f2d3d">Q</tspan>
+      <tspan x="165.613587" y="-3.745313" style="font-size: 6.58px; font-family: 'STIXGeneral'; fill: #1f2d3d">*</tspan>
+      <tspan x="163.683774" y="1.810937" style="font-style: italic; font-size: 6.58px; font-family: 'STIXGeneral'; fill: #1f2d3d">t</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 7.9px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #5b6b7a" x="233.28" y="211.55835" transform="rotate(-0 233.28 211.55835)">feasible for every configuration via import and ULC</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9.2px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #1f2d3d" x="233.28" y="242.619" transform="rotate(-0 233.28 242.619)">Five objectives  ·  BPV/WPV normalisation (Table 3)</text>
+   </g>
+   <g id="text_13">
+    <!-- Augmented Chebyshev scalarisation, Eq. (9)  $\rightarrow$  $R_t(\lambda)$ -->
+    <g style="fill: #1f2d3d" transform="translate(131.712 277.922)">
+     <text>
+      <tspan x="0" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">A</tspan>
+      <tspan x="6.633362" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">u</tspan>
+      <tspan x="11.227097" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">g</tspan>
+      <tspan x="15.820831" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">m</tspan>
+      <tspan x="22.968689" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">e</tspan>
+      <tspan x="27.047928" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">n</tspan>
+      <tspan x="31.641663" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">t</tspan>
+      <tspan x="34.195786" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">e</tspan>
+      <tspan x="38.275024" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">d</tspan>
+      <tspan x="42.868759" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d"> </tspan>
+      <tspan x="45.165619" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">C</tspan>
+      <tspan x="51.293671" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">h</tspan>
+      <tspan x="55.887405" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">e</tspan>
+      <tspan x="59.966644" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">b</tspan>
+      <tspan x="64.560379" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">y</tspan>
+      <tspan x="69.154114" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">s</tspan>
+      <tspan x="72.728043" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">h</tspan>
+      <tspan x="77.321777" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">e</tspan>
+      <tspan x="81.401016" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">v</tspan>
+      <tspan x="85.994751" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d"> </tspan>
+      <tspan x="88.291611" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">s</tspan>
+      <tspan x="91.86554" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">c</tspan>
+      <tspan x="95.944778" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">a</tspan>
+      <tspan x="100.024017" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">l</tspan>
+      <tspan x="102.57814" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">a</tspan>
+      <tspan x="106.657379" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">r</tspan>
+      <tspan x="109.716812" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">i</tspan>
+      <tspan x="112.270935" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">s</tspan>
+      <tspan x="115.844864" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">a</tspan>
+      <tspan x="119.924103" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">t</tspan>
+      <tspan x="122.478226" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">i</tspan>
+      <tspan x="125.032349" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">o</tspan>
+      <tspan x="129.626083" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">n</tspan>
+      <tspan x="134.219818" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">,</tspan>
+      <tspan x="136.516678" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d"> </tspan>
+      <tspan x="138.813538" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">E</tspan>
+      <tspan x="144.427094" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">q</tspan>
+      <tspan x="149.020828" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">.</tspan>
+      <tspan x="151.317688" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d"> </tspan>
+      <tspan x="153.614548" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">(</tspan>
+      <tspan x="156.673981" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">9</tspan>
+      <tspan x="161.267715" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d">)</tspan>
+      <tspan x="164.327148" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d"> </tspan>
+      <tspan x="166.624008" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d"> </tspan>
+      <tspan x="180.157736" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d"> </tspan>
+      <tspan x="182.454596" y="-0.359375" style="font-size: 9.2px; font-family: 'TeX Gyre Termes'; fill: #1f2d3d"> </tspan>
+      <tspan x="170.256564" y="-0.359375" style="font-size: 9.2px; font-family: 'STIXGeneral'; fill: #1f2d3d">→</tspan>
+      <tspan x="192.600105" y="-0.359375" style="font-size: 9.2px; font-family: 'STIXGeneral'; fill: #1f2d3d">(</tspan>
+      <tspan x="199.916832" y="-0.359375" style="font-size: 9.2px; font-family: 'STIXGeneral'; fill: #1f2d3d">)</tspan>
+      <tspan x="184.751456" y="-0.359375" style="font-style: italic; font-size: 9.2px; font-family: 'STIXGeneral'; fill: #1f2d3d">R</tspan>
+      <tspan x="195.680351" y="-0.359375" style="font-style: italic; font-size: 9.2px; font-family: 'STIXGeneral'; fill: #1f2d3d">λ</tspan>
+      <tspan x="190.403189" y="0.83125" style="font-style: italic; font-size: 6.44px; font-family: 'STIXGeneral'; fill: #1f2d3d">t</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_14">
+    <!-- $\lambda$ -->
+    <g style="fill: #1f2d3d" transform="translate(14.06 138.981562)">
+     <text>
+      <tspan x="0" y="-0.515625" style="font-style: italic; font-size: 14px; font-family: 'STIXGeneral'; fill: #1f2d3d">λ</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_15">
+    <!-- next period  $t+1$ -->
+    <g style="fill: #5b6b7a" transform="translate(454.76 198.48) rotate(-90)">
+     <text>
+      <tspan x="0" y="-0.171875" style="font-size: 8px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">n</tspan>
+      <tspan x="3.999985" y="-0.171875" style="font-size: 8px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">e</tspan>
+      <tspan x="7.551971" y="-0.171875" style="font-size: 8px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">x</tspan>
+      <tspan x="11.551956" y="-0.171875" style="font-size: 8px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">t</tspan>
+      <tspan x="13.77594" y="-0.171875" style="font-size: 8px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a"> </tspan>
+      <tspan x="15.775925" y="-0.171875" style="font-size: 8px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">p</tspan>
+      <tspan x="19.775909" y="-0.171875" style="font-size: 8px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">e</tspan>
+      <tspan x="23.327896" y="-0.171875" style="font-size: 8px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">r</tspan>
+      <tspan x="25.991882" y="-0.171875" style="font-size: 8px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">i</tspan>
+      <tspan x="28.215866" y="-0.171875" style="font-size: 8px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">o</tspan>
+      <tspan x="32.215851" y="-0.171875" style="font-size: 8px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a">d</tspan>
+      <tspan x="36.215836" y="-0.171875" style="font-size: 8px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a"> </tspan>
+      <tspan x="38.21582" y="-0.171875" style="font-size: 8px; font-family: 'TeX Gyre Termes'; fill: #5b6b7a"> </tspan>
+      <tspan x="40.215805" y="-0.171875" style="font-style: italic; font-size: 8px; font-family: 'STIXGeneral'; fill: #5b6b7a">t</tspan>
+      <tspan x="43.594986" y="-0.171875" style="font-size: 8px; font-family: 'STIXGeneral'; fill: #5b6b7a">+</tspan>
+      <tspan x="50.230164" y="-0.171875" style="font-size: 8px; font-family: 'STIXGeneral'; fill: #5b6b7a">1</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 22px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #2f6fb5" x="78.48" y="30.21" transform="rotate(-0 78.48 30.21)"></text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 22px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #2f6fb5" x="78.48" y="75.21" transform="rotate(-0 78.48 75.21)"></text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 21px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #2f6fb5" x="388.8" y="74.835" transform="rotate(-0 388.8 74.835)"></text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 23px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #6a4c9c" x="94.32" y="140.745" transform="rotate(-0 94.32 140.745)"></text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 23px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #3d8ca3" x="186.48" y="140.745" transform="rotate(-0 186.48 140.745)"></text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 23px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #1f6b45" x="278.64" y="140.834844" transform="rotate(-0 278.64 140.834844)"></text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 23px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #c07a12" x="370.8" y="140.610234" transform="rotate(-0 370.8 140.610234)"></text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 22px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #1f6b45" x="78.48" y="209.85" transform="rotate(-0 78.48 209.85)"></text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 21px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #1f6b45" x="388.8" y="209.475" transform="rotate(-0 388.8 209.475)"></text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 22px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #c07a12" x="78.48" y="248.73" transform="rotate(-0 78.48 248.73)"></text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 21px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #c07a12" x="388.8" y="248.355" transform="rotate(-0 388.8 248.355)"></text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 22px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #b32235" x="78.48" y="284.01" transform="rotate(-0 78.48 284.01)"></text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 21px; font-family: 'TeX Gyre Termes', 'Nimbus Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #b32235" x="388.8" y="283.635" transform="rotate(-0 388.8 283.635)"></text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd05aab0585">
+   <rect x="1.44" y="1.44" width="468" height="290.88"/>
+  </clipPath>
+ </defs>
+</svg>

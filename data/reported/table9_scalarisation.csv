@@ -1,0 +1,4 @@
+sweep,solutions,pareto_reached,hypervolume_pct
+15-point linear sweep,3,3,96.6
+"dense linear sweep (6,000)",9,9,98.9
+"augmented Chebyshev (6,000)",13,13,100.0
