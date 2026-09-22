@@ -1,0 +1,61 @@
+{
+  "n_configurations": 324,
+  "pairs_compliant": 2862,
+  "A_t_path": "12, 15, 17, 11",
+  "r3_firings": 3,
+  "r5_withdrawals": 1,
+  "selected_configs": {
+    "oracle|1": "h1e1+h2e1|m1|n1w2+n2w2",
+    "oracle|2": "h1e1+h2e2|m1+m2|n1w2",
+    "oracle|3": "h1e2+h2e1|m1+m2|n1w2+n2w1",
+    "oracle|4": "h1e2+h2e2|m1+m2|n1w2+n2w2",
+    "reference|1": "h1e2|m1|n1w2",
+    "reference|2": "h1e1+h2e2|m1+m2|n1w2",
+    "reference|3": "h1e2+h2e1|m1+m2|n1w2+n2w1",
+    "reference|4": "h2e2|m1|n1w2",
+    "greedy|1": "h1e2|m1|n1w1",
+    "greedy|2": "h1e2+h2e2|m1+m2|n1w1",
+    "greedy|3": "h1e2+h2e2|m1+m2|n1w1+n2w1",
+    "greedy|4": "h2e2|m1|n1w1"
+  },
+  "n_pareto": 21,
+  "n_supported": 18,
+  "n_nonsupported": 3,
+  "cheb_pareto": 7,
+  "cheb0_pareto": 4,
+  "infeasible_scenarios": "['D1', 'D5']",
+  "p_ref_better": 1.0,
+  "r_res_all_feasible": "none tested",
+  "bpv": {
+    "cost": 552233.0133333333,
+    "ghg": 21127.15613333333,
+    "soc": 319.0,
+    "nres": 150.0,
+    "resp": 0.2952380952380951
+  },
+  "wpv": {
+    "cost": 1478816.6066666667,
+    "ghg": 92845.6567111111,
+    "soc": 117.0,
+    "nres": 1800.0,
+    "resp": 0.8311111111111114
+  },
+  "ulc_flow": 5657.04345703125,
+  "ulc_bound": 7521.0,
+  "ulc_sel": 8646.240234375,
+  "p_path_changed": 0.82,
+  "attainment": {
+    "oracle": 0.6306663030237609,
+    "reference": 0.5800931278792445,
+    "greedy": 0.39709112893414655
+  },
+  "horizon_cost": {
+    "oracle": 4338274.158,
+    "reference": 4129320.824666667,
+    "greedy": 4073818.8320000004
+  },
+  "gap_ratio": 4.6185586216834675,
+  "mc_diff": 0.15019171111296428,
+  "regret_reference": -0.008478163108025134,
+  "regret_greedy": 0.021717217177560897
+}
