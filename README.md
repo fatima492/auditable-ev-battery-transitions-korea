@@ -116,13 +116,6 @@ the demand-zone coverage limitation and reconciliation conventions.
 Code under `src/`, `scripts/` and `tests/` is MIT-licensed (`LICENSE`). External
 case-study data retain the terms of their publishers.
 
-## Repository status
-
-No public repository URL or archival DOI is asserted in this submission bundle.
-The complete reproducibility package is included directly with the manuscript.
-If the author creates an archival deposit, its final identifiers can be added to
-the submission metadata and manuscript availability statement before publication.
-
 ## Figure scripts
 
 `scripts/ae_figures.py` draws Figures 1 (framework and study overview), 2
