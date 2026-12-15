@@ -1,0 +1,5 @@
+instance,dims_khmo,dims_nqxy,variables,constraints,median_ms,status
+Instance of Sec. 6,"2, 2, 2, 1","2, 2, 2, 1",42,24,3.4953000722453,0
+Mid-scale projection,"10, 6, 3, 2","3, 4, 3, 3",375,96,6.329700001515448,0
+Regional projection,"20, 12, 6, 3","5, 8, 3, 4",1377,198,14.964599977247417,0
+Large projection,"40, 24, 12, 5","10, 16, 4, 5",6952,500,106.8511001067236,0

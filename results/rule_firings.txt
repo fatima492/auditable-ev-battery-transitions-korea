@@ -1,0 +1,16 @@
+t1: R1 admitted h1: coverage below forecast 100 t
+t1: R4 admitted m1: evaluation capacity below 100 t
+t1: R5 second-life viable: phi*B_x1 = 14.0 >= 10 t
+t1: R6 admitted n1: recycling-bound volume 86.0 t
+t2: R1 admitted h2: coverage below forecast 130 t
+t2: R4 admitted m2: evaluation capacity below 130 t
+t2: R5 second-life viable: phi*B_x1 = 18.0 >= 10 t
+t2: R5 second-life -> recycling routing eligible (t >= 1 + 1)
+t3: R5 second-life viable: phi*B_x1 = 22.0 >= 10 t
+t3: R5 second-life -> recycling routing eligible (t >= 1 + 1)
+t3: R6 admitted n2: recycling-bound volume 138.0 t
+t4: R5 second-life withdrawn: phi*B_x1 = 8.2 < 10 t
+t4: R5 second-life -> recycling routing eligible (t >= 1 + 1)
+t4: R3 withdrew h1: residual 10.0 t < floor 25.0 t (BCC)
+t4: R3 withdrew m2: residual 10.0 t < floor 20.0 t (BEC)
+t4: R3 withdrew n2: residual 0.0 t < floor 25.0 t (BRP)

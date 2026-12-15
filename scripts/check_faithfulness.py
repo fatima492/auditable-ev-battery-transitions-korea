@@ -121,14 +121,14 @@ def main(data_dir: str, out_dir: str) -> None:
               "carries a defect the reconciliation has not caught."]
 
     txt = "\n".join(L)
-    (out / "FAITHFULNESS_CHECK.txt").write_text(txt)
+    (out / "FAITHFULNESS_CHECK.txt").write_text(txt, encoding="utf-8")
     json.dump({"constraints": n, "satisfied": n_ok,
                "families": {f: int(g.satisfied.sum()) for f, g in df.groupby("family")},
                "tolerance_t": TOL},
-              open(out / "faithfulness_manifest.json", "w"), indent=2)
+              open(out / "faithfulness_manifest.json", "w", encoding="utf-8"), indent=2)
     print(txt)
 
 
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else "data/casestudy",
-         sys.argv[2] if len(sys.argv) > 2 else "results/casestudy")
+    main(sys.argv[1] if len(sys.argv) > 1 else str(ROOT / "data" / "casestudy"),
+         sys.argv[2] if len(sys.argv) > 2 else str(ROOT / "results" / "casestudy"))

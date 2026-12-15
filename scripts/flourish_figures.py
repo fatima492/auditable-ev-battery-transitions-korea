@@ -45,13 +45,11 @@ OUTDIRS = [Path(a) for a in sys.argv[1:]] or [ROOT / "figures"]
 
 def emit(fig, stem):
     for d in OUTDIRS:
-        for sub in ("pdf", "png", "svg"):
+        for sub in ("png",):
             (d / sub).mkdir(parents=True, exist_ok=True)
-        fig.savefig(d / "pdf" / f"{stem}.pdf")
         fig.savefig(d / "png" / f"{stem}.png", dpi=600)
-        fig.savefig(d / "svg" / f"{stem}.svg")
     plt.close(fig)
-    print(f"  wrote pdf/{stem}.pdf, png/{stem}.png and svg/{stem}.svg")
+    print(f"  wrote png/{stem}.png")
 
 
 # ===========================================================================
@@ -180,7 +178,7 @@ def framework_and_method():
          "Rules R1\u2013R6 determine $\\Delta_t^{\\mathrm{activate}}$, "
          "$\\Delta_t^{\\mathrm{deactivate}}$", "AVAILABILITY", "C2"),
         (54.6, 9.8, "#ffffff", ENV,
-         "Dynamic hypersoft state $\\mathcal{S}_t$ $\\rightarrow$ active set $A_t$",
+         "Active-set state $\\mathcal{S}_t$ $\\rightarrow$ active set $A_t$",
          "facility, capacity, technology and market tuples", "C1"),
         (33.5, 8.6, DEC, DEC,
          "Select configuration $\\mathcal{G}_t \\subseteq A_t$", "SELECTION", None),
@@ -359,7 +357,7 @@ def constraint_funnel_and_rules():
     stages = [
         (3,  "Tier 1 \u2014 categorical", "at-most-one capacity/tech.",
          "satisfied by\nconstruction", ENV),
-        (1,  "Tier 2 \u2014 DHSS exclusion", "tuple absent from $A_t$",
+        (1,  "Tier 2 \u2014 active-set exclusion", "tuple absent from $A_t$",
          "action does\nnot exist", DEC),
         (15, "Tier 3 \u2014 LP-absorbed", "capacity \u00b7 conservation",
          "penalised by cost,\nnever infeasible", SOLVE),

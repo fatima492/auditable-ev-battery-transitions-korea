@@ -137,7 +137,7 @@ T2     A            486 202 182  61 101
   19 parameter families are required by
   Eq. (1)-(4) and Eq. (8) but are inputs to the source MILP, not outputs,
   and so do not appear in a solution export. See MISSING_parameters.csv.
-  Source: Habib et al. (2026), Energy Conversion and Management 364, 121651.
+  Source: the published source-model study (cited in the paper).
 
 9. BLOCKING ISSUES BEFORE THE EMBEDDED LP CAN BE RUN
 ------------------------------------------------------------------------------

@@ -18,6 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 # ---------------------------------------------------------------- typography
 # Matches scripts/make_figures.py so redesigned and untouched figures agree.
+import bundled_fonts  # noqa: E402,F401  vendored TeX Gyre Termes
 plt.rcParams.update({
     "font.family": "serif",
     "font.serif": ["TeX Gyre Termes", "Nimbus Roman", "DejaVu Serif"],
@@ -166,13 +167,12 @@ def path(ax, pts, c=ARW, lw=1.0, ls="-", z=4, ms=9):
 
 # ------------------------------------------------------------------- output
 def save(fig, stem, outdirs):
-    """Write vector PDF plus a PNG preview to every requested directory."""
+    """Write a PNG to every requested directory."""
     written = []
     for d in outdirs:
         d = Path(d)
         d.mkdir(parents=True, exist_ok=True)
-        fig.savefig(d / f"{stem}.pdf")
         fig.savefig(d / f"{stem}.png", dpi=400)
-        written.append(d / f"{stem}.pdf")
+        written.append(d / f"{stem}.png")
     plt.close(fig)
     return written

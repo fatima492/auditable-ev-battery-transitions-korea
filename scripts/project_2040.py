@@ -173,7 +173,7 @@ def main(out_dir: str) -> None:
         "eol_2040_t": {k: float(v[v.year == 2040].eol_tonnes.iloc[0])
                        for k, v in frames.items()},
     }
-    json.dump(manifest, open(out / "manifest.json", "w"), indent=2)
+    json.dump(manifest, open(out / "manifest.json", "w", encoding="utf-8"), indent=2)
 
     # ---- impact domains: one quantity per domain, with its evidential basis
     cum = cen[(cen.year >= 2026) & (cen.year <= HORIZON)]
@@ -215,7 +215,7 @@ def main(out_dir: str) -> None:
     pd.DataFrame(domains).to_csv(out / "impact_domains.csv", index=False)
     for m in yields:
         manifest.setdefault("cumulative_2026_2040_t", {})[m] = float(cum[f"{m}_t"].sum())
-    json.dump(manifest, open(out / "manifest.json", "w"), indent=2)
+    json.dump(manifest, open(out / "manifest.json", "w", encoding="utf-8"), indent=2)
 
     L = ["EV BATTERY END-OF-LIFE SUPPLY: OBSERVED 2014-2025, PROJECTED TO 2040",
          "=" * 74, "",
@@ -235,7 +235,7 @@ def main(out_dir: str) -> None:
           "",
           "Read this as a sizing exercise, not a forecast."]
     txt = "\n".join(L)
-    (out / "PROJECTION_2040.txt").write_text(txt)
+    (out / "PROJECTION_2040.txt").write_text(txt, encoding="utf-8")
     print(txt)
 
 

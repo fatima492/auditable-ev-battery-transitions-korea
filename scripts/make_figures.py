@@ -36,6 +36,7 @@ RESULTS = ROOT / "results"
 FIGS = ROOT / "figures"
 
 # ---- house style -----------------------------------------------------------
+import bundled_fonts  # noqa: E402,F401  vendored TeX Gyre Termes
 plt.rcParams.update({
     "font.family": "serif",
     "font.serif": ["TeX Gyre Termes", "Nimbus Roman", "DejaVu Serif"],
@@ -69,18 +70,12 @@ C_ORACLE, C_REF, C_GREEDY = "#6b6b6b", "#2f6fb5", "#d98032"
 
 
 def save(fig, name: str) -> None:
-    """PDF for the manuscript, PNG for raster, SVG as the editable source.
-
-    The SVG opens directly in Figma, Adobe Illustrator and Inkscape, so the
-    figures can be hand-adjusted there without regenerating them from code.
-    """
-    for sub in ("pdf", "png", "svg"):
+    """Write the figure as a 600 dpi PNG."""
+    for sub in ("png",):
         (FIGS / sub).mkdir(parents=True, exist_ok=True)
-    fig.savefig(FIGS / "pdf" / f"{name}.pdf")
     fig.savefig(FIGS / "png" / f"{name}.png", dpi=600)
-    fig.savefig(FIGS / "svg" / f"{name}.svg")
     plt.close(fig)
-    print(f"  wrote pdf/{name}.pdf, png/{name}.png and svg/{name}.svg")
+    print(f"  wrote png/{name}.png")
 
 
 def box(ax, x, y, w, h, text, fc, fs=8, weight="normal", ec=GREY, z=2):
@@ -135,7 +130,7 @@ def fig1():
         (.726, .092, "Rules R1–R6 determine $\\Delta_t^{\\mathrm{activate}}$, "
                      "$\\Delta_t^{\\mathrm{deactivate}}$\n"
                      "$\\Rightarrow$ AVAILABILITY", ENV, 7.8),
-        (.572, .110, "Dynamic hypersoft state $\\mathcal{S}_t$ — active set "
+        (.572, .110, "Active-set state $\\mathcal{S}_t$ — active set "
                      "$A_t$\nfacility, capacity, technology and market tuples\n"
                      "$|A_t|$ varies with $t$", ENV, 7.4),
         (.336, .086, "Select configuration $\\mathcal{G}_t \\subseteq A_t$\n"
@@ -242,7 +237,7 @@ def fig4():
     box(a, .04, .845, .92, .085, "DEVB-RSC constraint set", "#eeeeee", 8)
     rows = [("Tier 1 — categorical structure\nat-most-one capacity/technology",
              "#dbe7f3", "infeasible by\nconstruction"),
-            ("Tier 2 — DHSS exclusion\ntuple absent from $A_t$",
+            ("Tier 2 — active-set exclusion\ntuple absent from $A_t$",
              "#f7edd6", "action does\nnot exist"),
             ("Tier 3 — absorbed by the programme\ncapacity, conservation, mandate",
              "#d8ecdc", "penalised by cost,\nnever infeasible"),
@@ -461,7 +456,9 @@ def fig7():
     # Sourced from results/ rather than from a transcription of the
     # manuscript's table, so the figure cannot drift from the computation.
     df = pd.read_csv(RESULTS / "selectors.csv")
-    fig, axes = plt.subplots(1, 3, figsize=(6.9, 2.6))
+    # Revision 1 (Reviewer 4): panel (c), which carries the result, is widened
+    fig, axes = plt.subplots(1, 3, figsize=(6.9, 2.7),
+                             gridspec_kw={"width_ratios": [1, 1, 1.55]})
     sels = [("oracle", "Unrestricted oracle", C_ORACLE),
             ("reference", "Objective-optimal reference", C_REF),
             ("greedy", "Greedy rule", C_GREEDY)]
@@ -499,7 +496,7 @@ def fig8():
     if mu_path.exists() and det_path.exists():
         import json
         Mu = np.load(mu_path)
-        det = json.load(open(det_path))
+        det = json.load(open(det_path, encoding="utf-8"))
         pf = np.array(det["pareto_idx"], dtype=int)
         lin = np.array(sorted(set(det["reached_linear"])), dtype=int)
         che = np.array(sorted(set(det["reached_cheb"])), dtype=int)
@@ -538,7 +535,7 @@ def fig8():
     a.legend(loc="center right", frameon=False, fontsize=5.9)
 
     import json as _json
-    det2 = _json.load(open(RESULTS / "scalarisation_detail.json"))
+    det2 = _json.load(open(RESULTS / "scalarisation_detail.json", encoding="utf-8"))
     n_pf = det2["n_pareto"]; n_sup = det2["n_supported"]
     xs = np.arange(len(tab))
     cols = ["#2f6fb5", "#2f6fb5", "#8fa8bf", "#2e7d32", "#d98032"]

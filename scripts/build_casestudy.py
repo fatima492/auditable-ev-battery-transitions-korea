@@ -2,7 +2,8 @@
 build_casestudy.py — export the reconciled DEVB-RSC Korean instance.
 
 Writes CSVs, a JSON manifest and a human-readable validation report to the
-output directory. Run:  python3 build_instance.py <data_dir> <out_dir>
+output directory. Run:  python scripts/build_casestudy.py [<data_dir> <out_dir>]
+(defaults: data/casestudy and results/casestudy in this package)
 """
 
 import json
@@ -52,7 +53,7 @@ def main(data_dir: str, out_dir: str) -> None:
     missing_parameter_table().to_csv(out / "MISSING_parameters.csv", index=False)
 
     summary = inst.summary()
-    (out / "instance_manifest.json").write_text(json.dumps(summary, indent=2))
+    (out / "instance_manifest.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
 
     # ---------------- report ----------------
     A("=" * 78)
@@ -187,7 +188,7 @@ def main(data_dir: str, out_dir: str) -> None:
     A(f"  {len(missing_parameter_table())} parameter families are required by")
     A("  Eq. (1)-(4) and Eq. (8) but are inputs to the source MILP, not outputs,")
     A("  and so do not appear in a solution export. See MISSING_parameters.csv.")
-    A("  Source: Habib et al. (2026), Energy Conversion and Management 364, 121651.")
+    A("  Source: the published source-model study (cited in the paper).")
 
     A("\n9. BLOCKING ISSUES BEFORE THE EMBEDDED LP CAN BE RUN")
     A("-" * 78)
@@ -201,10 +202,11 @@ def main(data_dir: str, out_dir: str) -> None:
     A("=" * 78)
 
     report = "\n".join(L)
-    (out / "VALIDATION_REPORT.txt").write_text(report)
+    (out / "VALIDATION_REPORT.txt").write_text(report, encoding="utf-8")
     print(report)
 
 
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else "Data for paper",
-         sys.argv[2] if len(sys.argv) > 2 else "/mnt/user-data/outputs/devb_instance")
+    _ROOT = _P(__file__).resolve().parents[1]
+    main(sys.argv[1] if len(sys.argv) > 1 else str(_ROOT / "data" / "casestudy"),
+         sys.argv[2] if len(sys.argv) > 2 else str(_ROOT / "results" / "casestudy"))

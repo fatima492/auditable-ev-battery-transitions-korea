@@ -70,7 +70,7 @@ def main(quick: bool = False) -> None:
                      "deactivated": len(a.deactivated)})
     pd.DataFrame(rows).to_csv(OUT / "trajectory.csv", index=False)
     (OUT / "rule_firings.txt").write_text(
-        "\n".join(f"t{a.period}: {l}" for a in traj for l in a.log))
+        "\n".join(f"t{a.period}: {l}" for a in traj for l in a.log), encoding="utf-8")
     manifest["A_t_path"] = [a.size() for a in traj]
     print("      |A_t| =", manifest["A_t_path"])
 
@@ -153,7 +153,7 @@ def main(quick: bool = False) -> None:
                         "cheb0_recovers_nonsupported",
                         "eps_recovers_nonsupported",
                         "unreachable_linear", "cheb_recovers")},
-              open(OUT / "scalarisation_detail.json", "w"), indent=2, default=list)
+              open(OUT / "scalarisation_detail.json", "w", encoding="utf-8"), indent=2, default=list)
     manifest["scalarisation"] = {
         "n_pareto": sc["n_pareto"],
         "n_supported": sc["n_supported"],
@@ -345,7 +345,7 @@ def main(quick: bool = False) -> None:
     # ---- 11. forecast-error propagation --------------------------------
     print("[11/12] forecast-error propagation")
     fe = forecast_error_study(bounds, n_draws=25 if quick else 200)
-    json.dump(fe, open(OUT / "forecast_error.json", "w"), indent=2)
+    json.dump(fe, open(OUT / "forecast_error.json", "w", encoding="utf-8"), indent=2)
     manifest["forecast_error"] = {k: v for k, v in fe.items()
                                   if k != "path_counts"}
 
@@ -356,7 +356,7 @@ def main(quick: bool = False) -> None:
     manifest["revenue_variant"] = {k: v for k, v in rv.items() if k != "rows"}
 
     manifest["runtime_s"] = round(time.time() - t_start, 1)
-    json.dump(manifest, open(OUT / "manifest.json", "w"), indent=2)
+    json.dump(manifest, open(OUT / "manifest.json", "w", encoding="utf-8"), indent=2)
     print(f"\nDone in {manifest['runtime_s']}s. Results in {OUT}")
 
 

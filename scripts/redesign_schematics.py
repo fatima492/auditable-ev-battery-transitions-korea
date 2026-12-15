@@ -32,18 +32,13 @@ OUTDIRS = [Path(a) for a in sys.argv[1:]] or \
 
 
 def emit(fig, stem):
-    """PDF for the manuscript, PNG preview, and SVG as the editable source.
-
-    The SVG opens directly in Figma, Adobe Illustrator and Inkscape.
-    """
+    """Write the figure as a 600 dpi PNG."""
     for d in OUTDIRS:
-        for sub in ("pdf", "png", "svg"):
+        for sub in ("png",):
             (d / sub).mkdir(parents=True, exist_ok=True)
-        fig.savefig(d / "pdf" / f"{stem}.pdf")
         fig.savefig(d / "png" / f"{stem}.png", dpi=600)
-        fig.savefig(d / "svg" / f"{stem}.svg")
     plt.close(fig)
-    print(f"  wrote pdf/{stem}.pdf, png/{stem}.png and svg/{stem}.svg")
+    print(f"  wrote png/{stem}.png")
 
 
 # ===========================================================================
@@ -76,7 +71,7 @@ def framework_and_method():
          "so the only account of what changed is a difference of two solutions",
          "answered by"),
         (3, "THE FORMULATION", "Sec. 3\u20135", "#e2ddef", "#7a6a9c",
-         ["Dynamic hypersoft\nstate $A_t$   (G1)",
+         ["Active set $A_t$   (G1)",
           "Deterministic rules\nR1\u2013R6   (G2)",
           "Embedded flow\nprogramme, Eq. (8)",
           "Transition register\n$\\Delta\\mu_t(e)$   (G3)"],
@@ -132,7 +127,7 @@ def framework_and_method():
     marker(b, 6.4, 73.4, "C2", c=ENV_E)
 
     rbox(b, BX, 55.8, BW, 11.4, fc="#ffffff", ec=ENV_E, lw=0.85)
-    txt(b, cx, 64.2, "Dynamic hypersoft state $\\mathcal{S}_t$  $\\rightarrow$  "
+    txt(b, cx, 64.2, "Active-set state $\\mathcal{S}_t$  $\\rightarrow$  "
         "active set $A_t$", fs=7.0)
     txt(b, cx, 60.7, "facility, capacity, technology and market tuples",
         fs=6.4, c=MUTED)
@@ -358,7 +353,7 @@ def constraint_funnel_and_rules():
     stages = [
         (68.0, "#e8eef5", "#5b7fa6", "Tier 1 \u2014 categorical structure",
          "at-most-one capacity/technology", "infeasible by\nconstruction"),
-        (51.5, DEC, DEC_E, "Tier 2 \u2014 DHSS exclusion",
+        (51.5, DEC, DEC_E, "Tier 2 \u2014 active-set exclusion",
          "tuple absent from $A_t$", "action does\nnot exist"),
         (35.0, SOLVE, SOLVE_E, "Tier 3 \u2014 absorbed by the programme",
          "capacity, conservation, mandate", "penalised by cost,\nnever infeasible"),

@@ -50,13 +50,11 @@ TIER_COL = {"k": ENV, "h": DEC, "m": "#4f8fa8", "o": GATE, "n": SOLVE,
 
 def emit(fig, stem):
     for d in OUTDIRS:
-        for sub in ("pdf", "png", "svg"):
+        for sub in ("png",):
             (d / sub).mkdir(parents=True, exist_ok=True)
-        fig.savefig(d / "pdf" / f"{stem}.pdf")
         fig.savefig(d / "png" / f"{stem}.png", dpi=600)
-        fig.savefig(d / "svg" / f"{stem}.svg")
     plt.close(fig)
-    print(f"  wrote pdf/{stem}.pdf, png/{stem}.png and svg/{stem}.svg")
+    print(f"  wrote png/{stem}.png")
 
 
 def build():
@@ -157,7 +155,7 @@ def draw():
         reg(h, 1, TIER_COL["h"], f"{site[h]} ({h})")
     for m in sorted({s for s, d, t in links if s.startswith("m")}):
         reg(m, 2, TIER_COL["m"], f"{site[m]} ({m})")
-    reg("STOCK", 2, TIER_COL["stock"], "stock held from $T_1$")
+    reg("STOCK", 2, TIER_COL["stock"], "second-life stock\nheld from $T_1$")
     for o in sorted({d for s, d, t in links if d.startswith("o")}
                     | {s for s, d, t in links if s.startswith("o")}):
         reg(o, 3, TIER_COL["o"], f"{site[o]} ({o})")
@@ -279,6 +277,11 @@ def draw():
                     zorder=6, solid_capstyle="round")
         if col_of[k] == 0:
             txt(ax, x - 1.5, yl, lab, fs=6.4, ha="right", z=6, ls=1.24)
+        elif k == "STOCK":
+            # Revision 1 (Reviewer 4): the stock source is the figure's point,
+            # so it is labelled larger and in bold
+            txt(ax, x + BW + 1.1, yl, lab, fs=7.6, w="bold", ha="left", z=6,
+                ls=1.24, c=colour_of[k])
         else:
             txt(ax, x + BW + 1.1, yl, lab, fs=6.4, ha="left", z=6, ls=1.24)
 
@@ -326,7 +329,7 @@ def draw():
     # ---- footer
     card(XL[0] + 1.5, 0.8, (XL[1] - XL[0]) - 3.0, 5.6, "#eef3f9", "#c3d3e6")
     txt(ax, (XL[0] + XL[1]) / 2, 3.6,
-        f"Aggregate yield {float(ratios['aggregate_yield']):.1%}"
+        f"Aggregate ratio {float(ratios['aggregate_yield']):.1%}"
         f"   \u00b7   {float(ratios['into_recycling_t']):,.0f} t into recycling"
         f"   \u00b7   {float(ratios['minerals_out_t']):,.0f} t of minerals "
         f"recovered",

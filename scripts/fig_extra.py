@@ -64,7 +64,7 @@ def framework(save):
         (.237, .225, "#6b4fa0", "3", "THE FORMULATION", "Sec. 3\u20135",
          "availability $\\rightarrow$ selection $\\rightarrow$ flow $\\rightarrow$ "
          "a register in which every change carries its rule",
-         ["Dynamic hypersoft\nstate $A_t$   (G1)",
+         ["Active set $A_t$   (G1)",
           "Deterministic rules\nR1\u2013R6   (G2)",
           "Embedded flow\nprogramme, Eq. (8)",
           "Transition register\n$\\Delta\\mu_t(e)$   (G3)"]),
@@ -398,7 +398,7 @@ def policy2040(save):
     the evidence stops.
     """
     POL = RESULTS / "policy"
-    man = json.load(open(POL / "manifest.json"))
+    man = json.load(open(POL / "manifest.json", encoding="utf-8"))
     lo = pd.read_csv(POL / "projection_low.csv")
     ce = pd.read_csv(POL / "projection_central.csv")
     hi = pd.read_csv(POL / "projection_high.csv")
@@ -484,7 +484,7 @@ def impact(save):
     whether the quantity rests on observed, modelled or assumed input.
     """
     POL = RESULTS / "policy"
-    man = json.load(open(POL / "manifest.json"))
+    man = json.load(open(POL / "manifest.json", encoding="utf-8"))
     ce = pd.read_csv(POL / "projection_central.csv")
     cap = man["assumptions"]["demonstrated_recycling_throughput_t"]
     cum = man["cumulative_2026_2040_t"]

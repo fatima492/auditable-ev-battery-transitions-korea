@@ -41,18 +41,13 @@ OUTDIRS = [Path(a) for a in sys.argv[1:]] or [ROOT / "figures"]
 
 
 def emit(fig, stem):
-    """PDF for the manuscript, PNG preview, and SVG as the editable source.
-
-    The SVG opens directly in Figma, Adobe Illustrator and Inkscape.
-    """
+    """Write the figure as a 600 dpi PNG."""
     for d in OUTDIRS:
-        for sub in ("pdf", "png", "svg"):
+        for sub in ("png",):
             (d / sub).mkdir(parents=True, exist_ok=True)
-        fig.savefig(d / "pdf" / f"{stem}.pdf")
         fig.savefig(d / "png" / f"{stem}.png", dpi=600)
-        fig.savefig(d / "svg" / f"{stem}.svg")
     plt.close(fig)
-    print(f"  wrote pdf/{stem}.pdf, png/{stem}.png and svg/{stem}.svg")
+    print(f"  wrote png/{stem}.png")
 
 
 # ===========================================================================
@@ -409,7 +404,7 @@ def korea_map():
     g["mapped"] = g.zone.notna()
 
     g = g.to_crs(epsg=5179)
-    # 200 m tolerance: invisible at journal print scale, keeps the file light
+    # 200 m tolerance: invisible at print scale, keeps the file light
     g["geometry"] = g.geometry.simplify(200)
     zones = g[g.mapped].dissolve(by="zone",
                                  aggfunc={"share": "first"}).reset_index()

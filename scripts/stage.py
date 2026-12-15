@@ -33,9 +33,9 @@ from devbrsc.scaling import time_scales
 
 
 def man(update=None):
-    m = json.load(open(MAN)) if MAN.exists() else {"seed": SEED}
+    m = json.load(open(MAN, encoding="utf-8")) if MAN.exists() else {"seed": SEED}
     if update:
-        m.update(update); json.dump(m, open(MAN, "w"), indent=2, default=float)
+        m.update(update); json.dump(m, open(MAN, "w", encoding="utf-8"), indent=2, default=float)
     return m
 
 
@@ -68,7 +68,7 @@ def s_base():
                    "activated": len(a.activated), "deactivated": len(a.deactivated)}
                   for a in traj]).to_csv(OUT / "trajectory.csv", index=False)
     (OUT / "rule_firings.txt").write_text(
-        "\n".join(f"t{a.period}: {l}" for a in traj for l in a.log))
+        "\n".join(f"t{a.period}: {l}" for a in traj for l in a.log), encoding="utf-8")
     bounds, n_total, n_ok = compute_bounds(traj=traj)
     pd.DataFrame([{"objective": j, "bpv": bounds.bpv[j], "wpv": bounds.wpv[j],
                    "span": abs(bounds.wpv[j] - bounds.bpv[j])}
@@ -139,7 +139,7 @@ def s_scal():
             "eps_recovers_nonsupported","unreachable_linear","cheb_recovers")
     json.dump({k: (sorted(v) if isinstance(v, set) else v)
                for k, v in sc.items() if k in keep},
-              open(OUT / "scalarisation_detail.json", "w"), indent=2, default=list)
+              open(OUT / "scalarisation_detail.json", "w", encoding="utf-8"), indent=2, default=list)
     man({"scalarisation": {k: sc[k] for k in
          ("n_pareto","n_supported","n_nonsupported","supported_share",
           "cheb_pareto","cheb0_pareto","linear_pareto","grid_pareto","eps_pareto",
@@ -297,7 +297,7 @@ def s_reserve():
 def s_forecast():
     b = cache()["bounds"]
     fe = forecast_error_study(b, n_draws=200)
-    json.dump(fe, open(OUT / "forecast_error.json", "w"), indent=2)
+    json.dump(fe, open(OUT / "forecast_error.json", "w", encoding="utf-8"), indent=2)
     man({"forecast_error": {k: v for k, v in fe.items() if k != "path_counts"}})
     print({k: v for k, v in fe.items() if k != "path_counts"})
 
