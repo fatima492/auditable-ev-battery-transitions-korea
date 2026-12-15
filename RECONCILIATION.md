@@ -1,8 +1,8 @@
 # Reconciliation: manuscript values vs computed values
 
-`scripts/verify.py` compares **41** quantities taken verbatim from the manuscript against the values in `results/`. **41 pass; 0 fail.**
+`scripts/verify.py` compares **92** quantities taken verbatim from the manuscript against the values in `results/`. **92 pass; 0 fail.**
 
-Pass rate by tolerance class: **EXACT (0%)** 17/17; **TAB (1%)** 14/14; **LP (5%)** 10/10.
+Pass rate by tolerance class: **EXACT (0%)** 22/22; **TAB (1%)** 59/59; **LP (5%)** 11/11.
 
 ## Tolerance policy
 
@@ -61,6 +61,57 @@ Per-quantity tolerances are deliberately avoided: they can be set loosely enough
 | MC mean difference                                 | 0.1502         | 0.1502         | exact   | LP (5%)    | PASS      |                                                    |
 | Disruption mean regret [reference]                 | -0.008478      | -0.008478      | exact   | LP (5%)    | PASS      |                                                    |
 | Disruption mean regret [greedy]                    | 0.02172        | 0.02172        | exact   | LP (5%)    | PASS      |                                                    |
+| R1 second-life stock (t)                           | 6.372e+04      | 6.372e+04      | exact   | EXACT (0%) | PASS      |                                                    |
+| R1 four R5 arcs sum (t)                            | 6.372e+04      | 6.372e+04      | exact   | EXACT (0%) | PASS      |                                                    |
+| R1 energy delivered, median (TWh)                  | 8.2            | 8.203          | +0.03%  | TAB (1%)   | PASS      |                                                    |
+| R1 energy delivered, p05 (TWh)                     | 4.25           | 4.245          | -0.11%  | TAB (1%)   | PASS      |                                                    |
+| R1 energy delivered, p95 (TWh)                     | 14.4           | 14.44          | +0.28%  | TAB (1%)   | PASS      |                                                    |
+| R1 NMC service time median (yr)                    | 3              | 2.979          | -0.71%  | TAB (1%)   | PASS      |                                                    |
+| R1 NMC service time p05 (yr)                       | 1.54           | 1.54           | +0.01%  | TAB (1%)   | PASS      |                                                    |
+| R1 NMC service time p95 (yr)                       | 5.21           | 5.211          | +0.01%  | TAB (1%)   | PASS      |                                                    |
+| R1 LFP service time median (yr)                    | 6.4            | 6.381          | -0.29%  | TAB (1%)   | PASS      |                                                    |
+| R1 LFP service time p05 (yr)                       | 3.22           | 3.219          | -0.03%  | TAB (1%)   | PASS      |                                                    |
+| R1 LFP service time p95 (yr)                       | 11.6           | 11.64          | +0.34%  | TAB (1%)   | PASS      |                                                    |
+| R1 NMC draws in 1-6 yr                             | 0.98           | 0.9795         | -0.05%  | TAB (1%)   | PASS      |                                                    |
+| R1 LFP draws above 6 yr                            | 0.56           | 0.5595         | -0.09%  | TAB (1%)   | PASS      |                                                    |
+| R1 stock in service after 5 yr                     | 0.31           | 0.3082         | -0.59%  | TAB (1%)   | PASS      |                                                    |
+| R1 capacity in service at 5 yr (GWh)               | 1.86           | 1.857          | -0.16%  | TAB (1%)   | PASS      |                                                    |
+| R1 nmc622_hydro_central                            | 4,994          | 4,994          | -0.00%  | TAB (1%)   | PASS      |                                                    |
+| R1 nmc622_hydro_low                                | 3,185          | 3,185          | -0.01%  | TAB (1%)   | PASS      |                                                    |
+| R1 nmc622_hydro_high                               | 8,837          | 8,837          | +0.00%  | TAB (1%)   | PASS      |                                                    |
+| R1 nmc622_pyro_central                             | 2,828          | 2,828          | +0.01%  | TAB (1%)   | PASS      |                                                    |
+| R1 nmc811_hydro_central                            | 4,431          | 4,431          | +0.00%  | TAB (1%)   | PASS      |                                                    |
+| R1 lfp_hydro_central                               | 1,192          | 1,192          | -0.04%  | TAB (1%)   | PASS      |                                                    |
+| R1 lfp_hydro_low                                   | 397            | 396.6          | -0.10%  | TAB (1%)   | PASS      |                                                    |
+| R1 lfp_hydro_high                                  | 2,807          | 2,807          | +0.00%  | TAB (1%)   | PASS      |                                                    |
+| R1 leadacid_central                                | 1,387          | 1,387          | +0.03%  | TAB (1%)   | PASS      |                                                    |
+| R1 nmc622_hydro_central_kwh                        | 33.3           | 33.29          | -0.02%  | TAB (1%)   | PASS      |                                                    |
+| R1 lfp_hydro_central_kwh                           | 10.8           | 10.83          | +0.30%  | TAB (1%)   | PASS      |                                                    |
+| R1 li2co3_parity                                   | 113,323        | 113,323        | -0.00%  | TAB (1%)   | PASS      |                                                    |
+| R1 ratio_nmc622_leadacid                           | 3.6            | 3.599          | -0.02%  | TAB (1%)   | PASS      |                                                    |
+| R1 ratio_lfp_leadacid                              | 0.86           | 0.8589         | -0.13%  | TAB (1%)   | PASS      |                                                    |
+| R1 deferral_5pct_median                            | 1.31           | 1.31           | +0.02%  | TAB (1%)   | PASS      |                                                    |
+| R1 deferral_5pct_p05                               | 0.92           | 0.9188         | -0.13%  | TAB (1%)   | PASS      |                                                    |
+| R1 deferral_5pct_p95                               | 1.81           | 1.807          | -0.18%  | TAB (1%)   | PASS      |                                                    |
+| R1 deferral_8pct_median                            | 1.96           | 1.961          | +0.05%  | TAB (1%)   | PASS      |                                                    |
+| R1 pv_loss_per_kwh_5pct_median                     | 4.95           | 4.954          | +0.08%  | TAB (1%)   | PASS      |                                                    |
+| R1 pv_loss_per_kwh_5pct_p05                        | 2.72           | 2.724          | +0.14%  | TAB (1%)   | PASS      |                                                    |
+| R1 pv_loss_per_kwh_5pct_p95                        | 8.14           | 8.135          | -0.06%  | TAB (1%)   | PASS      |                                                    |
+| R1 stock_metal_value_musd                          | 233            | 233.4          | +0.17%  | TAB (1%)   | PASS      |                                                    |
+| R1 pv_loss_5pct_musd                               | 35.2           | 35.16          | -0.11%  | TAB (1%)   | PASS      |                                                    |
+| R1 first year S1 value 10% below S0                | 2,034          | 2,034          | exact   | EXACT (0%) | PASS      |                                                    |
+| R1 s1_2030_pct                                     | -3.2           | -3.195         | +0.15%  | TAB (1%)   | PASS      |                                                    |
+| R1 s1_2035_pct                                     | -12.9          | -12.91         | -0.04%  | TAB (1%)   | PASS      |                                                    |
+| R1 s1_2040_pct                                     | -23.8          | -23.79         | +0.02%  | TAB (1%)   | PASS      |                                                    |
+| R1 s2_2040_pct                                     | -29.6          | -29.63         | -0.09%  | TAB (1%)   | PASS      |                                                    |
+| R1 s0_value                                        | 3,945          | 3,945          | -0.00%  | TAB (1%)   | PASS      |                                                    |
+| R1 s1_2040_lfp_share                               | 0.52           | 0.5227         | +0.53%  | TAB (1%)   | PASS      |                                                    |
+| R1 s1_2040_value_musd                              | 278            | 277.7          | -0.11%  | TAB (1%)   | PASS      |                                                    |
+| R1 s0_2040_value_musd                              | 375            | 375.3          | +0.07%  | TAB (1%)   | PASS      |                                                    |
+| R1 year rho(scale) changes sign                    | 2,035          | 2,035          | exact   | EXACT (0%) | PASS      |                                                    |
+| R1 peak year of observed-cohort arisings           | 2,033          | 2,033          | exact   | EXACT (0%) | PASS      |                                                    |
+| R1 reference minus greedy attainment               | 0.183          | 0.183          | +0.00%  | LP (5%)    | PASS      |                                                    |
+| R1 penalty bound / observed threshold              | 1.33           | 1.329          | -0.04%  | TAB (1%)   | PASS      |                                                    |
 
 ## What is and is not claimed
 

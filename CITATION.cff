@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or the accompanying results, please cite the paper."
+title: "Second-life storage and critical-mineral recovery with auditable network transitions for retired electric-vehicle batteries in South Korea"
+abstract: >-
+  Reference implementation of an auditable planning layer for multi-period
+  reverse logistics network design: six deterministic availability rules, the
+  embedded flow programme, the cause-labelled transition register, the Korean
+  end-of-life reconstruction, and every experiment reported in the paper.
+version: "1.0.0"
+date-released: "2026-09-22"
+license: MIT
+keywords:
+ - Electric-vehicle batteries
+ - Second-life storage
+ - Critical minerals
+ - Battery recycling 
+ - Reverse logistics
+ - Multi-period network planning

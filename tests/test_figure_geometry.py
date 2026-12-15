@@ -90,7 +90,7 @@ def test_every_tier_pair_is_complete():
 
 def test_layout_in_sync_with_the_figure_script():
     src = (Path(__file__).resolve().parents[1]
-           / "scripts" / "make_figures.py").read_text()
+           / "scripts" / "make_figures.py").read_text(encoding="utf-8")
     body = src[src.index("def fig6("):src.index("def fig7(")]
     for col, (x, w) in COL.items():
         assert f'"{col}": ({x:.3f}, {w:.3f})'.replace("(0.", "(.").replace(

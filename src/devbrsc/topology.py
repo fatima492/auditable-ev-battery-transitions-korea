@@ -4,7 +4,7 @@ devb_topology.py
 Topology loader and flow reconciliation for the South Korean DEVB-RSC instance,
 built from the archive `Data_for_paper_EVB_paper.zip`.
 
-Produces the objects a DH-MARL implementation needs:
+Produces the objects the planning layer needs:
 
     Topology     node sets K, H, M, O, N, Q(=G), and the arc set
     FlowSet      a reconciled period flow table (from, to, tonnes)
@@ -16,11 +16,9 @@ WHAT THIS MODULE DOES NOT PROVIDE
 Fixed costs, GHG coefficients, job coefficients, OPRC, ORCY, SLC, ERCY, IMPC,
 ULC, transport rates, criticality thresholds and penalties, and BPV/WPV bounds
 are NOT in the archive. They are inputs to the source MILP, not outputs, and
-must be transcribed from Habib et al. (2026), Energy Conversion and Management
-364, 121651. Every such field is exposed here as `None` so that a downstream
+must be transcribed from the published source-model study (cited in the
+paper). Every such field is exposed here as `None` so that a downstream
 model fails loudly rather than silently using a placeholder.
-
-Author: generated for M. Saeed, DH-MARL manuscript, Stage 4 preparation.
 """
 
 from __future__ import annotations
@@ -502,7 +500,7 @@ MISSING_PARAMETERS: Dict[str, str] = {
 def missing_parameter_table() -> pd.DataFrame:
     return pd.DataFrame(
         [{"symbol": k, "meaning": v,
-          "source": "Habib et al. (2026), ECM 364:121651 — NOT in this archive"}
+          "source": "source-model study (cited in the paper) — NOT in this archive"}
          for k, v in MISSING_PARAMETERS.items()])
 
 

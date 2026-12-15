@@ -9,7 +9,7 @@ description = "Auditable structural change in multi-period reverse logistics net
 readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "MIT"}
-authors = [{name = "Muhammad Saeed", email = "muhammad.saeed@umt.edu.pk"}]
+authors = [{name = "The authors"}]
 dependencies = [
   "numpy>=1.24", "scipy>=1.11", "pandas>=2.0",
   "matplotlib>=3.7", "openpyxl>=3.1", "xlrd>=2.0", "tabulate>=0.9",

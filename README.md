@@ -12,20 +12,77 @@ make all
 make test
 ```
 
+On Windows, use `python make.py all` and `python make.py test` instead (see
+below).
+
 `make all` regenerates the base verification experiments, Korean case-study
 reconciliation, supporting analyses, project figures and numerical verification.
 `make test` runs the regression suite.
 
+### Windows, macOS or any machine without `make`
+
+`make.py` runs the same targets with plain Python, from any folder:
+
+```text
+python -m venv .venv
+.venv\Scripts\activate            (macOS/Linux: source .venv/bin/activate)
+python -m pip install -r requirements.txt
+python make.py all                 results -> figures -> verify
+python make.py test
+```
+
+`python make.py results`, `figures`, `checkfigs`, `verify` and `clean` match
+the Makefile targets. Every script can also be run on its own (for example
+with the Run button of an editor); each one finds the package folder from its
+own location, so the working directory does not matter. Text files are read
+and written as UTF-8 on every platform. The `results` step takes about
+20 minutes on a typical laptop, most of it in `scripts/run_all.py`.
+
+The TeX Gyre Termes fonts that the figures use are bundled in
+`scripts/assets/fonts/` (GUST Font License) and registered by
+`scripts/bundled_fonts.py`, so figures render with the same metrics whether or
+not the font is installed on the machine.
+
 Current checked status for this submission:
 
-- **49/49 regression tests pass** (`pytest -q`), including a layout audit of every figure.
-- **41/41 tracked manuscript quantities pass** the verification harness.
+- **92/92 tracked manuscript quantities pass** the verification harness
+  (41 from the submission, 51 added in Revision 1).
+- **60 regression tests** (49 from the submission, 11 added in Revision 1).
+  In the revision build environment, and on Windows 10 with Python 3.15 and
+  the bundled fonts, 55 tests pass. The 5 figure collision tests
+  (`tests/test_figure_collisions.py`) report overlaps of a few points between
+  the bounding boxes of adjacent text lines and between icons and their
+  labels; they are sensitive to the matplotlib version and font metrics and
+  fail for the original submission package as well. The figure audit
+  (`checkfigs`) reports the same items.
 - The conventional availability-mask ablation is exactly equivalent to the
-  DHSS active-domain representation on all four verification periods.
+  explicit active-set representation on all four verification periods.
 - The Korean source-data repair sensitivity preserves the 11 activations,
   7 deactivations, 4 R5-conditional transitions and the 63,715 t headline
   quantity under the principal duplicate conventions; retaining the duplicate
   leaves a 1,500 t Sejong mass-balance error.
+
+## Revision 1
+
+New analyses answer the reviewers' requests for an energy result, recycling
+economics and chemistry evolution. They were specified in
+`analysis_plan/ANALYSIS_PLAN_R1.md`, whose SHA-256 hash
+(`analysis_plan/ANALYSIS_PLAN_R1.sha256`) was recorded before the code ran;
+every departure is logged in `analysis_plan/DEVIATIONS.md`.
+
+| Script | Produces | Manuscript |
+|---|---|---|
+| `scripts/energy_economics.py` | `results/energy/` A1 capacity fade of the 63,715 t second-life stock; A2 recoverable value by chemistry and route, lead-acid reference, deferral cost; A3 chemistry shift (LFP, sodium-ion); A4 rank correlation by year; A5 interval table; A6 arithmetic checks | Sections 4.4, 5.1-5.3; Tables 7, 10, 11; Fig. 9 |
+| `scripts/fig_energy.py` | `figures/png/second_life_energy_economics.png`, `figures/png/rank_correlation_by_year.png` | Fig. 9; Supplementary Fig. S5 |
+| `src/devbrsc/energy.py` | fade, throughput and value functions | - |
+| `tests/test_energy.py` | 11 regression tests | - |
+| `notebooks/Revision1_Colab.ipynb` | re-runs A1-A6, the figures and the harness in Google Colab | - |
+
+Figure changes in Revision 1: Figure 1 panel (a) reduced to three items per box
+and relabelled (evidence card: the four activations "fit" eligibility gates;
+output card: "selected network"); Sankey stock label enlarged and footer relabelled "aggregate ratio"; period-comparison panel (c)
+widened; "DHSS" labels replaced by "active set". The lifecycle and impact-domain
+figures moved to the Supplementary Material.
 
 ## Verification tolerances
 
@@ -40,7 +97,7 @@ than selected per result:
 | LP | 5% | levels inheriting the declared per-arc transport-cost convention |
 
 The harness exits non-zero if any tracked quantity fails. Current result:
-**41/41 pass**.
+**92/92 pass**.
 
 ## Main directories
 
@@ -53,8 +110,9 @@ data/casestudy/         externally sourced workbooks and provenance notes
 results/                regenerated verification results
 results/casestudy/      Korean reconciliation, transition register and stress tests
 results/policy/         conditional 2040 scenario projection
-figures/                editable SVG, vector PDF and high-resolution PNG outputs
-tests/                  49 regression tests
+figures/png/            600 dpi PNG figures
+figures/icons/          SVG icon inputs to the schematic figures
+tests/                  60 regression tests
 ```
 
 Important generated outputs include:
@@ -96,13 +154,13 @@ historical cause.
 
 ## Figures
 
-The project contains **13 main-manuscript figures and 3 supplementary figures**.
+The revised manuscript contains **11 main-text figures plus one appendix figure**, and the Supplementary Material **6 figures (S1–S6)**.
 All data-driven quantities used by the figures are regenerated from the
 package, and every figure is generated by the figure scripts.
-Editable SVG and vector PDF versions of generated graphics are in `figures/svg/`
-and `figures/pdf/`.
+Every figure is written as a 600 dpi PNG in `figures/png/`; the SVG files in
+`figures/icons/` are icon inputs to the schematic figures, not figures.
 
-The manuscript itself uses the files in `../1_Manuscript_Source/figs/`.
+The manuscript itself uses copies of these files in `../1_Paper/figs/` (and the Supplementary Material in `../5_Supplementary/figs/`).
 
 ## Case-study data provenance
 
@@ -116,7 +174,20 @@ the demand-zone coverage limitation and reconciliation conventions.
 Code under `src/`, `scripts/` and `tests/` is MIT-licensed (`LICENSE`). External
 case-study data retain the terms of their publishers.
 
+## Repository status
+
+The complete reproducibility package is included directly with the manuscript.
+The manuscript's code-availability statement also gives the address of a public
+copy. An archival DOI (e.g. Zenodo) can be added to the availability statement
+before publication.
+
 ## Figure scripts
+
+Figure numbers in this section refer to the scripts' internal numbering from
+the first submission (`fig1`, `fig2`, ... in `ae_figures.py`). In the revised
+manuscript: framework = Fig. 1, map = Fig. 2, formulation = Fig. 4, constraint
+funnel = Fig. 6, Sankey = Fig. 8, controlled instance = Fig. A.1 (12); the
+lifecycle figure is Supplementary Fig. S4.
 
 `scripts/ae_figures.py` draws Figures 1 (framework and study overview), 2
 (battery lifecycle), 3 (map), 5 (one planning period), 6 (constraint funnel and
@@ -127,7 +198,7 @@ nominal size. `scripts/fig_material_sankey.py` draws Figure 9. Every manuscript
 figure is generated by code; none is produced or edited with an
 image-generation model. Icons are glyphs from Font Awesome Free 6.6.0 (icons
 CC BY 4.0, font SIL OFL 1.1), vendored in `scripts/assets/` with their
-licences, so figures stay vector in PDF and SVG. The charging-EV vignette of
+licences. The charging-EV vignette of
 Figure 1 is drawn from polygons and ellipses in `scripts/ae_figures.py`.
 
 In Figures 1, 2, 3, 5, 6, 9 and 13 the field is 3:2 (Figure 6) or 8:5 (the

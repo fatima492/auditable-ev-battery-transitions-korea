@@ -203,7 +203,7 @@ if __name__ == "__main__":
     alt.to_csv(out / "transition_register_summed_duplicates.csv", index=False)
 
     txt = summarise(reg)
-    (out / "TRANSITION_REGISTER_SUMMARY.txt").write_text(txt)
+    (out / "TRANSITION_REGISTER_SUMMARY.txt").write_text(txt, encoding="utf-8")
     print(txt)
 
     h = "h2->m2"
