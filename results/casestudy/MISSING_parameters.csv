@@ -1,0 +1,20 @@
+symbol,meaning,source
+"Cap(h,e), Cap(m), Cap(n,w)",facility throughput capacity by level,source-model study (cited in the paper) — NOT in this archive
+C_fac,fixed activation cost per facility-capacity tuple,source-model study (cited in the paper) — NOT in this archive
+E_fac,facility GHG per tuple,source-model study (cited in the paper) — NOT in this archive
+SI_jobs,job coefficient per tuple,source-model study (cited in the paper) — NOT in this archive
+OPRC_x,purchase cost per battery type,source-model study (cited in the paper) — NOT in this archive
+"ORCY_{x,w}",recycling cost by type and technology,source-model study (cited in the paper) — NOT in this archive
+SLC,second-life processing cost,source-model study (cited in the paper) — NOT in this archive
+ESL,second-life emission factor,source-model study (cited in the paper) — NOT in this archive
+"lambda_{x,y,w}","mineral recovery rate by type, mineral, technology",source-model study (cited in the paper) — NOT in this archive
+"ERCY_{x,w}",process GHG by type and technology,source-model study (cited in the paper) — NOT in this archive
+IMPC_y,import cost for mineral shortfall,source-model study (cited in the paper) — NOT in this archive
+ULC,uncollected-volume penalty,source-model study (cited in the paper) — NOT in this archive
+"CRV, DEVC",contract credit and deviation penalty,source-model study (cited in the paper) — NOT in this archive
+TC_{..},transport cost per tier pair,source-model study (cited in the paper) — NOT in this archive
+"Upsilon_{h,m,n}",node-criticality thresholds,source-model study (cited in the paper) — NOT in this archive
+"vartheta, partial",criticality and complexity penalties,source-model study (cited in the paper) — NOT in this archive
+phi_SL,SOH-based second-life routing fraction,source-model study (cited in the paper) — NOT in this archive
+"BPV_j, WPV_j",objective normalisation bounds,source-model study (cited in the paper) — NOT in this archive
+L_w,technology licensing calendar,source-model study (cited in the paper) — NOT in this archive
