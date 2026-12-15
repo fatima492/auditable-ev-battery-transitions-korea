@@ -48,13 +48,13 @@ understate it by the deregistration rate, which the source does not report.
 ### `Sankey diagrams.xlsx`
 
 Solved material flows for a two-period South Korean EV battery reverse-logistics
-network, exported from the model of Habib et al. (2026).
+network, exported from the published source model (cited in the paper).
 
 | | |
 |---|---|
 | Sheets used | `Sankey Decision Tables` (canonical), `MO_Answers` (non-canonical) |
 | Units | Tonnes |
-| Provenance | Solution export accompanying Habib et al. (2026), *Energy Conversion and Management* **364**, 121651 |
+| Provenance | Solution export accompanying the published source-model study (cited in the paper) |
 
 **This is model output, not model input.** It is used here only to exercise the
 transition register of Section 5. It cannot be used to verify an optimum
@@ -134,7 +134,7 @@ BPV/WPV bounds · the technology licensing calendar.
 
 `topology.py` exposes every one of these as `None` so that a downstream model
 fails loudly rather than running on a placeholder. They must be transcribed from
-Habib et al. (2026) or cited from external evidence.
+the source-model study or cited from external evidence.
 
 One limit is worth stating separately: the aggregate recovery yield of 23.2%
 (Ni:Co:Mn = 59.5:20.9:19.6, a close match to NMC622 stoichiometry at
