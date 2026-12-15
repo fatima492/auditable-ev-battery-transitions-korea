@@ -1,0 +1,13 @@
+year,quantity,baseline,baseline_t,source_of_spread,interval_type,lower_t,upper_t
+2030,"End-of-life arisings, all cohorts",central adoption path,27678.807800314466,adoption path after 2025 (low/high),scenario range,27532.96141960725,27813.66316425597
+2030,"End-of-life arisings, observed cohorts only","declared lifetime, mass, chemistry",24026.007814563352,"joint LHS over lifetime, pack mass, chemistry (512 draws)",5th-95th percentile of stress test,17261.757310518547,32445.62695069532
+2030,"End-of-life arisings, observed cohorts only",net additions as gross inflow,24026.007814563352,added deregistration 1%-2% per year,accounting sensitivity,24026.007814563352,25051.386014190328
+2030,Recoverable value of arisings (US$/t),S0 constant chemistry,3944.921587020109,chemistry shift S1 (LFP) and S2 (LFP + sodium-ion),scenario range,3814.378632536067,3944.921587020109
+2035,"End-of-life arisings, all cohorts",central adoption path,62704.470509737286,adoption path after 2025 (low/high),scenario range,59496.48088179747,65628.42649637557
+2035,"End-of-life arisings, observed cohorts only","declared lifetime, mass, chemistry",26512.991644465445,"joint LHS over lifetime, pack mass, chemistry (512 draws)",5th-95th percentile of stress test,20434.967080765546,29997.447169643277
+2035,"End-of-life arisings, observed cohorts only",net additions as gross inflow,26512.991644465445,added deregistration 1%-2% per year,accounting sensitivity,26512.991644465445,27952.33846690162
+2035,Recoverable value of arisings (US$/t),S0 constant chemistry,3944.921587020109,chemistry shift S1 (LFP) and S2 (LFP + sodium-ion),scenario range,3368.0016590399186,3944.921587020109
+2040,"End-of-life arisings, all cohorts",central adoption path,95123.71871658796,adoption path after 2025 (low/high),scenario range,80324.61164579578,109002.32608114912
+2040,"End-of-life arisings, observed cohorts only","declared lifetime, mass, chemistry",7264.57579623291,"joint LHS over lifetime, pack mass, chemistry (512 draws)",5th-95th percentile of stress test,1640.4607750552816,13689.10324899004
+2040,"End-of-life arisings, observed cohorts only",net additions as gross inflow,7264.57579623291,added deregistration 1%-2% per year,accounting sensitivity,7264.57579623291,7719.763502996065
+2040,Recoverable value of arisings (US$/t),S0 constant chemistry,3944.9215870201087,chemistry shift S1 (LFP) and S2 (LFP + sodium-ion),scenario range,2776.1622471980177,3944.9215870201087
