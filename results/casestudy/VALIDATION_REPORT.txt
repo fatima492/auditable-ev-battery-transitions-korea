@@ -8,15 +8,15 @@ Built from: Data_for_paper_EVB_paper.zip
   |K|,|H|,|M|,|O| = 10, 6, 5, 4
   |N|,|Q|,|X|,|Y| = 4, 3, 2, 5
   Distinct arcs observed in canonical flows : 34
-  Flow-LP variables (Eq. 8 topology)        : 387
+  Flow-LP variables (Eq. 4 topology)        : 387
   Configuration space |A_max|               : 51,018,336
     ratio to the 324-configuration instance : 157,464x
 
-  Implication for Assumption 3. B0 (oracle), the B4 reference and the
-  supervised labels of Sec. 5.6 are all defined by exhaustive search.
+  Implication. The unrestricted oracle and the objective-optimal reference
+  of Sec. 5.6 are both defined by exhaustive search.
   At 7 ms per LP solve, one exhaustive pass costs 99 core-hours per period
   (17 core-days over four periods; 9.1 core-YEARS for the 200-draw Monte Carlo
-  of Sec. 5.8). Exhaustive enumeration is not available at this scale.
+  of Sec. 5.7). Exhaustive enumeration is not available at this scale.
 
 2. FLOW RECONCILIATION
 ------------------------------------------------------------------------------
@@ -71,7 +71,7 @@ T2     A            486 202 182  61 101
        C            569 316 285  95 158
 
   Lithium total is identical across periods: T1=386 t, T2=386 t
-  consistent with the >= DRM constraint of Eq. (8) binding on Li in both.
+  consistent with the >= DRM constraint of Eq. (4) binding on Li in both.
 
 5. RECOVERY YIELD AT THE RECYCLING TIER
 ------------------------------------------------------------------------------
@@ -135,7 +135,7 @@ T2     A            486 202 182  61 101
 8. PARAMETERS NOT IN THE ARCHIVE
 ------------------------------------------------------------------------------
   19 parameter families are required by
-  Eq. (1)-(4) and Eq. (8) but are inputs to the source MILP, not outputs,
+  the source objectives (Supplementary Section S18) and Eq. (4) but are inputs to the source MILP, not outputs,
   and so do not appear in a solution export. See MISSING_parameters.csv.
   Source: the published source-model study (cited in the paper).
 
@@ -144,7 +144,7 @@ T2     A            486 202 182  61 101
   [RESOLVED] T2 Sejong h2 mass creation of 1,500 t — duplicate arc removed.
   [OPEN]     MO_Answers o1 emits 40,000 t against 1,402 t received, with no
              T1 companion table to source it from. Treated as non-canonical.
-  [OPEN]     Period count: archive has 2, Sec. 5 instance has 4, source model
+  [OPEN]     Period count: archive has 2, controlled instance has 4, source model
              has 3. Reconcile before building the horizon.
   [OPEN]     No flows to disposal (p) or mineral markets (q) as distinct
              nodes, so the disposal cost term cannot be calibrated here.

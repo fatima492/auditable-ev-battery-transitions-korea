@@ -1,7 +1,7 @@
 E6 FAITHFULNESS CHECK OF THE EMBEDDED FLOW PROGRAMME
 ========================================================================
 Question: is the published solution a feasible point of the
-constraint system of Eq. (8), given the structure it implies?
+constraint system of Eq. (4), given the structure it implies?
 Tolerance: 1.5 t (the export is rounded to whole tonnes).
 
 C2 conservation: 9/10 satisfied
