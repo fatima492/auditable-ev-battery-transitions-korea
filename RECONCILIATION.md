@@ -12,7 +12,7 @@ There are three classes, fixed in `scripts/verify.py` and restated in the manusc
 |:--|:--|:--|
 | EXACT | 0% | discrete counts, selected configurations, the supportedness partition, which scenarios are infeasible |
 | TAB | 1% | quantities computed directly from the tabulated parameters, with no solver-convention freedom |
-| LP | 5% | levels inheriting the per-arc transport-cost convention, which Table 6 gives only as a range |
+| LP | 5% | levels inheriting the per-arc transport-cost convention, which Table 16 gives only as a range |
 
 Per-quantity tolerances are deliberately avoided: they can be set loosely enough that no disagreement is recordable. `verify.py` exits non-zero if any row fails.
 
@@ -63,9 +63,9 @@ Per-quantity tolerances are deliberately avoided: they can be set loosely enough
 | Disruption mean regret [greedy]                    | 0.02172        | 0.02172        | exact   | LP (5%)    | PASS      |                                                    |
 | R1 second-life stock (t)                           | 6.372e+04      | 6.372e+04      | exact   | EXACT (0%) | PASS      |                                                    |
 | R1 four R5 arcs sum (t)                            | 6.372e+04      | 6.372e+04      | exact   | EXACT (0%) | PASS      |                                                    |
-| R1 energy delivered, median (TWh)                  | 8.2            | 8.203          | +0.03%  | TAB (1%)   | PASS      |                                                    |
-| R1 energy delivered, p05 (TWh)                     | 4.25           | 4.245          | -0.11%  | TAB (1%)   | PASS      |                                                    |
-| R1 energy delivered, p95 (TWh)                     | 14.4           | 14.44          | +0.28%  | TAB (1%)   | PASS      |                                                    |
+| R1 energy delivered, median (TWh)                  | 7.1            | 7.117          | +0.24%  | TAB (1%)   | PASS      |                                                    |
+| R1 energy delivered, p05 (TWh)                     | 3.72           | 3.716          | -0.11%  | TAB (1%)   | PASS      |                                                    |
+| R1 energy delivered, p95 (TWh)                     | 12.3           | 12.27          | -0.24%  | TAB (1%)   | PASS      |                                                    |
 | R1 NMC service time median (yr)                    | 3              | 2.979          | -0.71%  | TAB (1%)   | PASS      |                                                    |
 | R1 NMC service time p05 (yr)                       | 1.54           | 1.54           | +0.01%  | TAB (1%)   | PASS      |                                                    |
 | R1 NMC service time p95 (yr)                       | 5.21           | 5.211          | +0.01%  | TAB (1%)   | PASS      |                                                    |
@@ -75,7 +75,7 @@ Per-quantity tolerances are deliberately avoided: they can be set loosely enough
 | R1 NMC draws in 1-6 yr                             | 0.98           | 0.9795         | -0.05%  | TAB (1%)   | PASS      |                                                    |
 | R1 LFP draws above 6 yr                            | 0.56           | 0.5595         | -0.09%  | TAB (1%)   | PASS      |                                                    |
 | R1 stock in service after 5 yr                     | 0.31           | 0.3082         | -0.59%  | TAB (1%)   | PASS      |                                                    |
-| R1 capacity in service at 5 yr (GWh)               | 1.86           | 1.857          | -0.16%  | TAB (1%)   | PASS      |                                                    |
+| R1 capacity in service at 5 yr (GWh)               | 1.38           | 1.38           | +0.02%  | TAB (1%)   | PASS      |                                                    |
 | R1 nmc622_hydro_central                            | 4,994          | 4,994          | -0.00%  | TAB (1%)   | PASS      |                                                    |
 | R1 nmc622_hydro_low                                | 3,185          | 3,185          | -0.01%  | TAB (1%)   | PASS      |                                                    |
 | R1 nmc622_hydro_high                               | 8,837          | 8,837          | +0.00%  | TAB (1%)   | PASS      |                                                    |
@@ -90,13 +90,13 @@ Per-quantity tolerances are deliberately avoided: they can be set loosely enough
 | R1 li2co3_parity                                   | 113,323        | 113,323        | -0.00%  | TAB (1%)   | PASS      |                                                    |
 | R1 ratio_nmc622_leadacid                           | 3.6            | 3.599          | -0.02%  | TAB (1%)   | PASS      |                                                    |
 | R1 ratio_lfp_leadacid                              | 0.86           | 0.8589         | -0.13%  | TAB (1%)   | PASS      |                                                    |
-| R1 deferral_5pct_median                            | 1.31           | 1.31           | +0.02%  | TAB (1%)   | PASS      |                                                    |
-| R1 deferral_5pct_p05                               | 0.92           | 0.9188         | -0.13%  | TAB (1%)   | PASS      |                                                    |
-| R1 deferral_5pct_p95                               | 1.81           | 1.807          | -0.18%  | TAB (1%)   | PASS      |                                                    |
-| R1 deferral_8pct_median                            | 1.96           | 1.961          | +0.05%  | TAB (1%)   | PASS      |                                                    |
-| R1 pv_loss_per_kwh_5pct_median                     | 4.95           | 4.954          | +0.08%  | TAB (1%)   | PASS      |                                                    |
-| R1 pv_loss_per_kwh_5pct_p05                        | 2.72           | 2.724          | +0.14%  | TAB (1%)   | PASS      |                                                    |
-| R1 pv_loss_per_kwh_5pct_p95                        | 8.14           | 8.135          | -0.06%  | TAB (1%)   | PASS      |                                                    |
+| R1 deferral_5pct_median                            | 1.52           | 1.517          | -0.21%  | TAB (1%)   | PASS      |                                                    |
+| R1 deferral_5pct_p05                               | 1.16           | 1.159          | -0.05%  | TAB (1%)   | PASS      |                                                    |
+| R1 deferral_5pct_p95                               | 1.93           | 1.934          | +0.23%  | TAB (1%)   | PASS      |                                                    |
+| R1 deferral_8pct_median                            | 2.28           | 2.276          | -0.18%  | TAB (1%)   | PASS      |                                                    |
+| R1 pv_loss_per_kwh_5pct_median                     | 5.47           | 5.466          | -0.08%  | TAB (1%)   | PASS      |                                                    |
+| R1 pv_loss_per_kwh_5pct_p05                        | 3.06           | 3.056          | -0.13%  | TAB (1%)   | PASS      |                                                    |
+| R1 pv_loss_per_kwh_5pct_p95                        | 8.65           | 8.651          | +0.02%  | TAB (1%)   | PASS      |                                                    |
 | R1 stock_metal_value_musd                          | 233            | 233.4          | +0.17%  | TAB (1%)   | PASS      |                                                    |
 | R1 pv_loss_5pct_musd                               | 35.2           | 35.16          | -0.11%  | TAB (1%)   | PASS      |                                                    |
 | R1 first year S1 value 10% below S0                | 2,034          | 2,034          | exact   | EXACT (0%) | PASS      |                                                    |
@@ -117,6 +117,6 @@ Per-quantity tolerances are deliberately avoided: they can be set loosely enough
 
 The manuscript's values are held in `manuscript_values.json` and are compared here against `results/`, which `scripts/run_all.py` regenerates from the parameter table. Where the text and the code disagree, the text is written to the computed values; the tolerances are not widened to accommodate a reported figure.
 
-This is a self-consistency check between manuscript and code, not an independent reimplementation. It establishes that every number in Sections 6 and 7 can be regenerated; it does not establish that the model is the right model, which is what the case study and the benchmarks of Section 6.4 are for.
+This is a self-consistency check between manuscript and code, not an independent reimplementation. It establishes that every number in Section 5 can be regenerated; it does not establish that the model is the right model, which is what the case study and the benchmarks of Section 5.6 are for.
 
 Generated by `scripts/verify.py`. Do not edit by hand.

@@ -25,9 +25,9 @@ figures:
 	python scripts/redesign_schematics.py
 	python scripts/redesign_data_network_map.py
 	python scripts/flourish_figures.py
-	python scripts/fig_material_sankey.py
 	python scripts/fig_energy.py
-	python scripts/ae_figures.py   # last: Figures 1, 2 and 13 supersede earlier drafts
+	python scripts/ae_figures.py
+	python scripts/pptx_figures.py   # last: Figures 1, 4, 8 and 12, editable deck and PNGs
 	python scripts/check_figures.py
 	@echo "copy figures/png/*.png into ../1_Paper/figs/ to update the manuscript"
 

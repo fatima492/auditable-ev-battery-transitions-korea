@@ -18,7 +18,6 @@ ROOT = Path(__file__).resolve().parents[1]
 
 # ---------------------------------------------------------------- typography
 # Matches scripts/make_figures.py so redesigned and untouched figures agree.
-import bundled_fonts  # noqa: E402,F401  vendored TeX Gyre Termes
 plt.rcParams.update({
     "font.family": "serif",
     "font.serif": ["TeX Gyre Termes", "Nimbus Roman", "DejaVu Serif"],

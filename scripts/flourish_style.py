@@ -21,7 +21,6 @@ from matplotlib.patches import FancyArrowPatch, FancyBboxPatch, PathPatch, Polyg
 from matplotlib.path import Path as MPath
 
 # ---------------------------------------------------------------- typography
-import bundled_fonts  # noqa: E402,F401  vendored TeX Gyre Termes
 plt.rcParams.update({
     "font.family": "serif",
     "font.serif": ["TeX Gyre Termes", "Nimbus Roman", "DejaVu Serif"],

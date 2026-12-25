@@ -14,7 +14,7 @@ and applied BY CLASS rather than chosen per quantity.
     TAB     1%    quantities computed directly from the tabulated parameters
                   with no solver-convention freedom.
     LP      5%    levels that inherit the per-arc transport-cost convention,
-                  which Table 6 gives only as a range.
+                  which Table 16 gives only as a range.
 
 Per-quantity tolerances are deliberately avoided: they can be set loosely
 enough that no disagreement is recordable. Anything that fails is reported as a
@@ -157,6 +157,51 @@ def main() -> int:
     check("Disruption mean regret [greedy]", MV["regret_greedy"],
           float(disr.greedy_regret.dropna().mean()), LP)
 
+
+    # ---------------- Revision 1: energy, value and chemistry (TAB/EXACT) ----
+    # Computed from declared ranges and cited prices (results/energy/summary.json,
+    # analysis_plan/ANALYSIS_PLAN_R1.md); no solver convention enters, so TAB.
+    E = json.load(open(RESULTS / "energy" / "summary.json"))
+    R1 = MV["revision1"]
+    a1, a2, a3, a4, a6 = E["A1"], E["A2"], E["A3"], E["A4"], E["A6"]
+    check("R1 second-life stock (t)", R1["stock_t"], a1["stock_t"], EXACT)
+    check("R1 four R5 arcs sum (t)", R1["r5_arc_sum_t"], a6["r5_arc_sum_t"], EXACT)
+    check("R1 energy delivered, median (TWh)", R1["throughput_TWh_median"], a1["throughput_GWh_median"] / 1000, TAB)
+    check("R1 energy delivered, p05 (TWh)", R1["throughput_TWh_p05"], a1["throughput_GWh_p05"] / 1000, TAB)
+    check("R1 energy delivered, p95 (TWh)", R1["throughput_TWh_p95"], a1["throughput_GWh_p95"] / 1000, TAB)
+    for c in ("nmc", "lfp"):
+        C = c.upper()
+        for q in ("median", "p05", "p95"):
+            check(f"R1 {C} service time {q} (yr)", R1[f"{c}_service_{q}"], a1[f"service_years_{C}_{q}"], TAB)
+    check("R1 NMC draws in 1-6 yr", R1["share_nmc_1_6y"], a1["share_NMC_in_1_6y"], TAB)
+    check("R1 LFP draws above 6 yr", R1["share_lfp_above6y"], a1["share_LFP_in_6_30y"], TAB)
+    check("R1 stock in service after 5 yr", R1["stock_in_service_5y"], a1["stock_share_in_service_after_5y_median"], TAB)
+    check("R1 capacity in service at 5 yr (GWh)", R1["cap_year5_GWh"], a1["cap_year5_median_GWh"], TAB)
+    for k, j in (("nmc622_hydro_central", "nmc622_hydro_central_usd_t"), ("nmc622_hydro_low", "nmc622_hydro_low_usd_t"),
+                 ("nmc622_hydro_high", "nmc622_hydro_high_usd_t"), ("nmc622_pyro_central", "nmc622_pyro_central_usd_t"),
+                 ("nmc811_hydro_central", "nmc811_hydro_central_usd_t"), ("lfp_hydro_central", "lfp_hydro_central_usd_t"),
+                 ("lfp_hydro_low", "lfp_hydro_low_usd_t"), ("lfp_hydro_high", "lfp_hydro_high_usd_t"),
+                 ("leadacid_central", "leadacid_central_usd_t"), ("nmc622_hydro_central_kwh", "nmc622_hydro_central_usd_kWh"),
+                 ("lfp_hydro_central_kwh", "lfp_hydro_central_usd_kWh"), ("li2co3_parity", "li2co3_price_for_lfp_parity_usd_t"),
+                 ("ratio_nmc622_leadacid", "ratio_nmc622_to_leadacid_central"), ("ratio_lfp_leadacid", "ratio_lfp_to_leadacid_central"),
+                 ("deferral_5pct_median", "deferral_threshold_5pct_median"), ("deferral_5pct_p05", "deferral_threshold_5pct_p05"),
+                 ("deferral_5pct_p95", "deferral_threshold_5pct_p95"), ("deferral_8pct_median", "deferral_threshold_8pct_median"),
+                 ("pv_loss_per_kwh_5pct_median", "pv_loss_5pct_per_entry_kWh_median"),
+                 ("pv_loss_per_kwh_5pct_p05", "pv_loss_5pct_per_entry_kWh_p05"),
+                 ("pv_loss_per_kwh_5pct_p95", "pv_loss_5pct_per_entry_kWh_p95"),
+                 ("stock_metal_value_musd", "stock_metal_value_median_musd"), ("pv_loss_5pct_musd", "pv_loss_5pct_median_musd")):
+        check(f"R1 {k}", R1[k], a2[j], TAB)
+    check("R1 first year S1 value 10% below S0", R1["first_year_10pct"], a3["first_year_S1_value_per_t_10pct_below_S0"], EXACT)
+    for k, j in (("s1_2030_pct", "S1_vs_S0_2030_pct"), ("s1_2035_pct", "S1_vs_S0_2035_pct"),
+                 ("s1_2040_pct", "S1_vs_S0_2040_pct"), ("s2_2040_pct", "S2_vs_S0_2040_pct"),
+                 ("s0_value", "S0_2030_value_usd_per_t"), ("s1_2040_lfp_share", "S1_2040_lfp_share"),
+                 ("s1_2040_value_musd", "S1_2040_value_musd"), ("s0_2040_value_musd", "S0_2040_value_musd")):
+        check(f"R1 {k}", R1[k], a3[j], TAB)
+    check("R1 year rho(scale) changes sign", R1["rho_sign_change_year"], a4["scale_rho_sign_change_year"], EXACT)
+    check("R1 peak year of observed-cohort arisings", R1["eol_peak_year"], a4["observed_cohort_eol_peak_year"], EXACT)
+    check("R1 reference minus greedy attainment", R1["reference_minus_greedy"], a6["reference_minus_greedy"], LP)
+    check("R1 penalty bound / observed threshold", R1["ulc_bound_over_observed"], a6["ulc_bound_over_observed"], TAB)
+
     df = pd.DataFrame(ROWS, columns=["Quantity", "Manuscript", "Computed",
                                      "Delta", "Class", "Verdict", "Note"])
     df.to_csv(RESULTS / "verification.csv", index=False)
@@ -187,7 +232,7 @@ def main() -> int:
         "| TAB | 1% | quantities computed directly from the tabulated "
         "parameters, with no solver-convention freedom |",
         "| LP | 5% | levels inheriting the per-arc transport-cost convention, "
-        "which Table 6 gives only as a range |", "",
+        "which Table 16 gives only as a range |", "",
         "Per-quantity tolerances are deliberately avoided: they can be set "
         "loosely enough that no disagreement is recordable. `verify.py` exits "
         "non-zero if any row fails.", "",
@@ -201,9 +246,9 @@ def main() -> int:
         "are not widened to accommodate a reported figure.", "",
         "This is a self-consistency check between manuscript and code, not an "
         "independent reimplementation. It establishes that every number in "
-        "Sections 6 and 7 can be regenerated; it does not establish that the "
+        "Section 5 can be regenerated; it does not establish that the "
         "model is the right model, which is what the case study and the "
-        "benchmarks of Section 6.4 are for.", "",
+        "benchmarks of Section 5.6 are for.", "",
         "Generated by `scripts/verify.py`. Do not edit by hand.",
     ]
     (ROOT / "RECONCILIATION.md").write_text("\n".join(lines) + "\n")

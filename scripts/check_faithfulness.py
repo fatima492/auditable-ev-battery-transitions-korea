@@ -2,7 +2,7 @@
 """E6 -- faithfulness check of the embedded flow programme.
 
 The question: given the structural configuration implied by the published
-solution, is that solution a FEASIBLE POINT of the constraint system of Eq. (8)?
+solution, is that solution a FEASIBLE POINT of the constraint system of Eq. (4)?
 
 This is the cheapest decisive test available on the case-study data. It needs no
 cost, capacity or emission parameters -- only the constraint structure -- so it
@@ -94,7 +94,7 @@ def main(data_dir: str, out_dir: str) -> None:
     L = ["E6 FAITHFULNESS CHECK OF THE EMBEDDED FLOW PROGRAMME",
          "=" * 72,
          "Question: is the published solution a feasible point of the",
-         "constraint system of Eq. (8), given the structure it implies?",
+         "constraint system of Eq. (4), given the structure it implies?",
          f"Tolerance: {TOL} t (the export is rounded to whole tonnes).", ""]
     for fam, g in df.groupby("family"):
         ok = int(g.satisfied.sum())
@@ -109,7 +109,7 @@ def main(data_dir: str, out_dir: str) -> None:
     L.append("")
     if n_ok == n:
         L += ["The published solution is admitted by the constraint system.",
-              "The relaxation of Eq. (8) is therefore faithful on this network:",
+              "The relaxation of Eq. (4) is therefore faithful on this network:",
               "it does not exclude the incumbent optimum. This does NOT show the",
               "programme would REPRODUCE that solution, which would additionally",
               "require the cost, capacity and emission parameters the published",
@@ -121,11 +121,11 @@ def main(data_dir: str, out_dir: str) -> None:
               "carries a defect the reconciliation has not caught."]
 
     txt = "\n".join(L)
-    (out / "FAITHFULNESS_CHECK.txt").write_text(txt, encoding="utf-8")
+    (out / "FAITHFULNESS_CHECK.txt").write_text(txt)
     json.dump({"constraints": n, "satisfied": n_ok,
                "families": {f: int(g.satisfied.sum()) for f, g in df.groupby("family")},
                "tolerance_t": TOL},
-              open(out / "faithfulness_manifest.json", "w", encoding="utf-8"), indent=2)
+              open(out / "faithfulness_manifest.json", "w"), indent=2)
     print(txt)
 
 

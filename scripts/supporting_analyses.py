@@ -1,25 +1,27 @@
 #!/usr/bin/env python3
 """Supporting audit analyses for the planning layer.
 
-Produces five audit-focused outputs without altering the base experiment:
+Produces six audit-focused outputs without altering the base experiment:
   1) conventional time-indexed availability-mask equivalence;
   2) source-data repair sensitivity;
   3) joint Latin-hypercube stress test of Korean end-of-life forecast assumptions;
   4) transparent second-life energy-equivalent scenario envelope;
-  5) stock-to-gross-inflow sensitivity under declared deregistration scenarios.
+  5) stock-to-gross-inflow sensitivity under declared deregistration scenarios;
+  6) lognormal instead of Weibull lifetime, with the same mean and variance.
 
 All scenario ranges are declared inputs, not estimated confidence intervals.
 """
 from __future__ import annotations
 
-import sys, time
+import math, sys, time
 from pathlib import Path
 import numpy as np
 import pandas as pd
-from scipy.stats import qmc, spearmanr
+from scipy.stats import lognorm, qmc, spearmanr
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'src'))
+sys.path.insert(0, str(ROOT / 'scripts'))
 
 from devbrsc import params as P
 from devbrsc import rules as R
@@ -204,15 +206,50 @@ def stock_to_gross_inflow_sensitivity():
     df.to_csv(CASE/'gross_inflow_sensitivity.csv', index=False)
     return rows
 
+def lifetime_distribution_sensitivity():
+    """Replace the Weibull lifetime by a lognormal with the same mean and variance.
+
+    Moment matching isolates the effect of the distribution's shape. Reported for
+    the central adoption path (all cohorts) and for the observed cohorts alone.
+    """
+    import project_2040 as p40
+    asm = EOLAssumptions()
+    k, lam = asm.weibull_shape, asm.weibull_scale_years
+    mean = lam*math.gamma(1 + 1/k)
+    var = lam**2*math.gamma(1 + 2/k) - mean**2
+    s2 = math.log(1 + var/mean**2)
+    ln = lognorm(s=math.sqrt(s2), scale=mean*math.exp(-s2/2))
+    cdf = {'weibull': lambda a: 1 - math.exp(-((max(a, 0.0)/lam)**k)),
+           'lognormal': lambda a: float(ln.cdf(max(a, 0.0)))}
+    pack = asm.share_nmc*asm.pack_mass_t_nmc + (1-asm.share_nmc)*asm.pack_mass_t_lfp
+    obs = p40.observed_inflow()
+    central = {s.name: s for s in p40.SCENARIOS}['central']
+    allc = pd.concat([obs, p40.projected_inflow(central, float(obs.loc[p40.LAST_OBS]))])
+    rows = []
+    for name, inflow in (('all cohorts, central path', allc), ('observed cohorts', obs)):
+        for y in (2025, 2030, 2035, 2040):
+            t = {d: pack*sum(float(n)*(F(y-int(c)) - F(y-int(c)-1))
+                             for c, n in inflow.items() if int(c) < y)
+                 for d, F in cdf.items()}
+            rows.append({'cohorts': name, 'year': y, 'mean_life_years': mean,
+                         'sd_life_years': math.sqrt(var),
+                         'weibull_t': t['weibull'], 'lognormal_t': t['lognormal'],
+                         'change_pct': 100*(t['lognormal']/t['weibull'] - 1)})
+    pd.DataFrame(rows).to_csv(CASE/'lifetime_distribution_sensitivity.csv', index=False)
+    return rows
+
+
 def second_life_envelope():
     carry=pd.read_csv(CASE/'second_life_carryover.csv')
     mass=float(carry['T2_out'].sum())
     rows=[]
-    scenarios=[('low',120,0.70),('central',150,0.75),('high',180,0.80)] # kWh/t, fraction
-    for name,esp,soh in scenarios:
+    # NMC kWh/t, LFP kWh/t, NMC share of the stock, usable SoH
+    scenarios=[('low',120,90,0.50,0.70),('central',150,110,0.65,0.75),('high',180,130,0.80,0.80)]
+    for name,e_nmc,e_lfp,share,soh in scenarios:
+        esp=share*e_nmc+(1-share)*e_lfp
         usable_gwh=mass*esp*soh/1e6
         for service_y in (0,5,10):
-            rows.append({'scenario':name,'second_life_mass_t':mass,'pack_specific_energy_kWh_per_t':esp,'usable_SOH_fraction':soh,'usable_energy_GWh':usable_gwh,'service_years_before_recycling':service_y,'critical_mineral_delay_tonne_years':mass*service_y})
+            rows.append({'scenario':name,'second_life_mass_t':mass,'nmc_specific_energy_kWh_per_t':e_nmc,'lfp_specific_energy_kWh_per_t':e_lfp,'nmc_share':share,'pack_specific_energy_kWh_per_t':esp,'usable_SOH_fraction':soh,'usable_energy_GWh':usable_gwh,'service_years_before_recycling':service_y,'critical_mineral_delay_tonne_years':mass*service_y})
     pd.DataFrame(rows).to_csv(CASE/'second_life_energy_envelope.csv',index=False)
     return rows
 
@@ -224,6 +261,7 @@ def main():
     print('data-repair sensitivity...'); print(pd.DataFrame(data_repair_sensitivity()).to_string(index=False))
     print('EOL Latin-hypercube stress test...'); q,s=eol_lhs(); print(pd.DataFrame(q).to_string(index=False))
     print('stock-to-gross-inflow sensitivity...'); print(pd.DataFrame(stock_to_gross_inflow_sensitivity()).to_string(index=False))
+    print('lifetime distribution, Weibull against lognormal...'); print(pd.DataFrame(lifetime_distribution_sensitivity()).to_string(index=False))
     print('second-life energy envelope...'); sl=second_life_envelope(); print(pd.DataFrame(sl).query("scenario=='central'").to_string(index=False))
 
 if __name__=='__main__': main()

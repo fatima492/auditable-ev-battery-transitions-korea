@@ -33,7 +33,7 @@ def energy_economics_figure():
     rel = pd.read_csv(RES / "a1_release_timing.csv")
     val = pd.read_csv(RES / "a2_recoverable_value.csv")
     chem = pd.read_csv(RES / "a3_chemistry_shift.csv")
-    summ = json.load(open(RES / "summary.json", encoding="utf-8"))
+    summ = json.load(open(RES / "summary.json"))
 
     fig, axs = plt.subplots(2, 2, figsize=(6.0, 4.9))
     fig.subplots_adjust(hspace=0.62, wspace=0.40)
@@ -113,7 +113,7 @@ def energy_economics_figure():
 
 def rank_figure():
     d = pd.read_csv(RES / "a4_rank_correlation_by_year.csv")
-    summ = json.load(open(RES / "summary.json", encoding="utf-8"))["A4"]
+    summ = json.load(open(RES / "summary.json"))["A4"]
     names = {"weibull_scale_years": "Weibull scale (lifetime)", "weibull_shape": "Weibull shape",
              "pack_mass_t_nmc": "NMC pack mass", "pack_mass_t_lfp": "LFP pack mass",
              "share_nmc": "NMC share"}

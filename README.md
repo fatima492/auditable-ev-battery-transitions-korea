@@ -12,49 +12,19 @@ make all
 make test
 ```
 
-On Windows, use `python make.py all` and `python make.py test` instead (see
-below).
-
 `make all` regenerates the base verification experiments, Korean case-study
 reconciliation, supporting analyses, project figures and numerical verification.
 `make test` runs the regression suite.
-
-### Windows, macOS or any machine without `make`
-
-`make.py` runs the same targets with plain Python, from any folder:
-
-```text
-python -m venv .venv
-.venv\Scripts\activate            (macOS/Linux: source .venv/bin/activate)
-python -m pip install -r requirements.txt
-python make.py all                 results -> figures -> verify
-python make.py test
-```
-
-`python make.py results`, `figures`, `checkfigs`, `verify` and `clean` match
-the Makefile targets. Every script can also be run on its own (for example
-with the Run button of an editor); each one finds the package folder from its
-own location, so the working directory does not matter. Text files are read
-and written as UTF-8 on every platform. The `results` step takes about
-20 minutes on a typical laptop, most of it in `scripts/run_all.py`.
-
-The TeX Gyre Termes fonts that the figures use are bundled in
-`scripts/assets/fonts/` (GUST Font License) and registered by
-`scripts/bundled_fonts.py`, so figures render with the same metrics whether or
-not the font is installed on the machine.
 
 Current checked status for this submission:
 
 - **92/92 tracked manuscript quantities pass** the verification harness
   (41 from the submission, 51 added in Revision 1).
 - **60 regression tests** (49 from the submission, 11 added in Revision 1).
-  In the revision build environment, and on Windows 10 with Python 3.15 and
-  the bundled fonts, 55 tests pass. The 5 figure collision tests
-  (`tests/test_figure_collisions.py`) report overlaps of a few points between
-  the bounding boxes of adjacent text lines and between icons and their
-  labels; they are sensitive to the matplotlib version and font metrics and
-  fail for the original submission package as well. The figure audit
-  (`checkfigs`) reports the same items.
+  58 pass in the revision build environment. The other two are figure-layout
+  checks (`fig2`, the battery lifecycle, and `fig3`, the network map): they
+  measure label and arrow spacing with the fonts installed (TeX Gyre Termes is
+  expected) and do not test any number.
 - The conventional availability-mask ablation is exactly equivalent to the
   explicit active-set representation on all four verification periods.
 - The Korean source-data repair sensitivity preserves the 11 activations,
@@ -77,12 +47,15 @@ every departure is logged in `analysis_plan/DEVIATIONS.md`.
 | `src/devbrsc/energy.py` | fade, throughput and value functions | - |
 | `tests/test_energy.py` | 11 regression tests | - |
 | `notebooks/Revision1_Colab.ipynb` | re-runs A1-A6, the figures and the harness in Google Colab | - |
+| `notebooks/Revision1_VSCode.ipynb` | the same steps run locally in VS Code, in a temporary copy of the package | - |
 
-Figure changes in Revision 1: Figure 1 panel (a) reduced to three items per box
-and relabelled (evidence card: the four activations "fit" eligibility gates;
-output card: "selected network"); Sankey stock label enlarged and footer relabelled "aggregate ratio"; period-comparison panel (c)
-widened; "DHSS" labels replaced by "active set". The lifecycle and impact-domain
-figures moved to the Supplementary Material.
+Figure changes in Revision 1: Figures 1, 4, 8 and 12 redrawn as editable
+PowerPoint shapes (see "Figure scripts" below); in Figure 1 the evidence entry
+says that the four activations "fit" eligibility gates; in Figure 8 the
+second-life stock label is enlarged and the ratio is labelled "aggregate ratio";
+panel (c) of the period comparison (Figure 11) is widened; "DHSS" labels are
+replaced by "active set". The lifecycle and impact-domain figures moved to the
+Supplementary Material.
 
 ## Verification tolerances
 
@@ -123,6 +96,7 @@ Important generated outputs include:
 - `results/casestudy/eol_lhs_quantiles.csv`
 - `results/casestudy/eol_lhs_sensitivity.csv`
 - `results/casestudy/gross_inflow_sensitivity.csv`
+- `results/casestudy/lifetime_distribution_sensitivity.csv`
 - `results/casestudy/second_life_energy_envelope.csv`
 - `results/search_validation.csv`
 - `results/search_anytime.csv`
@@ -186,7 +160,7 @@ before publication.
 Figure numbers in this section refer to the scripts' internal numbering from
 the first submission (`fig1`, `fig2`, ... in `ae_figures.py`). In the revised
 manuscript: framework = Fig. 1, map = Fig. 2, formulation = Fig. 4, constraint
-funnel = Fig. 6, Sankey = Fig. 8, controlled instance = Fig. A.1 (12); the
+funnel = Fig. 6, Sankey = Fig. 8, controlled instance = Fig. 12; the
 lifecycle figure is Supplementary Fig. S4.
 
 `scripts/ae_figures.py` draws Figures 1 (framework and study overview), 2
@@ -194,40 +168,41 @@ lifecycle figure is Supplementary Fig. S4.
 availability waterfall, read from `results/trajectory.csv` and
 `results/rule_firings.txt`) and 13 (controlled instance, read from
 `src/devbrsc/params.py`), all at the 6.5-inch text width so fonts print at their
-nominal size. `scripts/fig_material_sankey.py` draws Figure 9. Every manuscript
-figure is generated by code; none is produced or edited with an
-image-generation model. Icons are glyphs from Font Awesome Free 6.6.0 (icons
-CC BY 4.0, font SIL OFL 1.1), vendored in `scripts/assets/` with their
-licences. The charging-EV vignette of
-Figure 1 is drawn from polygons and ellipses in `scripts/ae_figures.py`.
+nominal size. The versions of 1, 5 and 13 in that file are earlier drafts and
+are not used.
 
-In Figures 1, 2, 3, 5, 6, 9 and 13 the field is 3:2 (Figure 6) or 8:5 (the
-rest) at the text width, the icons are set at a common scale, and every label
-is fitted to the card that holds it by `ae_figures.text_w` / `fit`, so no label
-can overrun its box at any future edit. Setting `AE_MIN_FS=7.5` reports any
-label the fitter had to take below that size, and `AE_MIN_FS=20` prints the
-size chosen for every label.
+Manuscript Figures 1, 4, 8 and 12 are built by `scripts/pptx_figures.py` as
+native PowerPoint shapes. It writes `figures/editable_figures.pptx`, one figure
+per slide, and exports each slide as a 600 dpi PNG (LibreOffice and Poppler are
+needed for the export only). The four figures differ on purpose in layout, palette and typeface. Text, boxes and arrows can all be edited in
+PowerPoint; the slides are twice the printed size, so 16 pt on the slide prints
+at 8 pt. The Sankey widths are computed from `results/casestudy/` through
+`scripts/fig_material_sankey.py`, so a change of data needs a rerun, not a
+manual edit. To export a slide by hand, save it as PNG and crop the white margin
+above and below the figure.
 
-Figure 1 is the exception to the field rule. At 3:2 the four columns of panel
-(a) and the five of panel (b) force the qualifying lines below 6.5 pt at the
-text width, so its field is 6.5 × 5.6 in. Within it, `card_column` and
-`row_column` compute every card's height from its own content and reduce the
-column's type size only if the stack would otherwise overrun its panel, so no
-label can leave its box; the smallest label in the figure sets at 7.0 pt. Its
-in-card section references are set as `§4.1` rather than `Section 4.1` to buy
-that width; the panel headers and the manuscript body keep the long form. The
-step arrow sets the gutter width in both panels: the panel (b) grid is 11.446
-wide on a 1.50 gutter, which pays for an arrow with clear air on both sides.
+The small plots inside Figures 1, 4 and 12 come from the package too: the EV
+registrations and province boundaries, the active sets returned by
+`devbrsc.rules.run_rules`, the period-2 reference selection in
+`results/selectors.csv`, and the transition register. The two networks under
+"Problem" and "Gap" in Figure 1, and the highlighted levels, fuzzy number and flow
+widths and score bars in Figure 4, are illustrations.
+
+Pictograms in the figures are from Font Awesome Free 6.6.0 (icons CC BY 4.0, font
+SIL OFL 1.1; `scripts/assets/FONTAWESOME_LICENSE.txt`). Of Figures 1, 4, 8 and
+12, only Figure 8 uses them. No figure is produced or edited with an
+image-generation model.
+
+In the figures drawn by `ae_figures.py` itself, every label is fitted to the
+card that holds it by `ae_figures.text_w` / `fit`. Setting `AE_MIN_FS=7.5`
+reports any label the fitter had to take below that size, and `AE_MIN_FS=20`
+prints the size chosen for every label.
 
 Several figures place their connectors deliberately. In Figure 2 the repair
 loop is labelled from the clear band directly above the arc, each of the four
 callouts leaves its own box as a dashed arrow that ends on the ring it
 describes, and the R5 arc is drawn as two runs with a gap across the gate
-marker so that its dashes clear that marker's arrowhead. In Figure 13 the
-second-life node sits above the gap between the evaluation and recycling
-columns, so both R5-gated returns have room to read as arrows, and each stage
-segment of the strip begins a notch-depth to the left of the segment before, so
-the notch closes over the previous tip. The four tiers of Figure 6(a) are set
+marker so that its dashes clear that marker's arrowhead. The four tiers of Figure 6(a) are set
 apart rather than stacked edge to edge, so that the arrow between two tiers has
 a gap of its own to sit in; `HGT`, the two ellipse depths and `GAP` fix the
 pitch. In Figure 9 each label's leader is drawn on the side its label is on and

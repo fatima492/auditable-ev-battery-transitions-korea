@@ -597,15 +597,19 @@ def main(which):
                     lambda m: m.supply_and_availability())
         wrap_module("flourish_figures", "emit",
                     lambda m: m.transition_register())
-        wrap_module("fig_material_sankey", "emit", lambda m: m.draw())
-    elif "sankey" in which:
-        wrap_module("fig_material_sankey", "emit", lambda m: m.draw())
 
     A.emit = emit_and_audit
     for key in (which or list(A.FIGS)):
         if key in A.FIGS:
             A.FIGS[key]()
     A.emit = real_emit
+
+    # the PowerPoint figures carry their own audit of text fit and overlap
+    if not which or "pptx" in which:
+        import pptx_figures
+        for f in pptx_figures.build()[1]:
+            bad = f.audit()
+            results[f.stem] = (len(bad), [f"    {b}" for b in bad])
 
     total = 0
     for stem in sorted(results):

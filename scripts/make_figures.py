@@ -36,7 +36,6 @@ RESULTS = ROOT / "results"
 FIGS = ROOT / "figures"
 
 # ---- house style -----------------------------------------------------------
-import bundled_fonts  # noqa: E402,F401  vendored TeX Gyre Termes
 plt.rcParams.update({
     "font.family": "serif",
     "font.serif": ["TeX Gyre Termes", "Nimbus Roman", "DejaVu Serif"],
@@ -496,7 +495,7 @@ def fig8():
     if mu_path.exists() and det_path.exists():
         import json
         Mu = np.load(mu_path)
-        det = json.load(open(det_path, encoding="utf-8"))
+        det = json.load(open(det_path))
         pf = np.array(det["pareto_idx"], dtype=int)
         lin = np.array(sorted(set(det["reached_linear"])), dtype=int)
         che = np.array(sorted(set(det["reached_cheb"])), dtype=int)
@@ -535,7 +534,7 @@ def fig8():
     a.legend(loc="center right", frameon=False, fontsize=5.9)
 
     import json as _json
-    det2 = _json.load(open(RESULTS / "scalarisation_detail.json", encoding="utf-8"))
+    det2 = _json.load(open(RESULTS / "scalarisation_detail.json"))
     n_pf = det2["n_pareto"]; n_sup = det2["n_supported"]
     xs = np.arange(len(tab))
     cols = ["#2f6fb5", "#2f6fb5", "#8fa8bf", "#2e7d32", "#d98032"]
@@ -564,6 +563,21 @@ def fig8():
 # ===========================================================================
 # Figure 8 -- sensitivity
 # ===========================================================================
+_SYMBOL = {"ULC": "ULC", "PHI_SL": r"$\phi^{\mathrm{SL}}$",
+           "R_MARGIN": r"$r_{\mathrm{margin}}$", "O_MIN": r"$o_{\min}$",
+           "Upsilon_h": r"$\Upsilon_h$", "Upsilon_m": r"$\Upsilon_m$",
+           "Upsilon_n": r"$\Upsilon_n$"}
+
+
+def _setting_label(s):
+    """Write a sensitivity setting with the symbol used in the paper."""
+    name, val = [p.strip() for p in s.split("=")]
+    v = float(val)
+    unit = {"ULC": " $/t", "O_MIN": " t"}.get(name, " t" if "Ups" in name else "")
+    unit = unit.replace("$", r"\$")
+    return f"{_SYMBOL[name]} = {v:,g}{unit}"
+
+
 def fig9():
     # Sourced from results/ rather than from a transcription (see fig7).
     df = pd.read_csv(RESULTS / "sensitivity.csv")
@@ -583,7 +597,7 @@ def fig9():
         if abs(v) < 1e-9:
             a.text(.04, y[yi], "no change", fontsize=6.4, va="center",
                    color="#888", style="italic")
-    a.set_yticks(y); a.set_yticklabels(d.setting, fontsize=6.4)
+    a.set_yticks(y); a.set_yticklabels([_setting_label(s) for s in d.setting], fontsize=7.0)
     a.set_xlabel("change in horizon cost (%)")
     a.set_title("(a) Cost sensitivity", loc="left", weight="bold", fontsize=8.5)
     a.axvline(0, color=GREY, lw=.7); a.grid(axis="y", visible=False)
@@ -598,8 +612,9 @@ def fig9():
     b.set_xlabel("change in criticality points")
     b.set_title("(b) Criticality sensitivity", loc="left", weight="bold", fontsize=8.5)
     b.axvline(0, color=GREY, lw=.7); b.grid(axis="y", visible=False)
-    a.text(.98, .02, "red: rule-firing pattern changes", transform=a.transAxes,
-           ha="right", fontsize=6.6, color="#b03a2e", style="italic")
+    if d.changed.any():
+        a.text(.98, .02, "red: rule-firing pattern changes", transform=a.transAxes,
+               ha="right", fontsize=6.6, color="#b03a2e", style="italic")
     fig.tight_layout()
     save(fig, "sensitivity")
 

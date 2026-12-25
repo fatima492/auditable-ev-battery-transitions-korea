@@ -68,6 +68,10 @@ A1_RANGES = {
     "kappa": (1.0, 3.0),
     "soh_end": (0.50, 0.65),
 }
+# e_kWh_t is the NMC range. LFP packs hold less energy per tonne, so their part of
+# the stock uses the LFP range of A2 (DEVIATIONS.md D6). It is drawn from its own
+# Latin hypercube so that the draws of the other nine inputs do not change.
+E_LFP_RANGE = {"e_kWh_t_lfp": (90.0, 130.0)}
 
 
 def stock_mass() -> float:
@@ -78,6 +82,7 @@ def stock_mass() -> float:
 def a1_fade():
     M = stock_mass()
     d = lhs(A1_RANGES, N_A1, SEED)
+    d["e_kWh_t_lfp"] = lhs(E_LFP_RANGE, N_A1, SEED + 100)["e_kWh_t_lfp"]
     d["soh_end"] = np.minimum(d["soh_end"], d["soh0"] - 0.05)   # plan: below SoH0
     rows, traj, release = [], [], []
     years = np.arange(0, 30.25, 0.25)
@@ -85,12 +90,14 @@ def a1_fade():
         rec = {"draw": i, **r.to_dict()}
         cap_t = np.zeros_like(years, float)
         tot_thr = 0.0
-        for chem, share in (("NMC", r.share_nmc), ("LFP", 1 - r.share_nmc)):
+        e_stock = r.share_nmc * r.e_kWh_t + (1 - r.share_nmc) * r.e_kWh_t_lfp   # stock mean, kWh/t
+        for chem, share, e_x in (("NMC", r.share_nmc, r.e_kWh_t),
+                                 ("LFP", 1 - r.share_nmc, r.e_kWh_t_lfp)):
             p = E.FadeParams(soh0=r.soh0, soh_end=r.soh_end,
                              n80=r[f"n80_{chem.lower()}"], efc_per_year=r.efc_per_year,
                              f_cal=r.f_cal, kappa=r.kappa)
             tau = E.service_years(p)
-            nominal_kWh = M * share * r.e_kWh_t
+            nominal_kWh = M * share * e_x
             thr = E.throughput_per_nominal_kWh(p) * nominal_kWh / 1e6   # GWh
             s = E.soh_path(p, years.astype(float))
             cap_t += np.where(years < tau, s, 0.0) * nominal_kWh / 1e6
@@ -99,8 +106,8 @@ def a1_fade():
             rec[f"throughput_GWh_{chem}"] = thr
             tot_thr += thr
             release.append({"draw": i, "chem": chem, "tonnes": M * share, "release_year": tau})
-        rec["entry_GWh"] = M * r.e_kWh_t * r.soh0 / 1e6
-        rec["release_GWh_at_end"] = M * r.e_kWh_t * r.soh_end / 1e6
+        rec["entry_GWh"] = M * e_stock * r.soh0 / 1e6
+        rec["release_GWh_at_end"] = M * e_stock * r.soh_end / 1e6
         rec["throughput_GWh"] = tot_thr
         rec["mean_capacity_first5y_GWh"] = float(cap_t[:5].mean())
         rows.append(rec)
@@ -122,7 +129,7 @@ def a1_fade():
     # rank correlation of inputs with outputs
     sens = []
     for out in ("service_years_NMC", "service_years_LFP", "throughput_GWh"):
-        for k in A1_RANGES:
+        for k in (*A1_RANGES, *E_LFP_RANGE):
             rho, pv = spearmanr(df[k], df[out])
             sens.append({"output": out, "parameter": k, "spearman_rho": rho, "p_value": pv})
     pd.DataFrame(sens).to_csv(OUT / "a1_sensitivity.csv", index=False)
@@ -419,7 +426,7 @@ def a6_checks():
     arcs = reg[reg.entity.str.contains("->", regex=False)]
     elig = arcs[(arcs.change_class == "ELIGIBILITY") & (arcs.delta_mu == 1)]
     carry = pd.read_csv(CASE / "second_life_carryover.csv")
-    man = json.load(open(ROOT / "results" / "manifest.json", encoding="utf-8"))
+    man = json.load(open(ROOT / "results" / "manifest.json"))
     att = {k: v["mean_attainment"] for k, v in man["selectors"].items() if isinstance(v, dict)}
     s = {"r5_arc_flows": {e: float(f) for e, f in zip(elig.entity, elig.flow_after)},
          "r5_arc_sum_t": float(elig.flow_after.sum()),
@@ -448,8 +455,8 @@ def main():
     a5_interval_table(a3s)
     a6s = a6_checks()
     summary = {"A1": a1s, "A2": {**a2s, **defs}, "A3": a3s, "A4": a4s, "A6": a6s,
-               "plan_sha256": (ROOT / "analysis_plan" / "ANALYSIS_PLAN_R1.sha256").read_text(encoding="utf-8").split()[0]}
-    json.dump(summary, open(OUT / "summary.json", "w", encoding="utf-8"), indent=2, default=float)
+               "plan_sha256": (ROOT / "analysis_plan" / "ANALYSIS_PLAN_R1.sha256").read_text().split()[0]}
+    json.dump(summary, open(OUT / "summary.json", "w"), indent=2, default=float)
     print(json.dumps(summary, indent=1, default=float))
 
 

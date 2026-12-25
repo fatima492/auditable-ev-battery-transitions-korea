@@ -2,7 +2,7 @@
 
 The two workbooks in this directory are **externally sourced data**: they were
 not produced by the author of this repository. They are redistributed here so
-that the case study in Section 7 of the paper can be reproduced.
+that the case study in Sections 3 and 5 of the paper can be reproduced.
 
 They are **not** covered by the MIT licence in the repository root, which
 applies to the source code only. Each workbook retains the terms of its
@@ -41,7 +41,7 @@ every one of the 142 rows with zero discrepancy.
 
 **Two properties that matter for use.** It records live vehicles, not
 end-of-life batteries, so it must be passed through the cohort-survival model of
-Eq. (14) before it means anything about waste volume. And because it is a
+Eq. (2) before it means anything about waste volume. And because it is a
 stock, net monthly additions are only a proxy for gross cohort inflow they
 understate it by the deregistration rate, which the source does not report.
 
@@ -57,7 +57,7 @@ network, exported from the published source model (cited in the paper).
 | Provenance | Solution export accompanying the published source-model study (cited in the paper) |
 
 **This is model output, not model input.** It is used here only to exercise the
-transition register of Section 5. It cannot be used to verify an optimum
+transition register of Section 5.4. It cannot be used to verify an optimum
 because the costs, capacities and complete mass balances behind it are not
 available. See "Parameters not present" below.
 
@@ -113,7 +113,7 @@ Daejeon, Sejong and Jeju together 17.5% of the fleet.
 Four of the five omitted regions host facilities in other tiers, which explains but does not
 justify their absence as demand zones. Jeju is neither, and carries 6.5% of the
 national fleet against roughly 1.3% of the population the highest EV penetration
-in the country. Section 7.3 of the paper extends coverage rather than inheriting
+in the country. Section 3.3 of the paper extends coverage rather than inheriting
 this silently.
 
 ---
@@ -152,5 +152,5 @@ python scripts/build_casestudy.py data/casestudy results/casestudy
 
 Writes the reconciled flow tables, node registry, mineral demand, EOL forecast,
 zone coverage, recovery ratios, the missing-parameter list and a validation
-report. The transition register of Section 5 is built by
+report. The transition register of Section 5.4 is built by
 `src/devbrsc/register.py` and is covered by `tests/test_reproduction.py`.

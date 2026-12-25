@@ -2,8 +2,7 @@
 build_casestudy.py — export the reconciled DEVB-RSC Korean instance.
 
 Writes CSVs, a JSON manifest and a human-readable validation report to the
-output directory. Run:  python scripts/build_casestudy.py [<data_dir> <out_dir>]
-(defaults: data/casestudy and results/casestudy in this package)
+output directory. Run:  python3 build_instance.py <data_dir> <out_dir>
 """
 
 import json
@@ -53,7 +52,7 @@ def main(data_dir: str, out_dir: str) -> None:
     missing_parameter_table().to_csv(out / "MISSING_parameters.csv", index=False)
 
     summary = inst.summary()
-    (out / "instance_manifest.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
+    (out / "instance_manifest.json").write_text(json.dumps(summary, indent=2))
 
     # ---------------- report ----------------
     A("=" * 78)
@@ -67,20 +66,20 @@ def main(data_dir: str, out_dir: str) -> None:
     A(f"  |K|,|H|,|M|,|O| = {d['K']}, {d['H']}, {d['M']}, {d['O']}")
     A(f"  |N|,|Q|,|X|,|Y| = {d['N']}, {d['Q']}, 2, {d['Y']}")
     A(f"  Distinct arcs observed in canonical flows : {summary['observed_arcs']}")
-    A(f"  Flow-LP variables (Eq. 8 topology)        : {summary['lp_variables']}")
+    A(f"  Flow-LP variables (Eq. 4 topology)        : {summary['lp_variables']}")
     A(f"  Configuration space |A_max|               : {fmt(summary['configuration_space'])}")
     A(f"    ratio to the 324-configuration instance : "
       f"{summary['configuration_space']/324:,.0f}x")
     A("")
-    A("  Implication for Assumption 3. B0 (oracle), the B4 reference and the")
-    A("  supervised labels of Sec. 5.6 are all defined by exhaustive search.")
+    A("  Implication. The unrestricted oracle and the objective-optimal reference")
+    A("  of Sec. 5.6 are both defined by exhaustive search.")
     lp_ms = 7.0
     per_period_h = summary["configuration_space"] * lp_ms / 1000 / 3600
     A(f"  At {lp_ms:.0f} ms per LP solve, one exhaustive pass costs "
       f"{per_period_h:,.0f} core-hours per period")
     A(f"  ({per_period_h*4/24:,.0f} core-days over four periods; "
       f"{per_period_h*4*200/24/365:,.1f} core-YEARS for the 200-draw Monte Carlo")
-    A("  of Sec. 5.8). Exhaustive enumeration is not available at this scale.")
+    A("  of Sec. 5.7). Exhaustive enumeration is not available at this scale.")
 
     A("\n2. FLOW RECONCILIATION")
     A("-" * 78)
@@ -130,7 +129,7 @@ def main(data_dir: str, out_dir: str) -> None:
     li = inst.demand[inst.demand.mineral == "Li"].groupby("period").tonnes.sum()
     A(f"\n  Lithium total is identical across periods: "
       f"{', '.join(f'{p}={fmt(v)} t' for p, v in li.items())}")
-    A("  consistent with the >= DRM constraint of Eq. (8) binding on Li in both.")
+    A("  consistent with the >= DRM constraint of Eq. (4) binding on Li in both.")
 
     A("\n5. RECOVERY YIELD AT THE RECYCLING TIER")
     A("-" * 78)
@@ -186,7 +185,7 @@ def main(data_dir: str, out_dir: str) -> None:
     A("\n8. PARAMETERS NOT IN THE ARCHIVE")
     A("-" * 78)
     A(f"  {len(missing_parameter_table())} parameter families are required by")
-    A("  Eq. (1)-(4) and Eq. (8) but are inputs to the source MILP, not outputs,")
+    A("  the source objectives (Supplementary Section S18) and Eq. (4) but are inputs to the source MILP, not outputs,")
     A("  and so do not appear in a solution export. See MISSING_parameters.csv.")
     A("  Source: the published source-model study (cited in the paper).")
 
@@ -195,18 +194,17 @@ def main(data_dir: str, out_dir: str) -> None:
     A("  [RESOLVED] T2 Sejong h2 mass creation of 1,500 t — duplicate arc removed.")
     A("  [OPEN]     MO_Answers o1 emits 40,000 t against 1,402 t received, with no")
     A("             T1 companion table to source it from. Treated as non-canonical.")
-    A("  [OPEN]     Period count: archive has 2, Sec. 5 instance has 4, source model")
+    A("  [OPEN]     Period count: archive has 2, controlled instance has 4, source model")
     A("             has 3. Reconcile before building the horizon.")
     A("  [OPEN]     No flows to disposal (p) or mineral markets (q) as distinct")
     A("             nodes, so the disposal cost term cannot be calibrated here.")
     A("=" * 78)
 
     report = "\n".join(L)
-    (out / "VALIDATION_REPORT.txt").write_text(report, encoding="utf-8")
+    (out / "VALIDATION_REPORT.txt").write_text(report)
     print(report)
 
 
 if __name__ == "__main__":
-    _ROOT = _P(__file__).resolve().parents[1]
-    main(sys.argv[1] if len(sys.argv) > 1 else str(_ROOT / "data" / "casestudy"),
-         sys.argv[2] if len(sys.argv) > 2 else str(_ROOT / "results" / "casestudy"))
+    main(sys.argv[1] if len(sys.argv) > 1 else str(_P(__file__).resolve().parents[1] / "data" / "casestudy"),
+         sys.argv[2] if len(sys.argv) > 2 else str(_P(__file__).resolve().parents[1] / "results" / "casestudy"))

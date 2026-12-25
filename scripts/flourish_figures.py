@@ -96,7 +96,7 @@ def framework_and_method():
         "F4": (2, 21.5, 13.0, GATE, "Transition register",
                "$\\Delta\\mu_t(e)$\nSec. 4.3"),
         "E1": (3, 74.0, 16.0, ENV, "Supply and storage",
-               "EOL to 2040, 5.35\u20139.17\nGWh   \u00b7   Sec. 5.1\u20135.2"),
+               "EOL to 2040, 4.68\u20138.67\nGWh   \u00b7   Sec. 5.1\u20135.2"),
         "E2": (3, 50.0, 16.0, ENV, "4 of 11 activations",
                "R5-consistent\nSec. 5.3"),
         "E3": (3, 26.0, 16.0, ENV, "Mask equivalence",
@@ -524,7 +524,7 @@ def transition_register():
     b.set_xlabel("tonnes on the arc (symlog)", fontsize=7.0)
     b.tick_params(axis="x", labelsize=6.5)
     xgrid(b)
-    titled(b, "(b) The four arcs a difference misreports", y=1.055)
+    titled(b, "(b) The four arcs flagged under R5", y=1.055)
     b.legend(handles=[
         Line2D([], [], marker="o", ls="none", markerfacecolor="#ffffff",
                markeredgecolor=NEUTRAL, markersize=4.6, label="$T_1$: 0 t"),

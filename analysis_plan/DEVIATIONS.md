@@ -18,3 +18,17 @@ figure shows the continuous fade rather than annual steps. The fade model, its
 inputs and every summary statistic except the grid-based ones (capacity at
 years 5 and 10 and mean capacity over the first five years) are unchanged;
 those three are now read at exact years on the finer grid.
+D5 (addition after all planned results were seen). One robustness check outside
+the plan: the baseline Weibull lifetime of the supply model is replaced by a
+lognormal with the same mean and variance
+(`results/casestudy/lifetime_distribution_sensitivity.csv`). No planned
+analysis, input or result changed.
+D6 (correction after all results were seen). A1: the plan applied one pack
+specific energy, 120-180 kWh/t, to the whole second-life stock. That is the NMC
+range. LFP packs hold less energy per tonne, and A2 already used 90-130 kWh/t for
+them, so A1 now uses 90-130 kWh/t for the LFP part of the stock. The LFP value is
+drawn from its own Latin hypercube (SEED + 100), so the draws of the other nine
+inputs, and with them every service time, are unchanged. Capacity at entry changes
+from 5.35-9.17 to 4.68-8.67 GWh, the median energy delivered from 8.2 to 7.1 TWh
+and the median deferral threshold at 5% from 1.31 to 1.52 US$/kWh-year. The
+hashed plan itself was not edited.

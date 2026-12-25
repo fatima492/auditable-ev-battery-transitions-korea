@@ -50,7 +50,6 @@ sys.path.insert(0, str(HERE))
 
 # A Times-metric serif with the STIX maths companion: the reference sheets are
 # set in Times, and the manuscript body text is set in a Times-class face.
-import bundled_fonts  # noqa: E402,F401  vendored TeX Gyre Termes
 plt.rcParams.update({
     "font.family": "serif",
     "font.serif": ["TeX Gyre Termes", "Nimbus Roman", "DejaVu Serif"],
@@ -63,7 +62,7 @@ plt.rcParams.update({
 })
 
 FA = FontProperties(fname=str(ASSETS / "fa-solid-900.ttf"))
-CP = json.loads((ASSETS / "fa_codepoints.json").read_text(encoding="utf-8"))
+CP = json.loads((ASSETS / "fa_codepoints.json").read_text())
 
 INK, MUTED = "#1f2d3d", "#5b6b7a"
 NAVY = "#15304e"                                    # panel titles
@@ -546,7 +545,7 @@ def fig1():
           ("recoverable value (\u00a74.4)", 8.4, "normal")])],
         "#f7f4fc", "#c8bce6")
 
-    _e = json.load(open(ROOT / "results" / "energy" / "summary.json", encoding="utf-8"))["A1"]
+    _e = json.load(open(ROOT / "results" / "energy" / "summary.json"))["A1"]
     row_column(X[3], widths[3], [
         ("chart-column", GREEN, [("27.7 kt a year by 2030", 8.6, "bold"),
                                  ("arisings, central path (\u00a75.1)", 8.4,
@@ -807,7 +806,7 @@ def fig2():
     for c, ic, icol, l2, sub in ((LC, "industry", "#3f6ea8", "manufacturing",
                                   "virgin + recovered"),
                                  (RC, "car-battery", "#d9a02b", "end-of-life",
-                                  "sorted by SOH")):
+                                  "sorted by SoH")):
         ax.add_patch(Circle(c, RO - RW - 0.18, fc="white", ec="#e3e8ef",
                             lw=0.8, zorder=4))
         icon(ax, c[0], c[1] + 2.75, ic, fs=21, c=icol)
@@ -840,7 +839,7 @@ def fig2():
                                  connectionstyle="arc3,rad=0.10",
                                  arrowstyle="-|>", mutation_scale=14, lw=2.5,
                                  color="#2f8a4d", zorder=4))
-    rep = "SOH > 80%   \u2192   cell / module repair"
+    rep = "SoH > 80%   \u2192   cell / module repair"
     rep_fs = fit(rep, 8.6, 28.0, w="bold")
     rep_w = text_w(rep, rep_fs, w="bold")
     rep_x = 31.6 - (rep_w + 2.35) / 2.0
@@ -848,7 +847,7 @@ def fig2():
          c="#2f8a4d")
     t(ax, rep_x + 2.35, 32.70, rep, fs=rep_fs, w="bold", c="#2f8a4d")
 
-    t(ax, 39.1, 13.9, "SOH < 60%", fs=8.2, w="bold", c="#c8781a",
+    t(ax, 39.1, 13.9, "SoH < 60%", fs=8.2, w="bold", c="#c8781a",
       ha="center", rot=-40)
 
     # R5 return: dashed arc kept wholly outside the ring, into the gate box
@@ -994,14 +993,14 @@ def fig5():
              z=3, rot=-90)
 
     row(Y3, H3, GREEN_T, GREEN, "laptop-code", "diagram-project",
-        "Embedded flow programme, Eq. (8)  $\\rightarrow$  $Q_t^*$",
+        "Embedded flow programme, Eq. (4)  $\\rightarrow$  $Q_t^*$",
         "feasible for every configuration via import and ULC")
     down_arrow(ax, XC, Y3 - 0.05, Y4 + H4 + 0.05, c="#5b6b7a", w=0.85)
     row(Y4, H4, ORNG_T, ORNG, "bullseye", "chart-column",
         "Five objectives  \u00b7  BPV/WPV normalisation (Table 3)", fs=9.2)
     down_arrow(ax, XC, Y4 - 0.05, Y5 + H5 + 0.05, c="#5b6b7a", w=0.85)
     row(Y5, H5, RED_T, RED, "sliders", "chart-line",
-        "Augmented Chebyshev scalarisation, Eq. (9)  $\\rightarrow$  "
+        "Augmented Chebyshev scalarisation, Eq. (5)  $\\rightarrow$  "
         "$R_t(\\lambda)$", fs=9.2)
 
     # preference vector
@@ -1040,7 +1039,7 @@ def fig6():
 
     traj = pd.read_csv(ROOT / "results" / "trajectory.csv")
     fired = {}
-    for line in (ROOT / "results" / "rule_firings.txt").read_text(encoding="utf-8").splitlines():
+    for line in (ROOT / "results" / "rule_firings.txt").read_text().splitlines():
         m = re.match(r"t(\d+): (R\d)", line.strip())
         if m:
             fired.setdefault(int(m.group(1)), set()).add(m.group(2))
@@ -1498,8 +1497,9 @@ def fig3():
 
 
 # ------------------------------------------------------------------ main
-FIGS = {"fig1": fig1, "fig2": fig2, "fig3": fig3, "fig5": fig5, "fig6": fig6,
-        "fig13": fig13}
+# Figures 1, 4, 8 and 12 of the manuscript are built as editable PowerPoint by
+# pptx_figures.py; fig1, fig5 and fig13 above are earlier versions, not used.
+FIGS = {"fig2": fig2, "fig3": fig3, "fig6": fig6}
 
 if __name__ == "__main__":
     for k in (sys.argv[1:] or list(FIGS)):

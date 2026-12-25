@@ -66,7 +66,7 @@ def framework(save):
          "a register in which every change carries its rule",
          ["Active set $A_t$   (G1)",
           "Deterministic rules\nR1\u2013R6   (G2)",
-          "Embedded flow\nprogramme, Eq. (8)",
+          "Embedded flow\nprogramme, Eq. (4)",
           "Transition register\n$\\Delta\\mu_t(e)$   (G3)"]),
         (.010, .172, "#2e7d32", "4", "THE EVIDENCE", "Sec. 6\u20137",
          "verified by enumeration, then applied to a network solved by others",
@@ -197,7 +197,7 @@ def supply(save):
                 weight="bold", fontsize=8.3)
     a.legend(frameon=False, fontsize=6.4, loc="upper left")
     a.grid(axis="x", visible=False)
-    a.text(.98, .03, "cohort\u2013survival model, Eq. (14)", transform=a.transAxes,
+    a.text(.98, .03, "cohort\u2013survival model, Eq. (2)", transform=a.transAxes,
            ha="right", fontsize=6.1, style="italic", color="#7b8794")
 
     # ---- (b) active set by tier -------------------------------------------
@@ -294,8 +294,8 @@ def robustness(save):
                 fontsize=8.3)
     b.legend(frameon=False, fontsize=6.6, loc="upper right")
     b.grid(axis="y", visible=False)
-    b.text(.02, .04, "negative regret: the shock relaxes a binding constraint",
-           transform=b.transAxes, fontsize=6.0, style="italic", color="#7b8794",
+    b.text(.98, .60, "negative regret: the shock\nrelaxes a binding constraint",
+           transform=b.transAxes, ha="right", fontsize=6.0, style="italic", color="#7b8794",
            bbox=dict(facecolor="white", edgecolor="none", pad=0.8))
     fig.tight_layout()
     save(fig, "robustness_and_disruption")
@@ -398,7 +398,7 @@ def policy2040(save):
     the evidence stops.
     """
     POL = RESULTS / "policy"
-    man = json.load(open(POL / "manifest.json", encoding="utf-8"))
+    man = json.load(open(POL / "manifest.json"))
     lo = pd.read_csv(POL / "projection_low.csv")
     ce = pd.read_csv(POL / "projection_central.csv")
     hi = pd.read_csv(POL / "projection_high.csv")
@@ -416,7 +416,7 @@ def policy2040(save):
            label="central adoption")
     obs = ce[(ce.basis == "observed cohorts") & m]
     a.plot(obs.year, obs.eol_tonnes / 1e3, color="#1f4e79", lw=2.6)
-    a.axvline(LAST + .5, color="#b03a2e", lw=1.0, ls=(0, (4, 3)))
+    a.axvline(LAST + .5, ymax=.84, color="#b03a2e", lw=1.0, ls=(0, (4, 3)))
     a.axhline(cap / 1e3, color="#2e7d32", lw=1.0, ls=(0, (2, 2)))
     a.text(2016.2, cap / 1e3 + 2.0, "largest single-period recycling throughput (T$_2$)",
            fontsize=5.9, color="#2e7d32", bbox=dict(facecolor="white", edgecolor="none", pad=0.8))
@@ -466,7 +466,7 @@ def policy2040(save):
                 fontsize=8.2)
     c.legend(frameon=False, fontsize=6.0, loc="upper right")
     c.grid(axis="x", visible=False)
-    c.text(.97, .52, f"{v40[0]/v25[0]:.0f}× growth in Ni\nat constant recovery yield",
+    c.text(.97, .52, f"{v40[0]/v25[0]:.0f}× growth in Ni\nat constant recovery ratio",
            transform=c.transAxes, ha="right", fontsize=6.2, color="#2e7d32")
     fig.tight_layout()
     save(fig, "policy_horizon_2040")
@@ -484,7 +484,7 @@ def impact(save):
     whether the quantity rests on observed, modelled or assumed input.
     """
     POL = RESULTS / "policy"
-    man = json.load(open(POL / "manifest.json", encoding="utf-8"))
+    man = json.load(open(POL / "manifest.json"))
     ce = pd.read_csv(POL / "projection_central.csv")
     cap = man["assumptions"]["demonstrated_recycling_throughput_t"]
     cum = man["cumulative_2026_2040_t"]
@@ -510,7 +510,7 @@ def impact(save):
     # the head stops on the bar's edge, not inside it: the bar is the same
     # red as the arrow, so a tip landing in the fill disappeared
     a.annotate("Li is the binding\nconstraint in the\npublished solution",
-               xy=(3.69, vals[-1] * .80), xytext=(2.82, max(vals) * .73),
+               xy=(3.69, vals[-1] * .80), xytext=(2.82, max(vals) * .64),
                fontsize=5.9, color="#b03a2e", ha="center",
                arrowprops=dict(arrowstyle="-|>", color="#b03a2e", lw=.9,
                                shrinkB=0))
@@ -570,14 +570,13 @@ def impact(save):
     d.bar(["as a raw\ndifference"], [4], .5, bottom=[7], color="#e39a3c")
     d.text(0, 9, "4 R5-consistent\n(cause unconfirmed)", ha="center",
            fontsize=6.0, color="#7a5a10", weight="bold")
-    d.text(0, 3.4, "7 genuine", ha="center", fontsize=6.2, color="#2b3440")
-    d.text(1, 3.4, "7 genuine", ha="center", fontsize=6.2, color="white")
+    d.text(0, 3.4, "7 other changes", ha="center", fontsize=6.2, color="#2b3440")
+    d.text(1, 3.4, "7 other changes", ha="center", fontsize=6.2, color="white")
     d.set_ylabel("arc activations reported")
     d.set_ylim(0, 14)
     d.set_title("4  Regulatory governance", loc="left", weight="bold",
                 fontsize=8.2)
-    d.text(.97, .93, "63,715 t of second-life material\ncould be misread "
-           "as new capacity", transform=d.transAxes, ha="right", va="top",
+    d.text(.97, .93, "the four arcs carry 63,715 t\nof second-life stock", transform=d.transAxes, ha="right", va="top",
            **tag)
     d.grid(axis="x", visible=False)
 

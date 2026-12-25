@@ -10,7 +10,7 @@ Figure 12 korea_network_map          (new: geography of the case study)
 
 Figures 5 and 6 read the same CSVs the manuscript tables are typeset from, so
 figure and table cannot disagree. Figure 7 draws every arc the flow programme
-of Eq. (8) carries, rather than summarising a complete coupling as one arrow.
+of Eq. (4) carries, rather than summarising a complete coupling as one arrow.
 The map uses KOSTAT administrative boundaries and places facilities at the
 centroid of the host city named in the published data; no site-level
 coordinate is invented, and none is implied.
@@ -163,9 +163,9 @@ def supply_and_availability():
     a.bar(proj.year, proj.eol_tonnes_total / 1e3, 0.78, color="#a9c4e0",
           label="observed cohorts, later retirements")
     cut = obs.year.max() + 0.5
-    a.axvline(cut, color=WARN, lw=1.0, ls=(0, (4, 3)))
+    a.axvline(cut, ymax=0.80, color=WARN, lw=1.0, ls=(0, (4, 3)))
     a.annotate("registration series ends here;\nno post-2025 sales included",
-               xy=(cut - 0.15, 15.5), xytext=(2018.2, 24.0), fontsize=6.0,
+               xy=(cut - 0.15, 15.5), xytext=(2017.6, 23.2), fontsize=5.8,
                color=WARN, ha="left", va="center",
                arrowprops=dict(arrowstyle="-|>", color=WARN, lw=0.9,
                                mutation_scale=9))
@@ -177,7 +177,7 @@ def supply_and_availability():
                 weight="bold", fontsize=8.0)
     a.legend(frameon=False, fontsize=6.2, loc="upper left")
     a.grid(axis="x", visible=False)
-    a.text(0.985, 0.03, "cohort\u2013survival model, Eq. (14)",
+    a.text(0.985, 0.03, "cohort\u2013survival model, Eq. (2)",
            transform=a.transAxes, ha="right", fontsize=6.0, style="italic",
            color=MUTED)
 

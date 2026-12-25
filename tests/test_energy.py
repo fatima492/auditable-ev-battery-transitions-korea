@@ -20,7 +20,7 @@ def summary():
     p = RES / "summary.json"
     if not p.exists():
         pytest.skip("run scripts/energy_economics.py first")
-    return json.load(open(p, encoding="utf-8"))
+    return json.load(open(p))
 
 
 def test_plan_hash_matches_file(summary):
@@ -67,9 +67,11 @@ def test_lfp_outlasts_nmc_in_every_draw(summary):
     assert summary["A1"]["share_draws_LFP_outlasts_NMC"] == 1.0
 
 
-def test_entry_capacity_inside_submission_envelope(summary):
+def test_entry_capacity_inside_envelope(summary):
     a = summary["A1"]
-    assert 5.35 - 1e-9 <= a["entry_GWh_min"] and a["entry_GWh_max"] <= 9.17 + 1e-9
+    # corners of the declared ranges: NMC 120-180 and LFP 90-130 kWh/t, NMC share
+    # 0.50-0.80, state of health 0.70-0.80 (DEVIATIONS.md D6)
+    assert 4.68 <= a["entry_GWh_min"] and a["entry_GWh_max"] <= 8.67
 
 
 def test_rank_correlation_reproduces_submission(summary):
