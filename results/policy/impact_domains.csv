@@ -1,5 +1,0 @@
-domain,quantity,value,unit,basis,headline
-Critical mineral security,"recovered Ni+Co+Mn+Cu+Li, cumulative 2026-2040",171584.97785424042,t,assumed adoption; observed yields,"23,954 t Li cumulative"
-Recycling throughput and timing,"first year annual arisings exceed demonstrated single-period recycling throughput, central path",2036.0,year,assumed adoption; throughput observed in the published solution; one period assumed to be one year,143% of demonstrated throughput in 2040
-Climate and environment,spread in horizon GHG across configurations,4.394612134504182,ratio,"modelled from tabulated emission factors; VERIFICATION INSTANCE ONLY, not the case-study network","21,127-92,846 kg CO2e (instance)"
-Regulatory governance,activations misclassified by a raw solution difference,4.0,of 11,"observed, from the published solution","63,715 t reclassified"

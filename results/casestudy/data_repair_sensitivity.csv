@@ -1,5 +1,0 @@
-data_convention,activations,deactivations,r5_flagged,r5_tonnes,mass_balance_status,used_in_main_results
-Canonical: one duplicated h2->m2 row removed,11.0,7.0,4.0,63715.0,Sejong repair balances h2/m2; separate 19 t m5 residual remains,True
-Duplicate retained and aggregated by arc identity,11.0,7.0,4.0,63715.0,"Preserves 1,500 t mass creation at Sejong; headline transition counts unchanged",False
-Duplicate retained as repeated rows,11.0,7.0,4.0,63715.0,"Not a distinct physical-arc convention; same unique-arc transitions, with 1,500 t Sejong mass creation",False
-Alternative MO_Answers T2 table,,,,,"Non-canonical and not repairable: o1 emits 40,000 t against 1,402 t received with no T1 companion table",False
