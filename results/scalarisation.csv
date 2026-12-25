@@ -1,0 +1,6 @@
+sweep,solutions,pareto_reached,hypervolume_pct,nonsupported_reached
+15-point linear,4,4,100.0,0
+dense linear (6000),4,4,100.0,0
+"Chebyshev, z_ref = 0 (nadir) (6000)",4,4,100.0,0
+"augmented Chebyshev, utopian z_ref (6000)",7,7,100.0,1
+epsilon-constraint (6 levels per objective),6,6,100.0,0

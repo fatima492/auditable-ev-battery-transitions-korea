@@ -1,0 +1,95 @@
+{
+  "n_configs": 108,
+  "n_pareto": 21,
+  "n_supported": 18,
+  "n_nonsupported": 3,
+  "supported_share": 0.8571428571428571,
+  "cheb_recovers_nonsupported": 1,
+  "cheb0_recovers_nonsupported": 0,
+  "eps_recovers_nonsupported": 0,
+  "unreachable_linear": 17,
+  "cheb_recovers": 3,
+  "pareto_idx": [
+    36,
+    39,
+    42,
+    45,
+    48,
+    51,
+    54,
+    57,
+    60,
+    63,
+    66,
+    69,
+    81,
+    84,
+    87,
+    90,
+    93,
+    96,
+    99,
+    102,
+    105
+  ],
+  "supported_idx": [
+    36,
+    39,
+    42,
+    45,
+    48,
+    51,
+    54,
+    57,
+    60,
+    63,
+    66,
+    69,
+    90,
+    93,
+    96,
+    99,
+    102,
+    105
+  ],
+  "nonsupported_idx": [
+    81,
+    84,
+    87
+  ],
+  "reached_linear": [
+    54,
+    63,
+    90,
+    99
+  ],
+  "reached_cheb": [
+    36,
+    45,
+    54,
+    63,
+    81,
+    90,
+    99
+  ],
+  "reached_grid": [
+    54,
+    63,
+    90,
+    99
+  ],
+  "reached_cheb0": [
+    54,
+    63,
+    90,
+    99
+  ],
+  "reached_eps": [
+    36,
+    45,
+    54,
+    63,
+    90,
+    99
+  ]
+}

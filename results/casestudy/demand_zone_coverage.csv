@@ -1,0 +1,16 @@
+zone,site,regions,stock,share_pct,mapped
+k2,Gyeonggi,Gyeonggi,166319.0,22.834975396511577,True
+k1,Incheon-Seoul,Seoul+Incheon,158419.0,21.750335002855763,True
+k10,Busan-Ulsan,Busan+Ulsan,62607.0,8.595706471596152,True
+k7,Gyeongsangnam,Gyeongsangnam,52778.0,7.246221607135012,True
+k8,Jeollanam,Jeollanam,33094.0,4.543682175651333,True
+k6,Gyeongsangbuk,Gyeongsangbuk,29951.0,4.112160054479153,True
+k4,Chungnam,Chungnam,28961.0,3.976236764641272,True
+k5,Chungbuk,Chungbuk,25862.0,3.5507556785729975,True
+k9,Jeollabuk,Jeollabuk,22764.0,3.1254118887570845,True
+k3,Gangwon,Gangwon,20398.0,2.800568955669786,True
+-,Jeju,Jeju,47302.0,6.494387329203462,False
+-,Daegu,Daegu,34515.0,4.738780150257019,False
+-,Daejeon,Daejeon,22387.0,3.0736512016168005,False
+-,Gwangju,Gwangju,16277.0,2.234771099688063,False
+-,Sejong,Sejong,6718.0,0.922356223364527,False

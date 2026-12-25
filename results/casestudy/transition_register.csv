@@ -1,0 +1,54 @@
+period,entity,entity_type,tier,site,prev_state,new_state,delta_mu,flow_before,flow_after,flow_delta,change_class,reason_code
+T1->T2,k10,facility,demand zone,Busan-Ulsan,0,1,1,0.0,200.0,200.0,STRUCTURAL,entered active set
+T1->T2,k2,facility,demand zone,Gyeonggi,0,1,1,0.0,1887.0,1887.0,STRUCTURAL,entered active set
+T1->T2,k8,facility,demand zone,Jeollanam,1,0,-1,15854.0,0.0,-15854.0,STRUCTURAL,R3 hysteresis deactivation (utilisation floor)
+T1->T2,k9,facility,demand zone,Jeollabuk,0,1,1,0.0,440.0,440.0,STRUCTURAL,entered active set
+T1->T2,o1,facility,second-life market,Seoul,0,1,1,0.0,1800.0,1800.0,STRUCTURAL,entered active set
+T1->T2,n3,facility,recycling plant (BRP),Changwon,0,1,1,0.0,1980.0,1980.0,STRUCTURAL,R6 recycling relevance / technology licensing
+T1->T2,h2->m1,arc,h->m,,1,1,0,750.0,4500.0,3750.0,FLOW,"operational reallocation, structure unchanged"
+T1->T2,h2->m2,arc,h->m,,1,1,0,44280.0,3000.0,-41280.0,FLOW,"operational reallocation, structure unchanged"
+T1->T2,h3->m5,arc,h->m,,1,1,0,34613.0,11281.0,-23332.0,FLOW,"operational reallocation, structure unchanged"
+T1->T2,k10->h3,arc,k->h,,0,1,1,0.0,200.0,200.0,STRUCTURAL,arc follows a facility opening
+T1->T2,k2->h2,arc,k->h,,0,1,1,0.0,1887.0,1887.0,STRUCTURAL,arc follows a facility opening
+T1->T2,k4->h2,arc,k->h,,1,1,0,18821.0,918.0,-17903.0,FLOW,"operational reallocation, structure unchanged"
+T1->T2,k5->h2,arc,k->h,,1,1,0,10354.0,4255.0,-6099.0,FLOW,"operational reallocation, structure unchanged"
+T1->T2,k6->h3,arc,k->h,,1,1,0,25350.0,10267.0,-15083.0,FLOW,"operational reallocation, structure unchanged"
+T1->T2,k7->h3,arc,k->h,,1,1,0,9263.0,813.0,-8450.0,FLOW,"operational reallocation, structure unchanged"
+T1->T2,k8->h2,arc,k->h,,1,0,-1,15854.0,0.0,-15854.0,STRUCTURAL,arc follows a facility closure
+T1->T2,k9->h2,arc,k->h,,0,1,1,0.0,440.0,440.0,STRUCTURAL,arc follows a facility opening
+T1->T2,m1->g1,arc,m->g,,0,1,1,0.0,113.0,113.0,ROUTING,arc activated between two already-active facilities
+T1->T2,m1->g2,arc,m->g,,1,1,0,45.0,135.0,90.0,FLOW,"operational reallocation, structure unchanged"
+T1->T2,m1->n2,arc,m->n,,1,1,0,105.0,653.0,548.0,FLOW,"operational reallocation, structure unchanged"
+T1->T2,m1->o1,arc,m->o,,0,1,1,0.0,1800.0,1800.0,STRUCTURAL,arc follows a facility opening
+T1->T2,m1->o2,arc,m->o,,1,0,-1,600.0,0.0,-600.0,ROUTING,arc dropped; both endpoints remain active
+T1->T2,m1->o3,arc,m->o,,0,1,1,0.0,1800.0,1800.0,ROUTING,arc activated between two already-active facilities
+T1->T2,m2->g1,arc,m->g,,1,1,0,2218.0,165.0,-2053.0,FLOW,"operational reallocation, structure unchanged"
+T1->T2,m2->n2,arc,m->n,,1,0,-1,6638.0,0.0,-6638.0,ROUTING,arc dropped; both endpoints remain active
+T1->T2,m2->n3,arc,m->n,,0,1,1,0.0,435.0,435.0,STRUCTURAL,arc follows a facility opening
+T1->T2,m2->o3,arc,m->o,,1,1,0,35292.0,2400.0,-32892.0,FLOW,"operational reallocation, structure unchanged"
+T1->T2,m2->o4,arc,m->o,,1,0,-1,131.0,0.0,-131.0,ROUTING,arc dropped; both endpoints remain active
+T1->T2,m5->g3,arc,m->g,,1,1,0,1744.0,587.0,-1157.0,FLOW,"operational reallocation, structure unchanged"
+T1->T2,m5->n4,arc,m->n,,1,1,0,5179.0,1650.0,-3529.0,FLOW,"operational reallocation, structure unchanged"
+T1->T2,m5->o4,arc,m->o,,1,1,0,27691.0,9025.0,-18666.0,FLOW,"operational reallocation, structure unchanged"
+T1->T2,n2->g1(Co),arc,n->g,,1,1,0,109.0,202.0,93.0,FLOW,"operational reallocation, structure unchanged"
+T1->T2,n2->g1(Cu),arc,n->g,,1,1,0,40.0,61.0,21.0,FLOW,"operational reallocation, structure unchanged"
+T1->T2,n2->g1(Li),arc,n->g,,1,1,0,101.0,101.0,0.0,FLOW,unchanged -- candidate binding constraint
+T1->T2,n2->g1(Mn),arc,n->g,,1,1,0,132.0,182.0,50.0,FLOW,"operational reallocation, structure unchanged"
+T1->T2,n2->g1(Ni),arc,n->g,,1,1,0,364.0,486.0,122.0,FLOW,"operational reallocation, structure unchanged"
+T1->T2,n2->g2(Co),arc,n->g,,1,1,0,152.0,253.0,101.0,FLOW,"operational reallocation, structure unchanged"
+T1->T2,n2->g2(Cu),arc,n->g,,1,1,0,47.0,76.0,29.0,FLOW,"operational reallocation, structure unchanged"
+T1->T2,n2->g2(Li),arc,n->g,,1,1,0,127.0,127.0,0.0,FLOW,unchanged -- candidate binding constraint
+T1->T2,n2->g2(Mn),arc,n->g,,1,1,0,114.0,228.0,114.0,FLOW,"operational reallocation, structure unchanged"
+T1->T2,n2->g2(Ni),arc,n->g,,1,1,0,391.0,456.0,65.0,FLOW,"operational reallocation, structure unchanged"
+T1->T2,n4->g1(Co),arc,n->g,,1,0,-1,13.0,0.0,-13.0,ROUTING,arc dropped; both endpoints remain active
+T1->T2,n4->g1(Mn),arc,n->g,,1,0,-1,49.0,0.0,-49.0,ROUTING,arc dropped; both endpoints remain active
+T1->T2,n4->g2(Cu),arc,n->g,,1,0,-1,4.0,0.0,-4.0,ROUTING,arc dropped; both endpoints remain active
+T1->T2,n4->g3(Co),arc,n->g,,1,1,0,190.0,316.0,126.0,FLOW,"operational reallocation, structure unchanged"
+T1->T2,n4->g3(Cu),arc,n->g,,1,1,0,63.0,95.0,32.0,FLOW,"operational reallocation, structure unchanged"
+T1->T2,n4->g3(Li),arc,n->g,,1,1,0,158.0,158.0,0.0,FLOW,unchanged -- candidate binding constraint
+T1->T2,n4->g3(Mn),arc,n->g,,1,1,0,142.0,285.0,143.0,FLOW,"operational reallocation, structure unchanged"
+T1->T2,n4->g3(Ni),arc,n->g,,1,1,0,569.0,569.0,0.0,FLOW,unchanged -- candidate binding constraint
+T1->T2,o2->n3,arc,o->n,,0,1,1,0.0,600.0,600.0,ELIGIBILITY,R5 minimum service period elapsed; Tier-2 DHSS exclusion lifted. NOT a facility opening
+T1->T2,o3->n2,arc,o->n,,0,1,1,0.0,34348.0,34348.0,ELIGIBILITY,R5 minimum service period elapsed; Tier-2 DHSS exclusion lifted. NOT a facility opening
+T1->T2,o3->n3,arc,o->n,,0,1,1,0.0,945.0,945.0,ELIGIBILITY,R5 minimum service period elapsed; Tier-2 DHSS exclusion lifted. NOT a facility opening
+T1->T2,o4->n4,arc,o->n,,0,1,1,0.0,27822.0,27822.0,ELIGIBILITY,R5 minimum service period elapsed; Tier-2 DHSS exclusion lifted. NOT a facility opening

@@ -1,0 +1,61 @@
+{
+  "observed_through": 2025,
+  "horizon": 2040,
+  "status": "conditional projection; every year after 2025 rests on an assumed adoption path",
+  "assumptions": {
+    "weibull_shape": 3.0,
+    "weibull_scale_years": 11.0,
+    "pack_mass_t_nmc": 0.45,
+    "pack_mass_t_lfp": 0.4,
+    "share_nmc": 0.7,
+    "pack_mass_t_weighted": 0.43500000000000005,
+    "demonstrated_recycling_throughput_t": 66453.0,
+    "throughput_basis": "largest single-period recycling throughput in the published solution (T2); lower bound on capacity; assumes one period = one year"
+  },
+  "scenarios": [
+    {
+      "name": "low",
+      "label": "Low adoption",
+      "peak_annual": 220000,
+      "inflection": 2029,
+      "steepness": 0.34,
+      "note": "plateau near 1.3x the 2025 level; slow policy support"
+    },
+    {
+      "name": "central",
+      "label": "Central adoption",
+      "peak_annual": 340000,
+      "inflection": 2031,
+      "steepness": 0.3,
+      "note": "plateau near 2x the 2025 level; current trajectory sustained"
+    },
+    {
+      "name": "high",
+      "label": "High adoption",
+      "peak_annual": 480000,
+      "inflection": 2032,
+      "steepness": 0.28,
+      "note": "plateau near 3x the 2025 level; strong mandate-driven uptake"
+    }
+  ],
+  "mineral_yield_per_t_input": {
+    "Ni": 0.11105519208186546,
+    "Co": 0.038919644354974,
+    "Mn": 0.03665492367052508,
+    "Cu": 0.01291729575574568,
+    "Li": 0.03237711793323268
+  },
+  "throughput_exceedance_year_central": 2036,
+  "eol_2040_t": {
+    "low": 80324.61164579578,
+    "central": 95123.71871658796,
+    "high": 109002.32608114913
+  },
+  "cumulative_2026_2040_t": {
+    "Ni": 82162.21001049342,
+    "Co": 28794.00713358682,
+    "Mn": 27118.49378745138,
+    "Cu": 9556.631677957696,
+    "Li": 23953.63524475111
+  }
+}
